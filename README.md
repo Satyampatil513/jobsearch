@@ -2,7 +2,7 @@
 
 _Last updated 2026-11-30._
 
-**783** companies seen total — **351** enriched, **419** rejected, **13** still queued.
+**800** companies seen total — **355** enriched, **415** rejected, **30** still queued.
 
 ## Outreach queue — email these
 
@@ -11,6 +11,7 @@ _Last updated 2026-11-30._
 | Session | Score | Company | Who to contact | Angle |
 |---|---|---|---|---|
 | 2026-11-30 | 61.0 | Fastino (fastino.ai) | No public email found (no GitHub commit match). Founder names unconfirmed - recommend applying via the Technical Assistant to CEO or AI Engi… | Open with Fastino's $17.5M Khosla-led seed and its task-specific/small-model bet (an unusual, technically distinctive position vs. general L… |
+| 2026-11-30 | 61.0 | Supermemory (supermemory.ai) | Dhravya Shah, solo founder - no public email found via GitHub search; LinkedIn/X search only ('Dhravya Shah Supermemory'), URL not independe… | 1) Open with the SMFS tool / recent product shipping cadence and the Oct 2025 seed round backed by Jeff Dean and Cloudflare execs. 2) No ope… |
 | 2026-11-30 | 45.0 | OpenRouter (openrouter.ai) | No public email found (no GitHub commit match this run). Best path is direct application via openrouter.ai/careers; no individual contact co… | Open with OpenRouter's $113M Series B and ~$1.3B valuation as proof of scale and demand for unified LLM access. Ask about the Applied AI Eng… |
 | 2026-11-30 | 43.0 | Amigo AI (amigo.ai) | Ali Khokhar, Founder/CEO - no public email found (find_contacts.py returned no GitHub-sourced address). Reach via LinkedIn or the company's … | Open with the $11M Series A (Madrona-led, March 2026) and Amigo's shift to patient-facing clinical AI agents. Ask about backend/AI engineer … |
 | 2026-11-30 | 39.0 | Liquid AI (liquid.ai) | No public email found (no GitHub commit match). Best path is LinkedIn to a named founder (Ramin Hasani/CEO, Mathias Lechner, or Alexander Am… | Open with Liquid AI's efficient non-transformer LFM architecture and the $250M AMD-led Series A. Ask about research-engineering or applied-A… |
@@ -490,10 +491,14 @@ _Last updated 2026-11-30._
 | Session | Tier | Score | Company | Domain | Location | Funding | Last round | Headcount | Sector | Risk flags | Careers |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-11-30 | C | 61.0 | Fastino | fastino.ai | Palo Alto, CA | ~$24.5M ($7M pre-seed led by Insight Partners/M12 + $17.5M seed led by Khosla Ventures) | $17.5M seed led by Khosla Ventures, announced May 6-7, 2025 | 11-50 (Insight Partners profile); Caplight tracked growth from 21 to 29 employees by June 2026 (38% QoQ) | AI-native infrastructure and devtools | Last confirmed round is May 2025 (~18 months old) - no newer round found; not yet past the 24-month stale threshold but worth re-checking ru… | [link](https://builtin.com/company/fastino/jobs) |
+| 2026-11-30 | C | 61.0 | Supermemory | supermemory.ai | San Francisco, US | $2.6M-$3M (TechCrunch reports $2.6M; company's own blog post says $3M) | Seed, announced 2025-10-06, led by Susa Ventures, Browder Capital, SF1.vc (https://techcrunch.com/2025/10/06/a-19-year-old-nabs-backing-from… | ~1 (solo founder; no other team members found) | AI-native infrastructure and devtools | Unverified third-party claim that the Slack 'company brain' product was shut down a month after launch (source: Digg user comment, not a pri… | [link](https://supermemory.ai/about) |
+| 2026-11-30 | C | 50.0 | Siena AI | sienaai.com | San Francisco, US (per Built In); founded by Romanian co-founders | $29.7M total | $17M Series A led by York IE, announced 2026-10 (https://dealroom.co/news/160284-siena-raises-17m-series-a-to-build-agent-of-record-for-cons… | ~23 in 2024 per start-up.ro; current size unconfirmed (job postings describe 'small, fully distributed, global team') | Applied AI vertical - sales/customer support AI | no confirmed negative signals - searched explicitly for layoffs/down-round/founder-departure, found none. One third-party aggregator (simpli… | [link](https://careers.sierraventures.com/companies/siena-ai) |
+| 2026-11-30 | C | 46.0 | P-1 AI | p1.ai | San Francisco Bay Area, US | $73M total ($23M seed + $50M Series A) | $50M Series A led by New Enterprise Associates (NEA), closed 2026-07-29 (https://www.goodwinlaw.com/en/news-and-events/news/2026/07/announce… | ~10 (Pitchbook) | AI-native infra / applied AI (engineering) | none found - searched explicitly for layoffs/founder departures/down-round signals, found none (checked via web search, no hits for 'P-1 AI … | [link](https://wellfound.com/jobs/4414150-ai-engineer) |
 | 2026-11-30 | C | 45.0 | OpenRouter | openrouter.ai | unknown - US-based, specific HQ city not independently confirmed this run | ~$153-154M across 3 rounds | $113M Series B, announced May 28, 2026, ~$1.3B post-money valuation | ~50-82 (estimates conflict: tear sheet 74-82, another source ~69, Menlo Ventures ~50; a Built In figure of 8 looks stale) | AI-native infrastructure and devtools | Unverified acquisition rumor: a single low-quality aggregator (Zero G Talent blog, Aug 2026) claims Stripe is in talks to acquire OpenRouter… | [link](https://openrouter.ai/careers) |
 | 2026-11-30 | C | 43.0 | Amigo AI | amigo.ai | New York, NY | ~$17M total (seed + Series A) | $11M Series A led by Madrona with Optum Ventures, announced March 10, 2026 | ~20-30 (GetLatka and Built In both show ~30 as of 2026; other sources range 21-60, conflicting) | Applied AI in a vertical | none found - recent raise (Mar 2026), active hiring signal, no layoffs/departures/negative news found in search | [link](https://builtin.com/company/amigo/jobs) |
 | 2026-11-30 | C | 39.0 | Liquid AI | liquid.ai | Cambridge/Boston, MA | ~$287.5M total ($37.5M seed Dec 2023 + $250M Series A Dec 2024) | $250M Series A led by AMD, announced December 13, 2024 (~$2B valuation per Bloomberg coverage) | ~70-130 (estimates conflict across sources: TrueUp 80, StartupHub ~71, one profile 130, LinkedIn/ZoomInfo band 51-200) | AI-native infrastructure and devtools | Series A round is ~23 months old as of this run (Dec 2024) with no newer round found - approaching but not yet past the 24-month stale-fundi… | [link](https://www.liquid.ai/careers) |
 | 2026-11-30 | C | 28.0 | Paires | paires.ai | San Francisco, US | unknown | unknown | unknown - conflicting/unreliable reports (one source said 11-50, another 101-250, likely conflated with unrelated companies named 'Pair'/'Pa… | AI-first fintech | none found - no negative signals surfaced in prior research pass | [link](https://paires.ai/careers) |
+| 2026-11-30 | C | 22.0 | Superlinked | superlinked.com | Multi-office: San Francisco, London, Budapest (and possibly Tel Aviv) | $9.5M-$10.15M (sources differ; CB Insights includes an earlier pre-seed dated April 2022) | $9.5M seed led by Index Ventures and Theory Ventures, announced 2024-03-18 (https://www.indexventures.com/perspectives/superlinked-raises-95… | ~32 (per one aggregator; another lists offices in SF/London/Budapest/Tel Aviv) | AI-native infrastructure and devtools | Funding round is ~32 months old (March 2024, $9.5M seed) with no newer round found anywhere - stale-funding risk per Gate 4, treat runway as… | [link](https://www.superlinked.com/about) |
 
 ### Session: 2026-09-30
 
@@ -1046,7 +1051,6 @@ _Last updated 2026-11-30._
 
 | Reason | Count |
 |---|---|
-| no remote evidence | 6 |
 | wrong domain: this candidate's real site is marble-imaging.de (Bremen Earth-observation startup); re-enqueuing under the correct domain | 1 |
 | wrong domain - actual company (Niteshift, ex-Datadog founders) is already tracked correctly under niteshift.dev (status=enriched, Tier C, sc… | 1 |
 | web3/crypto-only (DeFi lending protocol on Ethereum), not an AI-native software company — hard exclusion | 1 |
@@ -1133,6 +1137,8 @@ _Last updated 2026-11-30._
 | not an AI-native software company — core product is a debt collection/recovery SaaS platform (predictive dialing, litigation workflows); AI/… | 1 |
 | not an AI-native software company — core product is AI-powered security camera hardware + NVR appliances (Intelligent Video Recorder w/ NVID… | 1 |
 | not an AI-native software company — Wealth OS/API platform for AMCs and distributors; product descriptions across multiple sources show fint… | 1 |
+| not an AI-native software company — RCS/SMS/MMS messaging API and SDK infrastructure, no AI/ML core to the product — Gate 1 permanent exclus… | 1 |
+| not an AI-native software company — GrowthX is a membership community/accelerator (growthx.club) and a related AI-enabled content-marketing … | 1 |
 | not an AI-native software company -- builds/operates AI-native law firms; product is legal services (replacing the billable hour), not softw… | 1 |
 | not an AI-native software company -- IP enforcement legal services business (per-campaign pricing, NDA audits, counsel-supervised filings), … | 1 |
 | not an AI-native software company -- AI-native immigration law firm; product sold is legal services, not software (Gate 1) | 1 |
@@ -1158,6 +1164,7 @@ _Last updated 2026-11-30._
 | not an AI-native software company (core product is bank-native asset-backed credit/card infrastructure for banks; agentic AI is an internal … | 1 |
 | not an AI-native software company (core product is a SEBI-registered stock broking/trading platform -- Series B, ex-Swiggy-CTO-founded; AI i… | 1 |
 | not an AI-native software company (biotech: gene-editing enzyme design with wet-lab validation, product is enzymes not software) | 1 |
+| not an AI-native software company (beverage-alcohol retail location-analytics) and dormant since ~2013 (12+ years) — Gate 1 permanent exclus… | 1 |
 | not an AI-native software company (bedside hardware sleep device) | 1 |
 | not an AI-native software company (Kubernetes policy/governance platform; AI copilot is a bolted-on feature, not the core product) | 1 |
 | not AI-native — reference/citation management SaaS tool for researchers, no meaningful AI/ML core | 1 |
@@ -1173,17 +1180,13 @@ _Last updated 2026-11-30._
 | not AI-native per Gate 1 - core product is asset-backed credit/banking infrastructure (secured credit cards, lending rails); AI is an automa… | 1 |
 | non-AI software — Kubernetes/OpenStack cloud infrastructure platform; AI is a customer workload it hosts, not the core AI/ML product; also a… | 1 |
 | no verifiable product, funding, founder, or company information found via web/Crunchbase/LinkedIn search | 1 |
+| no verifiable company/product information found for this domain; original note describes a solo-founder US email client with no funding evid… | 1 |
+| no verifiable company or product found for this domain on re-check; unreachable/unidentifiable domain | 1 |
 | no verifiable company or product found for this domain (reconfirmed on a second research pass — domain appears dead/unused) | 1 |
-| no verifiable company or product found for this domain | 1 |
-| no remote evidence: solo-founder US email client, no funding; the AI Engineer role on Wellfound is explicitly on-site in New York, NY | 1 |
 | no remote evidence: YC/SF-based, careers page suggests general remote flexibility but no worldwide/global/India-specific statement found | 1 |
 | no remote evidence: SF-based, no India presence, remote policy, or India-eligible job posting found | 1 |
-| no remote evidence: SF-based, 2 employees, YC-backed RCS messaging API, no India/APAC/worldwide remote hiring signal found | 1 |
 | no remote evidence: SF-based YC company, hybrid remote/onsite for existing team but no India or remote-worldwide statement found | 1 |
 | no remote evidence: SF-based YC W26, all posted roles (Founding AI/ML Research Engineer, Founding GTM Engineer) explicitly require San Franc… | 1 |
-| no remote evidence: SF-based AI healthcare-logistics startup, 1-10 employees, only 1 open role and no location/remote-scope info found beyon… | 1 |
-| no remote evidence: SF Bay Area industrial/engineering AI (Archie), Series A, remote roles explicitly limited to 'nationwide (US and Canada)… | 1 |
-| no remote evidence: SF Bay Area healthtech conversational-AI company (getpythagoras.ai), 1-10 employees, no careers info naming India/APAC/w… | 1 |
 | no remote evidence: Paris-based (Alex Combessie), no India presence or remote-worldwide statement found | 1 |
 | no remote evidence: NYC/Tel Aviv based (Opik/Comet ML), no India presence or remote-worldwide statement found | 1 |
 | no remote evidence: NYC-based, no India presence or remote-worldwide statement found | 1 |
@@ -1202,13 +1205,11 @@ _Last updated 2026-11-30._
 | no remote evidence — HQ Oakland CA, no India/global-remote job posts, no India employees or EOR evidence found | 1 |
 | no remote evidence — HQ New York/London, 8 open engineering roles found but none mention remote-India or global-remote eligibility; no India… | 1 |
 | no remote evidence — HQ Berlin, only remote role found is US-restricted (Forward Deployed Engineer, USA-remote), no India evidence | 1 |
-| no remote evidence for India/APAC (their open remote roles name Sri Lanka specifically, not India or 'APAC' as a category — same as the UK/P… | 1 |
 | no remote evidence - Tel Aviv HQ, no India/APAC signal found | 1 |
 | no remote evidence - SF HQ, remote roles explicitly limited to Remote (US) | 1 |
 | no remote evidence - SF HQ, no India/APAC signal found | 1 |
 | no remote evidence - SF HQ, explicitly requires NA timezone overlap at this stage | 1 |
 | no remote evidence - NYC HQ, no India/APAC signal found | 1 |
-| no remote evidence (Singapore HQ, no India presence or remote-India/global hiring signal found); also sub-M total funding (.5M) | 1 |
 | no remote evidence (HQ San Jose, Bay-Area-only team) plus stale-funding risk (cited rounds ~4yrs old, tied to prior entity Switchboard, no n… | 1 |
 | no remote evidence (HQ Prague, 4 employees, no India/EOR signal) and cannot support target comp (total funding only ~.07M pre-seed, below M … | 1 |
 | no funding/hiring/product/news signal in 12+ months: last funding 2022 seed under original web3 identity (Scale3 Labs), no 2025-2026 news, f… | 1 |
@@ -1280,7 +1281,6 @@ _Last updated 2026-11-30._
 | exceeds target stage/size for cold-outreach fit: Series F, $425M total raised, $1B valuation, 229 employees - large scale-up, not a founder-… | 1 |
 | education/training service (cohort-based AI skills course for professionals), not an AI-native software product — fails Gate 1 litmus test | 1 |
 | duplicate of aina.com (same company, formerly stealth-named Project Mirage) | 1 |
-| dormant and off-sector: beverage-alcohol retail location-analytics company founded 2012-2015, last funding signal 2013 (12+ years dormant), … | 1 |
 | declining/negative signals - last funding round was in 2019 (7 years stale), headcount has fallen to ~2 employees, no recent traction signal… | 1 |
 | declining / negative signals: funding stale (Series B $50M was March 2022, ~4.5yr old, no round since), confirmed layoffs per co-founder blo… | 1 |
 | declining / negative signals: RagaAI headcount down 14% YoY to 29 employees (May 2025), FY2024 revenue down 36.46% and profit down over 1300… | 1 |
@@ -1307,6 +1307,7 @@ _Last updated 2026-11-30._
 | dead — acquired and absorbed by Automattic (Dec 2024), same company as codewp.ai (WPAI Inc) | 1 |
 | dead - acquired and absorbed into HaystackID; total funding only $500K and the company no longer operates independently. | 1 |
 | cannot verify company identity or product — no discoverable company website, product description, or funding info despite multiple searches;… | 1 |
+| cannot verify as an independent company: all evidence found describes K-Dense as Biostate AI's 'K-Dense Beta' research-agent product line, n… | 1 |
 | cannot verify ability to pay 25-30+ LPA — no funding figures found for Awear AI (smart-glasses software platform, founder Ash Saulsbury); st… | 1 |
 | cannot support target comp: €1.3M seed (Apr 2026, 4Founders Capital), below $2M Gate 3 threshold; no disclosed current revenue/ARR, only a f… | 1 |
 | cannot support target comp: total funding ~.33M across 5 rounds (Tracxn/PitchBook), below the M Gate 3 threshold; the .1M ARR figure is a La… | 1 |
@@ -1354,6 +1355,11 @@ _Last updated 2026-11-30._
 | cannot support target comp: Raven (YC S22, Bengaluru, AI assistants for manufacturing) has raised only $1.4M total, last round Sept 2022 (~4… | 1 |
 | cannot support target comp: EUR1M pre-seed (~$1.08M), under the $2M funding bar, and no verifiable revenue found beyond marketing copy ('pay… | 1 |
 | cannot support target comp: EUR1.5M pre-seed (~$1.6M), sub-$2M threshold, no revenue evidence found | 1 |
+| cannot support target comp: Clara AI care-agent for hospitals, founded 2025, 7 employees, but no funding amount or revenue evidence found an… | 1 |
+| cannot support target comp: AI-native healthcare-logistics control tower, SF-based, 2024-founded, no funding information found anywhere desp… | 1 |
+| cannot support target comp: AI-native ecommerce platform, only $500k pre-seed (June 2026), sub-$1M with no revenue evidence — fails Gate 3 | 1 |
+| cannot support target comp: AI pitch-deck/due-diligence tool published under 'Pulse AI Studio' on Product Hunt, no funding or revenue eviden… | 1 |
+| cannot support target comp: AI dev-API stack (Singapore), total raised ~$1.5-2.2M across sources, below the ~$2M threshold with no revenue e… | 1 |
 | cannot support target comp: 31K seed round (Tracxn, round dated 2026-05-06) led by B2V Ventures/MGA Ventures/Mbrd Investment, 3 employees, n… | 1 |
 | cannot support target comp: 00K pre-seed (Lumikai-led, Sept 2026), sub-$1M threshold per Gate 3, pre-launch with no revenue evidence | 1 |
 | cannot support target comp: .4M seed (Mar 2026), below the ~M funding threshold, no verifiable revenue evidence (30k app downloads is tracti… | 1 |
@@ -1485,7 +1491,7 @@ _Last updated 2026-11-30._
 | theme:agent-infra | Agent infrastructure and orchestration | 2026-09-28 | 3 | 43 |
 | theme:devtools-cli | AI devtools, CLI and developer-workflow startups (maps to CLAI) | 2026-09-29 | 3 | 19 |
 | theme:iit-founders-global | IIT-founder-led AI startups in US and Europe | 2026-09-30 | 3 | 18 |
-| theme:llm-eval | LLM eval and observability | 2026-09-16 | 2 | 27 |
+| theme:llm-eval | LLM eval and observability | 2026-11-30 | 3 | 44 |
 | theme:memory-context | Memory and context systems | 2026-09-17 | 2 | 23 |
 | theme:rag-docs | Document and RAG products | 2026-09-17 | 2 | 23 |
 | theme:voice-ai | Voice AI | 2026-09-17 | 2 | 14 |
