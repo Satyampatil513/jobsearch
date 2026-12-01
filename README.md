@@ -2,7 +2,7 @@
 
 _Last updated 2026-12-01._
 
-**810** companies seen total — **366** enriched, **404** rejected, **40** still queued.
+**820** companies seen total — **373** enriched, **397** rejected, **50** still queued.
 
 ## Outreach queue — email these
 
@@ -502,14 +502,21 @@ _Last updated 2026-12-01._
 | 2026-12-01 | B | 78.0 | Confido Health | confido.health | Jersey City, NJ, US (HQ) with a real engineering presence in Bengaluru, India (Director of Engineering role based in Bengaluru, hybrid, per … | ~$22.5-25.5M total (sources vary: Inc42 says Series A extension brought total Series A funding to $22.5M; AlleyWatch puts total funding at $… | $12.5M Series A extension led by Z47, reported Oct 2026 (per Inc42/AlleyWatch), following a $10M Series A reported Sep 2025 (Axios) and a $3… | ~48 employees as of May 2026 (Caplight), up 20% QoQ from ~40 — slightly above the 5-40 sweet-spot band but still small enough for founder-le… | Applied AI — healthtech | Searched explicitly for layoffs, down round, founder departure, shutdown signals — none found as of this run (search date 2026-12-01). Fundi… | unknown — official careers page not located; roles found via https://wellfound.com/company/confido-health-2 and https://www.uplers.com/compa… |
 | 2026-12-01 | B | 76.0 | Pinegap | pinegap.ai | New York, US (HQ) with a technology centre in Bengaluru, India (per YourStory, Aug 2026) | ~$10.5M (Inc42 lists $13.00M total across 3 rounds; CB Insights/PitchBook show only the $2.5M seed, likely not yet updated post-Series A) | $8M Series A, announced Aug 2026, led by Stellaris Venture Partners with Inventus Capital, Silicon Valley Quad, DeVC participating — more th… | unknown exact count — actively hiring multiple backend/AI engineering roles (SDE3, Staff Engineer, Software Engineer backend) in Bengaluru a… | AI-first fintech | Searched explicitly for layoffs, shutdown, founder departure — none found as of this run (search date 2026-12-01). Funding totals conflict m… | unknown — no official careers page found; roles surfaced via foundit.in, ziprecruiter.in and jobs.weekday.works aggregator listings |
 | 2026-12-01 | C | 57.0 | Browser Use | browser-use.com | San Francisco, US (YC W25) | $17M | $17M seed, announced 2025-03-23, led by Felicis with A Capital, Nexus Ventures, Y Combinator, Paul Graham, Liquid2, SV Angel, Pioneer Fund (… | 6-8 (per browser-use.com/careers: 'six people at an eight-figure annualized run rate'; search snippet) | AI-native infrastructure and devtools | No Series A announced since the March 2025 seed (~21 months, under the 24-month stale-funding threshold but worth watching); company's own c… | [link](https://browser-use.com/careers) |
+| 2026-12-01 | C | 55.0 | Confident AI | confident-ai.com | San Francisco, CA, US | $2.2M | $2.2M seed, YC W25 cohort; reported date inconsistent across sources (Mar 2025 per Seedtable, Aug 2025 per a plushcap.com blog) -- unable to… | 7-8 (per YC listing and Caplight note of growth from 5 to 8 by Apr 2026) | AI-native infrastructure and devtools | Looked for layoffs/down-round/founder-departure signals: none found. Funding round date is reported inconsistently across 3+ aggregators (Ma… | [link](https://www.confident-ai.com/careers) |
+| 2026-12-01 | C | 47.0 | HoneyHive | honeyhive.ai | New York, NY (primary); some roles also list San Francisco | $7.4M total ($5.5M seed led by Insight Partners + $1.9M pre-seed led by Zero Prime Ventures, previously unannounced) | $5.5M seed led by Insight Partners, announced April 2025 (~20 months old as of Dec 2026 -- not stale) | 18 (per TipRanks, as of Aug 31 2026); one other aggregator (kscope) estimates ~30 but is likely stale | AI-native infrastructure and devtools | Looked explicitly for layoffs, down round, founder departure, stalled hiring: none found. Headcount estimates vary across aggregators (18 vs… | [link](https://careers.honeyhive.ai) |
 | 2026-12-01 | C | 43.0 | Arcade.dev | arcade.dev | San Francisco, California, US | ~$72M reported total (sources disagree: $60-86M across Yespress/AIWeekly ~$72M, Caplight $86M, Dealroom range $50-100M) — treat exact total … | Series A, $60M, announced Jun 15-16 2026, led by SYN Ventures with strategic investment from Morgan Stanley and Wipro | ~17-40 (Built In profile shows 40 as of a Jul 2026 update, up from an earlier 17; ZoomInfo lists 11-50) | AI-native infrastructure and devtools | None found — actively searched for layoffs/down-round/founder-departure signals and found none; funding is recent (~6 months old as of this … | [link](https://arcade.dev (careers page not directly confirmed; Built In job listing used as evidence of active hiring)) |
 | 2026-12-01 | C | 35.0 | Finster AI | finster.ai | London, UK (primary, per most sources and CB Insights address); New York office opened mid-2025 for US expansion, led by Chris Andrews (ex-M… | ~$15-17M combined Seed+Series A (sources conflict: PYMNTS/fintech.global/pulse2 say $15M combined Oct 2025; CB Insights lists $16.75M over 4… | $15M combined Seed+Series A, announced Oct 20, 2025 (FinTech Collective led Series A, Peak XV Partners led Seed, Hoxton Ventures also partic… | unknown — not found in any source | AI-first fintech | Searched explicitly for layoffs, down round, founder departure, shutdown signals — none found as of this run (search date: 2026-12-01). Fund… | unknown — official careers page not found in search results; role found via https://outscal.com/job/ai-engineer-at-finster-in-london-united-… |
+| 2026-12-01 | C | 35.0 | Vellum | vellum.ai | New York, NY / San Francisco, CA (dual presence) | ~$20-25M (sources disagree: $20M Series A confirmed primary source Jul 2025; some trackers cite $24.5-25M cumulative, unconfirmed) | $20M Series A led by Leaders Fund, announced July 10, 2025 (businesswire.com/news/home/20250710009580/en) | unknown precisely -- estimates range 11-50 (Simplify), ~37 (PitchBook), <100 (Dealroom) | AI devtools / agent infrastructure | Shut down a consumer product line (Personal Assistant Platform) on Nov 2, 2026, citing inability to grow distribution -- source: vellum.ai/v… | [link](https://vellum.ai (postings syndicated via YC Jobs / BuiltIn / WorkAtAStartup)) |
+| 2026-12-01 | C | 35.0 | CodeIntegrity | codeintegrity.ai | San Francisco, CA | $4.8-5M (GeekWire reports $4.8M; TheSaaSNews and others report ~$5M) | $4.8-5M seed led by Syn Ventures, with Antler and Boost VC participating, announced ~May 27, 2026 (geekwire.com/2026/codeintegrity-raises-4-… | unknown -- no figure found in search | AI agent infrastructure / AI security | Actively searched for layoffs, down round, failed raise, and founder departures -- found none. No negative signals identified; round is rece… | unknown |
 | 2026-12-01 | C | 33.0 | Browserbase | browserbase.com | San Francisco, US | ~$67.5M (CB Insights) | $40M Series B led by Notable Capital, reported June 2025 (one source) / April 2025 (another) at a $300M valuation — 18-20 months old as of D… | 61 to 80, growing (Caplight, as of 2026-06-30); earlier 2025 estimates (Contrary Research 45, Latka 40) show steady growth | AI-native infrastructure and devtools | None found — actively growing headcount and hiring across functions, no layoffs/down-round/founder-exit signal found. Sources: https://www.c… | [link](https://www.browserbase.com/careers) |
+| 2026-12-01 | C | 33.0 | Freeplay | freeplay.ai | Boulder, Colorado, USA | $5.6M (cumulative reported ~$8.85M across 2 rounds per directory aggregators, unverified) | $5.6M venture round, announced June 3, 2025, led by Renegade Partners, with existing investors Conviction and Matchstick Ventures participat… | 14 (Built In Colorado profile); other aggregators report 7-17, treat as approximate | AI-native infrastructure and devtools | None found. Searched explicitly for layoffs, down round, shutdown, founder departure, stalled hiring -- found none; two job postings current… | [link](https://builtin.com/company/freeplay-freepayai/jobs) |
 | 2026-12-01 | C | 28.0 | Anon | anon.com | unknown — not confirmed in search results (US-based per investor USV) | $6.5M (per 2024 BusinessWire release); one secondary source (startuphub.ai) claims $7M, unconfirmed | Seed, announced 2024-04-24 (CB Insights dates the underlying round 2023-12-31), led by USV with Abstract Ventures, Impatient Ventures, ex/an… | unknown — not found in search results | AI-native infrastructure and devtools | Stale funding: last round ~32 months old with no newer raise found (source: businesswire.com/news/home/20240424160030/en/). Positioning inco… | unknown |
 | 2026-12-01 | C | 26.0 | CrewAI | crewai.com | San Francisco, US (one weaker source lists São Paulo, Brazil) | $18M (combined inception + Series A, per analyticsindiamag.com) | Series A, reported as either $12.5M (2024-10-22, TechCrunch) or $18M total (2024-11-21, analyticsindiamag.com) led by Insight Partners; ~25 … | 73 (TipRanks, 2026-07-20) to 86 (Revelio Labs, 2026-03) — conflicting estimates, mostly North America | AI-native infrastructure and devtools | Last disclosed round dated Oct/Nov 2024 — ~25 months old as of Dec 2026, over the 24-month stale-funding threshold, with no newer round foun… | [link](https://app.welcometothejungle.com/companies/CrewAI) |
+| 2026-12-01 | C | 26.0 | Comet ML (Opik) | comet.com | New York City, USA and Tel Aviv, Israel (dual HQ) | ~$70.29M total (CB Insights, 7 rounds) | $50M Series B, led by OpenView, announced 2021-11-18 (TechCrunch) - approx 5 years old as of 2026-12, well past the 24-month stale-funding t… | ~70-80 (TrueUp lists ~70; company FAQ page snippet ambiguous around 80) - well above the 5-25 sweet spot | AI-native infrastructure and devtools | Stale funding: last round (Series B, $50M) closed 2021-11-18, ~5 years old as of Dec 2026, no newer round found anywhere searched (TechCrunc… | [link](https://www.comet.com/site/about-us/careers/ (roles also listed via jobs.techstars.com/companies/comet-2 and builtin.com/company/comet-1)) |
 | 2026-12-01 | C | 19.0 | Letta | letta.com | Berkeley / San Francisco, California, US | $10M | Seed, Sep 23 2024, led by Felicis | ~15-20 (Dealroom: 17; Yespress: ~16; Built In: 6 — sources disagree, used the more recent/consistent Dealroom figure) | AI-native infrastructure and devtools | Stale-funding risk: only disclosed round is $10M seed (Sep 2024, ~27 months old as of Dec 2026), no newer round found despite active search … | [link](https://www.letta.com/careers) |
 | 2026-12-01 | C | 10.0 | Toolhouse | toolhouse.ai | Oakland, California, US | $2.1M | Pre-seed, Sep 2024 (Ganas Ventures, 500 Global, Ride Home Fund, Vento) | ~14-16 (Built In / EveryDev, as of ~Feb 2026) | AI-native infrastructure and devtools | Stale-funding risk: only disclosed round is $2.1M pre-seed (Sep 2024, ~27 months old as of Dec 2026); no newer round found despite active se… | [link](https://toolhouseai.notion.site/toolhouse-careers) |
 | 2026-12-01 | C | 8.0 | Airtop | airtop.ai | San Jose, California, US | ~$38-39M total (Komo: ~$39M; Massive 2025 list: ~$38.8M) across the Switchboard + Airtop history | Series A — date disputed: Caplight dates a Series A to Jul 27, 2022 (likely the pre-pivot Switchboard round); VCBacked separately lists a Ju… | unknown — no figure found in this check | AI-native infrastructure and devtools | Funding-recency unclear: trackers disagree on round date (Caplight: Series A Jul 2022, likely pre-pivot Switchboard-era; VCBacked: undisclos… | unknown |
+| 2026-12-01 | C | 5.0 | AgentOps | agentops.ai | San Francisco, CA (per EveryDev.ai / Crunchbase-linked profiles) | $2.6M | $2.6M pre-seed, August 28 2024, led by 645 Ventures and Afore Capital (company then doing business as 'Agency') | unknown - no reliable current headcount source found | AI-native infrastructure and devtools | Stale funding: last and only confirmed round is $2.6M pre-seed from Aug 28 2024 (~28 months old as of Dec 2026); no newer raise found despit… | unknown |
 
 ### Session: 2026-11-30
 
@@ -1175,6 +1182,7 @@ _Last updated 2026-12-01._
 | not an AI-native software company - core product is human-delivered physiotherapy/yoga coaching (live sessions with coaches); AI is a bolted… | 1 |
 | not an AI-native software company - core product is GST/invoicing/bookkeeping SaaS; the 'AI Intelligence Layer' is explicitly a future roadm… | 1 |
 | not an AI-native software company - core business is wealth management / multi-family-office advisory services for UHNIs; 'Nex AI' is a bolt… | 1 |
+| not an AI-native software company - Inngest is a general-purpose durable workflow/execution engine (competes with Temporal, Trigger.dev, Res… | 1 |
 | not an AI-native software company - GenAI/agentic platform (CraftifAI Orbit) automates embedded firmware/driver generation for IoT/EdgeAI ha… | 1 |
 | not an AI-native software company - AI (question-generation, AI Engine) is a bolted-on feature added to an established 2009 assessment/e-lea… | 1 |
 | not an AI-native software company (wealthtech/RSU tax platform, rule-based lot-selection and tax computation, no AI/ML core found) | 1 |
@@ -1210,21 +1218,7 @@ _Last updated 2026-12-01._
 | no verifiable company/product information found for this domain; original note describes a solo-founder US email client with no funding evid… | 1 |
 | no verifiable company or product found for this domain on re-check; unreachable/unidentifiable domain | 1 |
 | no verifiable company or product found for this domain (reconfirmed on a second research pass — domain appears dead/unused) | 1 |
-| no remote evidence: YC/SF-based, careers page suggests general remote flexibility but no worldwide/global/India-specific statement found | 1 |
-| no remote evidence: SF-based, no India presence, remote policy, or India-eligible job posting found | 1 |
-| no remote evidence: SF-based YC company, hybrid remote/onsite for existing team but no India or remote-worldwide statement found | 1 |
-| no remote evidence: Paris-based (Alex Combessie), no India presence or remote-worldwide statement found | 1 |
-| no remote evidence: NYC/Tel Aviv based (Opik/Comet ML), no India presence or remote-worldwide statement found | 1 |
-| no remote evidence: NYC-based, no India presence or remote-worldwide statement found | 1 |
-| no remote evidence: NYC in-person office culture explicitly described, no India or remote-worldwide evidence found | 1 |
-| no remote evidence: Menlo Park-based; only signal found was a generic multi-location web3.career job listing template naming Bengaluru among… | 1 |
-| no remote evidence: Boulder CO-based, explicitly prefers on-site with periodic Boulder visits required even for remote exceptions, no India … | 1 |
-| no remote evidence - Tel Aviv HQ, no India/APAC signal found | 1 |
-| no remote evidence - SF HQ, remote roles explicitly limited to Remote (US) | 1 |
-| no remote evidence - SF HQ, no India/APAC signal found | 1 |
-| no remote evidence - SF HQ, explicitly requires NA timezone overlap at this stage | 1 |
-| no remote evidence - NYC HQ, no India/APAC signal found | 1 |
-| no funding/hiring/product/news signal in 12+ months: last funding 2022 seed under original web3 identity (Scale3 Labs), no 2025-2026 news, f… | 1 |
+| no funding/hiring/product/news signal in 12+ months: last funding .3M seed Oct 2022 (Scale3 Labs), last known product activity a June 2024 l… | 1 |
 | no funding, hiring or news signal in 12+ months: last funding ~April 2023 (~3.5 years old), 353 employees, no 2025/2026 news, product launch… | 1 |
 | no funding, hiring or news signal in 12+ months: last announced round is Series A $5M on 2023-03-29 (~3.5 years old, stale), 0 open roles on… | 1 |
 | marketing/consulting agency (AI-powered digital marketing agency for fintech/AI companies), not an AI-native software product — services har… | 1 |
@@ -1295,6 +1289,7 @@ _Last updated 2026-12-01._
 | duplicate of aina.com (same company, formerly stealth-named Project Mirage) | 1 |
 | declining/negative signals - last funding round was in 2019 (7 years stale), headcount has fallen to ~2 employees, no recent traction signal… | 1 |
 | declining / negative signals: funding stale (Series B $50M was March 2022, ~4.5yr old, no round since), confirmed layoffs per co-founder blo… | 1 |
+| declining / negative signals: co-founder/CEO Jared Zoneraich departed PromptLayer in 2026 to become builder-in-residence at Cognition (per a… | 1 |
 | declining / negative signals: RagaAI headcount down 14% YoY to 29 employees (May 2025), FY2024 revenue down 36.46% and profit down over 1300… | 1 |
 | declining / negative signals: FY25 revenue of INR69.2L, down 71.3% YoY from INR2.4Cr in FY24 (per Tracxn/Inc42 filings) - a clear business-h… | 1 |
 | declining / negative signals — sued by both Eli Lilly (Apr 2025) and Novo Nordisk (Aug 2025) in federal court over unlicensed practice of me… | 1 |
@@ -1309,6 +1304,7 @@ _Last updated 2026-12-01._
 | dead: acquired and absorbed by Privateer (May 2024) after near-bankruptcy and layoffs | 1 |
 | dead: acquired and absorbed by OpenAI (April 2025), product wound down, founder now PM at OpenAI | 1 |
 | dead: acquired and absorbed by MotherDuck, announced 2026-08-25, both founders and team moved to MotherDuck; company no longer operates inde… | 1 |
+| dead: acquired and absorbed by Mintlify (announced helicone.ai/blog/joining-mintlify, dated 2026-03-03); founders Justin Torre and Cole Gott… | 1 |
 | dead: acquired and absorbed by Anaconda (July 2026), no longer an independent company to email | 1 |
 | dead/acquired: acquired and absorbed into CAMS (Computer Age Management Services) Mar 5 2023, now operates as a subsidiary; also operates as… | 1 |
 | dead/acquired: acquired and absorbed by CoreWeave for $1.7B, closed May 5 2025 — no longer an independent startup | 1 |
@@ -1408,10 +1404,12 @@ _Last updated 2026-12-01._
 | cannot support target comp — -1.2M pre-seed (Apr 2024), no revenue evidence found, ~4 employees (Prague) | 1 |
 | cannot support target comp — $1.6M total raised over 5 rounds, well under $2M bar, no revenue evidence | 1 |
 | cannot support target comp — $1.3M pre-seed (May 2025) and ~$330K est. ARR, both well under the $2M/revenue bar | 1 |
+| cannot support target comp -- total verifiable equity funding is ~EUR1.5M / ~$1.6M seed (Dec 2022, led by Elaia with Bessemer participating)… | 1 |
 | cannot support target comp -- only 00K YC funding (Sep 2025), no revenue evidence | 1 |
 | cannot support target comp -- only 00K YC accelerator funding disclosed (Jan 2026), no revenue evidence | 1 |
 | cannot support target comp -- no funding beyond standard YC F25 deal found; revenue figure (~684K) only from an unverified third-party estim… | 1 |
 | cannot support target comp -- no funding amount disclosed beyond YC backing, no revenue evidence | 1 |
+| cannot support target comp -- funding reports conflict and most reliable trackers (VCBacked, StartupHub) show only ~$500K total raised at pr… | 1 |
 | cannot support target comp -- YC F26 batch, 2 employees, no funding beyond standard YC deal found, no revenue evidence | 1 |
 | cannot support target comp -- .3M pre-seed (most consistent figure across sources), below the M threshold, no revenue evidence | 1 |
 | cannot support target comp - total funding ~$556K over 5 rounds (Venture Catalysts-led seed, Oct 2024 ~$174K tranche), well below the ~$2M b… | 1 |
@@ -1432,6 +1430,7 @@ _Last updated 2026-12-01._
 | cannot support target comp - no funding beyond YC standard deal found, no revenue evidence (2-person team, YC S26) | 1 |
 | cannot support target comp - funding unverifiable; multiple unrelated companies also named Valent confound public records, no reliable finan… | 1 |
 | cannot support target comp - funding unknown beyond standard YC F25 deal, no revenue evidence | 1 |
+| cannot support target comp - funding figures conflicting/unverifiable across sources (Caplight lists ~$1M total funding for steel.dev; a wid… | 1 |
 | cannot support target comp - company only days old (YC W26), funding unknown, no revenue evidence | 1 |
 | cannot support target comp - Series A confirmed (Crunchbase) with 8 institutional investors incl. Peak XV, Makers Fund, HF0, Soma Capital, b… | 1 |
 | cannot support target comp - 00K total raised (YC + angels), below M threshold, no revenue evidence | 1 |
@@ -1460,6 +1459,7 @@ _Last updated 2026-12-01._
 | acquired and absorbed by Nurix AI (announced July 2026) - dead as independent company | 1 |
 | acquired and absorbed by Energy Aspects (May 2026) - dead as independent company | 1 |
 | acquired and absorbed by Coralogix, Dec 2024 - no longer an independent company | 1 |
+| acquired and absorbed -- Harvey acquired Guardrails AI, announced Sept 9, 2026 (harvey.ai/blog/guardrails-ai-joins-harvey); co-founders Shre… | 1 |
 | acquired and absorbed (Palo Alto Networks completed acquisition May 29, 2026, integrated into Prisma AIRS; no longer an independent startup) | 1 |
 | Series C, 75M raised, 634 employees — far past Series B / 200-person cap, large slow-growing devtools company at this stage | 1 |
 | Gate3/Gate4 fail: no funding beyond generic YC backing found (no $2M+ raise, no revenue evidence) AND stalled/dormant signal — founders Seba… | 1 |
@@ -1507,7 +1507,7 @@ _Last updated 2026-12-01._
 | theme:iit-founders-global | IIT-founder-led AI startups in US and Europe | 2026-09-30 | 3 | 18 |
 | theme:llm-eval | LLM eval and observability | 2026-11-30 | 3 | 44 |
 | theme:memory-context | Memory and context systems | 2026-12-01 | 3 | 33 |
-| theme:rag-docs | Document and RAG products | 2026-09-17 | 2 | 23 |
+| theme:rag-docs | Document and RAG products | 2026-12-01 | 3 | 33 |
 | theme:voice-ai | Voice AI | 2026-09-17 | 2 | 14 |
 | vertical:edtech-ai | Applied AI — edtech | 2026-09-18 | 2 | 25 |
 | vertical:fintech-ai | AI-first fintech | 2026-09-20 | 2 | 18 |
