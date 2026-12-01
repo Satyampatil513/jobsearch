@@ -1,10 +1,19 @@
 # Job search pipeline — results
 
-_Last updated 2026-11-30._
+_Last updated 2026-12-01._
 
-**800** companies seen total — **355** enriched, **415** rejected, **30** still queued.
+**810** companies seen total — **366** enriched, **404** rejected, **40** still queued.
 
 ## Outreach queue — email these
+
+### Session: 2026-12-01
+
+| Session | Score | Company | Who to contact | Angle |
+|---|---|---|---|---|
+| 2026-12-01 | 78.0 | Confido Health (confido.health) | Chetan Reddy, Co-founder & CEO — no public email found via scripts/find_contacts.py (no public GitHub presence); LinkedIn URL not located in… | 1) Open with Confido Health's $12.5M Series A extension (Z47-led, reported Oct 2026, bringing total Series A to $22.5M) and its real Bengalu… |
+| 2026-12-01 | 76.0 | Pinegap (pinegap.ai) | Ankit Varmani, Co-founder — no public email found via scripts/find_contacts.py (no public GitHub presence); reach via LinkedIn (search 'Anki… | 1) Open with Pinegap's $8M Series A (Aug 2026, Stellaris Venture Partners, valuation tripled since seed) and its active Bengaluru hiring (SD… |
+| 2026-12-01 | 57.0 | Browser Use (browser-use.com) | No verifiable email found (find_contacts.py found no public GitHub commit addresses for browser-use.com). Best contact: Magnus Müller (CEO) … | Open with Browser Use's viral growth as the agent-browser-control layer behind products like Manus, and the March 2025 $17M Felicis-led seed… |
+| 2026-12-01 | 43.0 | Arcade.dev (arcade.dev) | Sam Partee, co-founder & CTO — LinkedIn: linkedin.com/in/sampartee (found via search, not independently re-verified on LinkedIn itself; no p… | Open with Arcade's recent $60M Series A (Jun 2026) and the Morgan Stanley/Wipro strategic backing — a strong signal the agent-tool-calling/a… |
 
 ### Session: 2026-11-30
 
@@ -485,6 +494,22 @@ _Last updated 2026-11-30._
 | 2026-08-17 | 47.0 | Steps AI (stepsai.co) | Reshmanth Jonnalagadda, Co-Founder. LinkedIn: https://ca.linkedin.com/in/reshmanth-jonnalagadda. No public email found - do not invent one. | 1. Open with: Steps AI ('AI Agents That Sell, Support, and Act') is a bootstrapped, 29-person agentic-AI product company with an open Softwa… |
 
 ## Ranked candidates
+
+### Session: 2026-12-01
+
+| Session | Tier | Score | Company | Domain | Location | Funding | Last round | Headcount | Sector | Risk flags | Careers |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-01 | B | 78.0 | Confido Health | confido.health | Jersey City, NJ, US (HQ) with a real engineering presence in Bengaluru, India (Director of Engineering role based in Bengaluru, hybrid, per … | ~$22.5-25.5M total (sources vary: Inc42 says Series A extension brought total Series A funding to $22.5M; AlleyWatch puts total funding at $… | $12.5M Series A extension led by Z47, reported Oct 2026 (per Inc42/AlleyWatch), following a $10M Series A reported Sep 2025 (Axios) and a $3… | ~48 employees as of May 2026 (Caplight), up 20% QoQ from ~40 — slightly above the 5-40 sweet-spot band but still small enough for founder-le… | Applied AI — healthtech | Searched explicitly for layoffs, down round, founder departure, shutdown signals — none found as of this run (search date 2026-12-01). Fundi… | unknown — official careers page not located; roles found via https://wellfound.com/company/confido-health-2 and https://www.uplers.com/compa… |
+| 2026-12-01 | B | 76.0 | Pinegap | pinegap.ai | New York, US (HQ) with a technology centre in Bengaluru, India (per YourStory, Aug 2026) | ~$10.5M (Inc42 lists $13.00M total across 3 rounds; CB Insights/PitchBook show only the $2.5M seed, likely not yet updated post-Series A) | $8M Series A, announced Aug 2026, led by Stellaris Venture Partners with Inventus Capital, Silicon Valley Quad, DeVC participating — more th… | unknown exact count — actively hiring multiple backend/AI engineering roles (SDE3, Staff Engineer, Software Engineer backend) in Bengaluru a… | AI-first fintech | Searched explicitly for layoffs, shutdown, founder departure — none found as of this run (search date 2026-12-01). Funding totals conflict m… | unknown — no official careers page found; roles surfaced via foundit.in, ziprecruiter.in and jobs.weekday.works aggregator listings |
+| 2026-12-01 | C | 57.0 | Browser Use | browser-use.com | San Francisco, US (YC W25) | $17M | $17M seed, announced 2025-03-23, led by Felicis with A Capital, Nexus Ventures, Y Combinator, Paul Graham, Liquid2, SV Angel, Pioneer Fund (… | 6-8 (per browser-use.com/careers: 'six people at an eight-figure annualized run rate'; search snippet) | AI-native infrastructure and devtools | No Series A announced since the March 2025 seed (~21 months, under the 24-month stale-funding threshold but worth watching); company's own c… | [link](https://browser-use.com/careers) |
+| 2026-12-01 | C | 43.0 | Arcade.dev | arcade.dev | San Francisco, California, US | ~$72M reported total (sources disagree: $60-86M across Yespress/AIWeekly ~$72M, Caplight $86M, Dealroom range $50-100M) — treat exact total … | Series A, $60M, announced Jun 15-16 2026, led by SYN Ventures with strategic investment from Morgan Stanley and Wipro | ~17-40 (Built In profile shows 40 as of a Jul 2026 update, up from an earlier 17; ZoomInfo lists 11-50) | AI-native infrastructure and devtools | None found — actively searched for layoffs/down-round/founder-departure signals and found none; funding is recent (~6 months old as of this … | [link](https://arcade.dev (careers page not directly confirmed; Built In job listing used as evidence of active hiring)) |
+| 2026-12-01 | C | 35.0 | Finster AI | finster.ai | London, UK (primary, per most sources and CB Insights address); New York office opened mid-2025 for US expansion, led by Chris Andrews (ex-M… | ~$15-17M combined Seed+Series A (sources conflict: PYMNTS/fintech.global/pulse2 say $15M combined Oct 2025; CB Insights lists $16.75M over 4… | $15M combined Seed+Series A, announced Oct 20, 2025 (FinTech Collective led Series A, Peak XV Partners led Seed, Hoxton Ventures also partic… | unknown — not found in any source | AI-first fintech | Searched explicitly for layoffs, down round, founder departure, shutdown signals — none found as of this run (search date: 2026-12-01). Fund… | unknown — official careers page not found in search results; role found via https://outscal.com/job/ai-engineer-at-finster-in-london-united-… |
+| 2026-12-01 | C | 33.0 | Browserbase | browserbase.com | San Francisco, US | ~$67.5M (CB Insights) | $40M Series B led by Notable Capital, reported June 2025 (one source) / April 2025 (another) at a $300M valuation — 18-20 months old as of D… | 61 to 80, growing (Caplight, as of 2026-06-30); earlier 2025 estimates (Contrary Research 45, Latka 40) show steady growth | AI-native infrastructure and devtools | None found — actively growing headcount and hiring across functions, no layoffs/down-round/founder-exit signal found. Sources: https://www.c… | [link](https://www.browserbase.com/careers) |
+| 2026-12-01 | C | 28.0 | Anon | anon.com | unknown — not confirmed in search results (US-based per investor USV) | $6.5M (per 2024 BusinessWire release); one secondary source (startuphub.ai) claims $7M, unconfirmed | Seed, announced 2024-04-24 (CB Insights dates the underlying round 2023-12-31), led by USV with Abstract Ventures, Impatient Ventures, ex/an… | unknown — not found in search results | AI-native infrastructure and devtools | Stale funding: last round ~32 months old with no newer raise found (source: businesswire.com/news/home/20240424160030/en/). Positioning inco… | unknown |
+| 2026-12-01 | C | 26.0 | CrewAI | crewai.com | San Francisco, US (one weaker source lists São Paulo, Brazil) | $18M (combined inception + Series A, per analyticsindiamag.com) | Series A, reported as either $12.5M (2024-10-22, TechCrunch) or $18M total (2024-11-21, analyticsindiamag.com) led by Insight Partners; ~25 … | 73 (TipRanks, 2026-07-20) to 86 (Revelio Labs, 2026-03) — conflicting estimates, mostly North America | AI-native infrastructure and devtools | Last disclosed round dated Oct/Nov 2024 — ~25 months old as of Dec 2026, over the 24-month stale-funding threshold, with no newer round foun… | [link](https://app.welcometothejungle.com/companies/CrewAI) |
+| 2026-12-01 | C | 19.0 | Letta | letta.com | Berkeley / San Francisco, California, US | $10M | Seed, Sep 23 2024, led by Felicis | ~15-20 (Dealroom: 17; Yespress: ~16; Built In: 6 — sources disagree, used the more recent/consistent Dealroom figure) | AI-native infrastructure and devtools | Stale-funding risk: only disclosed round is $10M seed (Sep 2024, ~27 months old as of Dec 2026), no newer round found despite active search … | [link](https://www.letta.com/careers) |
+| 2026-12-01 | C | 10.0 | Toolhouse | toolhouse.ai | Oakland, California, US | $2.1M | Pre-seed, Sep 2024 (Ganas Ventures, 500 Global, Ride Home Fund, Vento) | ~14-16 (Built In / EveryDev, as of ~Feb 2026) | AI-native infrastructure and devtools | Stale-funding risk: only disclosed round is $2.1M pre-seed (Sep 2024, ~27 months old as of Dec 2026); no newer round found despite active se… | [link](https://toolhouseai.notion.site/toolhouse-careers) |
+| 2026-12-01 | C | 8.0 | Airtop | airtop.ai | San Jose, California, US | ~$38-39M total (Komo: ~$39M; Massive 2025 list: ~$38.8M) across the Switchboard + Airtop history | Series A — date disputed: Caplight dates a Series A to Jul 27, 2022 (likely the pre-pivot Switchboard round); VCBacked separately lists a Ju… | unknown — no figure found in this check | AI-native infrastructure and devtools | Funding-recency unclear: trackers disagree on round date (Caplight: Series A Jul 2022, likely pre-pivot Switchboard-era; VCBacked: undisclos… | unknown |
 
 ### Session: 2026-11-30
 
@@ -1132,7 +1157,9 @@ _Last updated 2026-11-30._
 | not an AI-native software company — procurement/supplier-relationship-management SaaS with AI as an added feature, not the core product; als… | 1 |
 | not an AI-native software company — physical neurotech wearable headphone device (hardware), AI is a feature not the product | 1 |
 | not an AI-native software company — e-signature/eStamp/document infrastructure platform, no meaningful AI/ML core | 1 |
+| not an AI-native software company — durable execution / distributed-systems workflow runtime (Flink-creator team); CEO states it was 'never … | 1 |
 | not an AI-native software company — core product is an online dispute resolution (mediation/arbitration/negotiation) workflow platform; AI-n… | 1 |
+| not an AI-native software company — core product is an embedded/serverless analytical database engine (Rust, Parquet-on-object-storage); mar… | 1 |
 | not an AI-native software company — core product is a purpose-built AI-networking switching ASIC (semiconductor/networking hardware); founde… | 1 |
 | not an AI-native software company — core product is a debt collection/recovery SaaS platform (predictive dialing, litigation workflows); AI/… | 1 |
 | not an AI-native software company — core product is AI-powered security camera hardware + NVR appliances (Intelligent Video Recorder w/ NVID… | 1 |
@@ -1186,32 +1213,17 @@ _Last updated 2026-11-30._
 | no remote evidence: YC/SF-based, careers page suggests general remote flexibility but no worldwide/global/India-specific statement found | 1 |
 | no remote evidence: SF-based, no India presence, remote policy, or India-eligible job posting found | 1 |
 | no remote evidence: SF-based YC company, hybrid remote/onsite for existing team but no India or remote-worldwide statement found | 1 |
-| no remote evidence: SF-based YC W26, all posted roles (Founding AI/ML Research Engineer, Founding GTM Engineer) explicitly require San Franc… | 1 |
 | no remote evidence: Paris-based (Alex Combessie), no India presence or remote-worldwide statement found | 1 |
 | no remote evidence: NYC/Tel Aviv based (Opik/Comet ML), no India presence or remote-worldwide statement found | 1 |
 | no remote evidence: NYC-based, no India presence or remote-worldwide statement found | 1 |
 | no remote evidence: NYC in-person office culture explicitly described, no India or remote-worldwide evidence found | 1 |
 | no remote evidence: Menlo Park-based; only signal found was a generic multi-location web3.career job listing template naming Bengaluru among… | 1 |
-| no remote evidence: HQ New York, US, no India presence or remote-international signal found | 1 |
-| no remote evidence: HQ Jersey City, US, no India presence or remote-international signal found despite Indian-origin founder | 1 |
 | no remote evidence: Boulder CO-based, explicitly prefers on-site with periodic Boulder visits required even for remote exceptions, no India … | 1 |
-| no remote evidence — HQ San Francisco, co-founder based Singapore, no India presence, remote policy, or hiring signal found | 1 |
-| no remote evidence — HQ SF, team described as distributed/remote-friendly but no concrete India/APAC job post, employee, or EOR evidence fou… | 1 |
-| no remote evidence — HQ SF, roles are hybrid 4-days-onsite/1-day-remote SF only, no India evidence | 1 |
-| no remote evidence — HQ SF, explicit in-person 5-days/week policy per HN/Glassdoor/Indeed postings, no India path | 1 |
-| no remote evidence — HQ SF, engineering roles explicitly SF in-person culture, no India/APAC/EOR evidence found | 1 |
-| no remote evidence — HQ SF, careers page explicitly in-office SF culture (25%+ relocated for the job), no India/remote-worldwide evidence fo… | 1 |
-| no remote evidence — HQ SF (YC W25), no India/APAC job posts, no India employee, no EOR mention found | 1 |
-| no remote evidence — HQ Oakland CA, no India/global-remote job posts, no India employees or EOR evidence found | 1 |
-| no remote evidence — HQ New York/London, 8 open engineering roles found but none mention remote-India or global-remote eligibility; no India… | 1 |
-| no remote evidence — HQ Berlin, only remote role found is US-restricted (Forward Deployed Engineer, USA-remote), no India evidence | 1 |
 | no remote evidence - Tel Aviv HQ, no India/APAC signal found | 1 |
 | no remote evidence - SF HQ, remote roles explicitly limited to Remote (US) | 1 |
 | no remote evidence - SF HQ, no India/APAC signal found | 1 |
 | no remote evidence - SF HQ, explicitly requires NA timezone overlap at this stage | 1 |
 | no remote evidence - NYC HQ, no India/APAC signal found | 1 |
-| no remote evidence (HQ San Jose, Bay-Area-only team) plus stale-funding risk (cited rounds ~4yrs old, tied to prior entity Switchboard, no n… | 1 |
-| no remote evidence (HQ Prague, 4 employees, no India/EOR signal) and cannot support target comp (total funding only ~.07M pre-seed, below M … | 1 |
 | no funding/hiring/product/news signal in 12+ months: last funding 2022 seed under original web3 identity (Scale3 Labs), no 2025-2026 news, f… | 1 |
 | no funding, hiring or news signal in 12+ months: last funding ~April 2023 (~3.5 years old), 353 employees, no 2025/2026 news, product launch… | 1 |
 | no funding, hiring or news signal in 12+ months: last announced round is Series A $5M on 2023-03-29 (~3.5 years old, stale), 0 open roles on… | 1 |
@@ -1370,6 +1382,7 @@ _Last updated 2026-11-30._
 | cannot support target comp — unfunded per Tracxn, NYC-based, no revenue evidence found | 1 |
 | cannot support target comp — unfunded per Tracxn, Bengaluru-based, no revenue evidence found | 1 |
 | cannot support target comp — unfunded (per Tracxn), no revenue evidence found | 1 |
+| cannot support target comp — total funding ~M (Caplight; YC W26 accelerator + small seed, no corroborated General Catalyst/Nexus/PeakXV roun… | 1 |
 | cannot support target comp — total funding $583K across 3 rounds since 2016, no revenue evidence found | 1 |
 | cannot support target comp — total funding $292K across 3 rounds (last round Nov 2020), 29 employees, no revenue evidence | 1 |
 | cannot support target comp — stealth, no disclosed funding round found; claims 'paying enterprise customers' but no verifiable revenue figur… | 1 |
@@ -1392,6 +1405,7 @@ _Last updated 2026-11-30._
 | cannot support target comp — Lytmus AI raised only ₹5cr (~$550K) pre-seed (Jun 2026, Boundless Ventures), no revenue evidence (17K users, mo… | 1 |
 | cannot support target comp — Bloomy is YC S26 batch, founded 2026, only the standard YC check (~$125-500K) found, no other disclosed round; … | 1 |
 | cannot support target comp — 17+ named angel/fund investors but no disclosed funding amount found anywhere, and no revenue evidence; undiscl… | 1 |
+| cannot support target comp — -1.2M pre-seed (Apr 2024), no revenue evidence found, ~4 employees (Prague) | 1 |
 | cannot support target comp — $1.6M total raised over 5 rounds, well under $2M bar, no revenue evidence | 1 |
 | cannot support target comp — $1.3M pre-seed (May 2025) and ~$330K est. ARR, both well under the $2M/revenue bar | 1 |
 | cannot support target comp -- only 00K YC funding (Sep 2025), no revenue evidence | 1 |
@@ -1492,7 +1506,7 @@ _Last updated 2026-11-30._
 | theme:devtools-cli | AI devtools, CLI and developer-workflow startups (maps to CLAI) | 2026-09-29 | 3 | 19 |
 | theme:iit-founders-global | IIT-founder-led AI startups in US and Europe | 2026-09-30 | 3 | 18 |
 | theme:llm-eval | LLM eval and observability | 2026-11-30 | 3 | 44 |
-| theme:memory-context | Memory and context systems | 2026-09-17 | 2 | 23 |
+| theme:memory-context | Memory and context systems | 2026-12-01 | 3 | 33 |
 | theme:rag-docs | Document and RAG products | 2026-09-17 | 2 | 23 |
 | theme:voice-ai | Voice AI | 2026-09-17 | 2 | 14 |
 | vertical:edtech-ai | Applied AI — edtech | 2026-09-18 | 2 | 25 |
