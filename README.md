@@ -1,10 +1,24 @@
 # Job search pipeline — results
 
-_Last updated 2026-12-01._
+_Last updated 2026-12-02._
 
-**820** companies seen total — **373** enriched, **397** rejected, **50** still queued.
+**839** companies seen total — **386** enriched, **396** rejected, **57** still queued.
 
 ## Outreach queue — email these
+
+### Session: 2026-12-02
+
+| Session | Score | Company | Who to contact | Angle |
+|---|---|---|---|---|
+| 2026-12-02 | 54.0 | Chamelio (chamelio.com) | Alex Zilberman, CEO & Co-founder - no verified email or LinkedIn URL found; recommend a direct LinkedIn search for 'Alex Zilberman Chamelio'… | Open with the $26M Series A (Sept 2026) and the reported 4x ARR growth - a strong applied-AI-in-a-vertical story. Ask about the Legal Engine… |
+| 2026-12-02 | 43.0 | MyDecisive (mydecisive.ai) | Ari Zilka, Founder & CEO - no verified email or LinkedIn URL found; recommend a direct LinkedIn search for 'Ari Zilka MyDecisive' | Open with the July 2026 stealth exit and $12M seed for the open-source SmartHub AI-DevOps platform - a strong devtools/infra angle. Ask abou… |
+| 2026-12-02 | 42.0 | Guava (goguava.ai) | Omri Dahan, Co-founder & CEO - no verified email or LinkedIn URL found; a 'Connect' link exists on voiceaispace.com's Guava listing but the … | Open with the Daytona voice model launch (Sept 2026) and the $12.5M seed (Nov 2026, very fresh) - direct domain overlap with voice AI. Ask a… |
+| 2026-12-02 | 41.0 | Sable (withsable.com) | Nim Ravid, CEO & Co-founder - no verified email or LinkedIn URL found; recommend a direct LinkedIn search for 'Nim Ravid Sable' | Open with the $45M Sequoia/8VC round (July 2026) and the Notion/Decagon customer wins. Apply to or ask about the AI Engineer, Generalist or … |
+| 2026-12-02 | 39.0 | Obin AI (obin.ai) | Lak Lakshmanan, CTO & Co-founder (or Apoorv Saxena, CEO) - no verified email or LinkedIn URL found; recommend a direct LinkedIn search for '… | Open with the March 2026 stealth-exit seed and the Fei-Fei Li / Lukasz Kaiser angel backing - a strong signal of technical credibility worth… |
+| 2026-12-02 | 35.0 | BOB (joinbob.ai) (joinbob.ai) | Jason Brill, CTO & Co-founder (or Adam Wininger, CEO) - no verified email or LinkedIn URL found; recommend applying directly to the Founding… | Open with BOB's October 2026 seed (Thiel/Mischief-backed) and the September 2026 private beta launch. Apply to or ask about the Founding Pla… |
+| 2026-12-02 | 35.0 | August (august.law) | Thomas Bueler-Faudree, CEO & Co-founder - no verified email or LinkedIn URL found; recommend a direct LinkedIn search for 'Thomas Bueler-Fau… | Open with the January 2026 self-serve platform launch - a good signal the company is still actively building a year after its seed. Ask abou… |
+| 2026-12-02 | 33.0 | Inhouse (inhouse.ai) | Ryan Wenger, Co-founder - no verified email or LinkedIn URL found; recommend a direct LinkedIn search for 'Ryan Wenger Inhouse' | Open with the February 2026 seed and the move toward a proactive 'legal operating system' with agentic AI. Ask about an engineering role on … |
+| 2026-12-02 | 32.0 | Synthetic (synthetic.ai) | Ian Crosby, Founder & CEO - no verified email or LinkedIn URL found; recommend a direct LinkedIn search for 'Ian Crosby Synthetic' | Open with the Khosla-led $10M seed (May 2026) and the 'no human bookkeepers' AI-native thesis. Ask about an early engineering role helping c… |
 
 ### Session: 2026-12-01
 
@@ -494,6 +508,24 @@ _Last updated 2026-12-01._
 | 2026-08-17 | 47.0 | Steps AI (stepsai.co) | Reshmanth Jonnalagadda, Co-Founder. LinkedIn: https://ca.linkedin.com/in/reshmanth-jonnalagadda. No public email found - do not invent one. | 1. Open with: Steps AI ('AI Agents That Sell, Support, and Act') is a bootstrapped, 29-person agentic-AI product company with an open Softwa… |
 
 ## Ranked candidates
+
+### Session: 2026-12-02
+
+| Session | Tier | Score | Company | Domain | Location | Funding | Last round | Headcount | Sector | Risk flags | Careers |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-02 | C | 54.0 | Chamelio | chamelio.com | New York, NY (one in-office legal-quality role is based in Tel Aviv, suggesting a dual US/Israel presence) | ~$36M reported (Unite.ai); other trackers show $39.5M (AlleyWatch) or an outdated $13.5M (PitchBook, pre-Series A) - seed $10M + Series A $2… | Series A, $26M, led by Entree Capital with Work-Bench, Emerge Ventures and Bright Pixel Capital participating, announced 2026-09-22 | conflicting - Built In lists 38 employees; Dealroom gives a range of <100 | Applied AI vertical - legal AI | none found - fresh Series A (under 3 months old), named customer logos, reported ARR growth. No layoffs or negative signals found. | [link](https://builtin.com/company/chamelio/jobs) |
+| 2026-12-02 | C | 45.0 | Vitraya Technologies | vitraya.tech | Mohali, Punjab, India | ~$6.5-10M total, conflicting: INR 34 Cr pre-Series A (Inc42) vs $5M Series A led by StartupXseed (Outlook India) vs $4.1M Series A from Xcee… | Series A, dated ~29 Mar 2023 per CB Insights/press; a 2026-07-18 aggregator (af.net/theaiinsider) references an ADB Ventures SEED grant and … | unknown | Applied AI vertical - healthtech/insurtech | Funding figures conflict across three sources (INR 34 Cr vs $5M vs $4.1M) with no way to reconcile a true total; the only clearly-dated equi… | unknown |
+| 2026-12-02 | C | 43.0 | MyDecisive | mydecisive.ai | San Francisco, CA per Dealroom (not independently verified) | $12M seed (July 2026); a $48M valuation figure from one aggregator is unverified | Seed $12M, announced 2026-07-15 to 2026-07-21 (sources vary by a few days); lead investor disputed - Copper Sky Capital per most press, AZ-V… | ~19 employees per Dealroom (not independently verified against the company's own site) | AI-native infrastructure and devtools (priority sector 1) | Dealroom reports website traffic down 58.6% over the last three months (910 monthly visits) - could be normal early-stage noise post-launch … | unknown |
+| 2026-12-02 | C | 42.0 | Guava | goguava.ai | Los Angeles, CA | $12.5M seed | Seed $12.5M led by Acrew Capital, with Flourish Ventures, WillowTree Ventures, Clocktower Ventures and existing investor Commerce Ventures p… | unknown | Voice AI infrastructure | none found - fresh round days old at research time, named enterprise customers, active product shipping cadence. Note: a distinct domain (gu… | unknown |
+| 2026-12-02 | C | 41.0 | NeoCognition | neocognition.io | Palo Alto, CA (one source says San Francisco; one directory lists Columbus, Ohio, likely a research-origin artifact) | $40M seed (oversubscribed; Dealroom's $160M valuation is a third-party estimate, not disclosed by the company) | Seed, co-led by Cambium Capital and Walden Catalyst Ventures with Vista Equity Partners participating; announced 2026-04-21 (one outlet says… | ~10-15 (press: 'around 15 people now'; Built In: 13; one directory: 11-50), most hold PhDs | AI-native infrastructure - agent research (priority sector 1) | none found - well-capitalized, recent raise, no negative signals. Minor data inconsistency across directories on exact founding year/locatio… | unknown - listings found only via https://simplify.jobs/c/NeoCognition |
+| 2026-12-02 | C | 41.0 | Sable | withsable.com | San Francisco, CA | $45M | $45M led by Sequoia Capital and 8VC, announced 2026-07-16; other participants reportedly include BoxGroup, SV Angel, and founders of Suno, H… | conflicting estimates - Built In: 56; PitchBook: 15; FastAI Startup Jobs: 11-50 | AI-native SaaS/B2B - agentic sales/CS | none found - extremely well-capitalized for its age, strong named customers, no negative signals. | [link](https://builtin.com/company/sable/jobs) |
+| 2026-12-02 | C | 39.0 | Obin AI | obin.ai | conflicting - CB Insights lists San Francisco; press releases and Preqin list New York | $7M seed | Seed $7M led by Motive Partners, announced 2026-03-18; angel investors include Fei-Fei Li and Lukasz Kaiser | unknown | AI-first fintech (priority sector 4) | none found - well-capitalized, prestigious angels, no negative signals. Customer AUM claim ($1T+) is a company figure, not independently ver… | unknown |
+| 2026-12-02 | C | 35.0 | BOB (joinbob.ai) | joinbob.ai | Miami, FL (FundedIQ says Miami Beach specifically) | $5.5M per most sources (one aggregator, Windsor Drake, lists $6M) | Seed, led by Mischief (Zach/Zak Perret, Plaid co-founder), with Peter Thiel, Codie Sanchez, Mark Pincus and Karman Ventures participating; a… | 11-50 per FundedIQ (unverified) | AI-first fintech (priority sector 4) | none found - fresh round, concrete open role, no layoffs/negative signals. CEO's other venture ('Bank of Bots') noted as context, not a conf… | [link](https://builtin.com/company/bob/jobs) |
+| 2026-12-02 | C | 35.0 | August | august.law | New York, NY | $7M seed | Seed $7M led by NEA and Pear VC, announced 2025-08-05; backers include Afore Capital, Stanford Law School, and executives from OpenAI, Bain … | unknown | Applied AI vertical - legal AI | none found - no layoffs or negative signals; round is ~16 months old at time of research, approaching but not yet past the 24-month stale-fu… | unknown |
+| 2026-12-02 | C | 33.0 | Inhouse | inhouse.ai | Santa Monica or Los Angeles, CA (sources conflict on the exact city) | $5M seed | Seed $5M from Run Ventures, Royal Street Ventures, Switch, and Brian Liu (LegalZoom co-founder/former CEO), announced 2026-02-25 | unknown | Applied AI vertical - legal AI | none found - fresh round, no layoffs or negative signals. Marketing claims (2,000+ on-demand lawyers, cost savings) are company-reported and… | unknown |
+| 2026-12-02 | C | 32.0 | Synthetic | synthetic.ai | San Francisco, CA | $10M seed | Seed $10M led by Khosla Ventures, announced 2026-05-14, with Basis Set Ventures and operator-angels including Shopify CEO Tobi Lutke partici… | unknown | AI-first SaaS/B2B | Founder's prior company (Bench Accounting) collapsed abruptly in 2024 - explicitly cited by coverage as a trust concern for this new venture… | unknown |
+| 2026-12-02 | C | 28.0 | Chatsi | chatsi.ai | Salt Lake City, UT | ~$3M combined ($500K seed Jan 2025 + $2.5M seed-extension Oct 2026) | Seed financing commitment, $2.5M, led by Jonathan Ord (co-founder of DealerSocket), announced 2026-10-20/26 (date varies slightly by source) | unknown | Applied AI vertical - sales and support | none found - no layoffs/down-round, but overall funding and traction signal is thin relative to peers in this batch. | unknown |
+| 2026-12-02 | C | 27.0 | Vikk AI | vikkai.com | Long Beach, CA | $4.2M total ($700K pre-seed + $3.5M seed) | Seed, announced 2026-07-21; lead unclear - one tracker lists angel investors as lead (Ronson Shamoun, Joe Samo, Brad Jowell, Cooper Collins … | unknown | Applied AI vertical - legal AI / consumer legal-tech | No layoffs or negative signals found, but the round itself is small and angel-heavy with no named lead VC, and domain is ambiguous between v… | unknown |
 
 ### Session: 2026-12-01
 
@@ -1096,6 +1128,7 @@ _Last updated 2026-12-01._
 | stale funding risk and unclear runway: last substantial equity round was 2020 ($1M grant), most recent activity is a Sep-2025 grant/prize no… | 1 |
 | stale funding / questionable runway - total $2.84M raised, last round only $1.1M and closed Sep 2023 (~3yr old), no newer round found despit… | 1 |
 | stage/size — Series C (25M total, 00M valuation), 190-235 employees; exceeds target stage/size criteria (Series B only if under 200, sweet s… | 1 |
+| stage/size mismatch — Series B2+ company (~$23-32M cumulative across multiple rounds per CB Insights/Dealroom; latest confirmed $8.5M Series… | 1 |
 | stage/size exclusion: Series C, ~$73M raised, ~200-214 employees (LeadIQ/PitchBook) — past the Series-A/under-200-people ceiling for Series … | 1 |
 | stage/size exceeds criteria: Series C, 232 employees, no APAC/India remote signal (LA/NYC/Toronto only) | 1 |
 | stage too late — Series B+ (~$88.5-113M raised), ~350 employees, exceeds the 200-headcount cap for Series B-stage companies | 1 |
@@ -1173,6 +1206,7 @@ _Last updated 2026-12-01._
 | not an AI-native software company — Wealth OS/API platform for AMCs and distributors; product descriptions across multiple sources show fint… | 1 |
 | not an AI-native software company — RCS/SMS/MMS messaging API and SDK infrastructure, no AI/ML core to the product — Gate 1 permanent exclus… | 1 |
 | not an AI-native software company — GrowthX is a membership community/accelerator (growthx.club) and a related AI-enabled content-marketing … | 1 |
+| not an AI-native software company — AnyoneAI is an ML/AI bootcamp and job-placement service for LatAm developers (pay-after-you-get-a-job mo… | 1 |
 | not an AI-native software company -- builds/operates AI-native law firms; product is legal services (replacing the billable hour), not softw… | 1 |
 | not an AI-native software company -- IP enforcement legal services business (per-campaign pricing, NDA audits, counsel-supervised filings), … | 1 |
 | not an AI-native software company -- AI-native immigration law firm; product sold is legal services, not software (Gate 1) | 1 |
@@ -1219,8 +1253,6 @@ _Last updated 2026-12-01._
 | no verifiable company or product found for this domain on re-check; unreachable/unidentifiable domain | 1 |
 | no verifiable company or product found for this domain (reconfirmed on a second research pass — domain appears dead/unused) | 1 |
 | no funding/hiring/product/news signal in 12+ months: last funding .3M seed Oct 2022 (Scale3 Labs), last known product activity a June 2024 l… | 1 |
-| no funding, hiring or news signal in 12+ months: last funding ~April 2023 (~3.5 years old), 353 employees, no 2025/2026 news, product launch… | 1 |
-| no funding, hiring or news signal in 12+ months: last announced round is Series A $5M on 2023-03-29 (~3.5 years old, stale), 0 open roles on… | 1 |
 | marketing/consulting agency (AI-powered digital marketing agency for fintech/AI companies), not an AI-native software product — services har… | 1 |
 | location: hiring is Mumbai-onsite (Backend/Frontend/SDE roles all listed Mumbai), no remote-within-India or remote-international evidence fo… | 1 |
 | location: corporate office in Noida per Gate 2 exclusion list | 1 |
@@ -1314,7 +1346,6 @@ _Last updated 2026-12-01._
 | dead — acquired and absorbed by Automattic (Dec 2024); CodeWP/AgentWP discontinued in current form, founding team joined Automattic | 1 |
 | dead — acquired and absorbed by Automattic (Dec 2024), same company as codewp.ai (WPAI Inc) | 1 |
 | dead - acquired and absorbed into HaystackID; total funding only $500K and the company no longer operates independently. | 1 |
-| cannot verify company identity or product — no discoverable company website, product description, or funding info despite multiple searches;… | 1 |
 | cannot verify as an independent company: all evidence found describes K-Dense as Biostate AI's 'K-Dense Beta' research-agent product line, n… | 1 |
 | cannot verify ability to pay 25-30+ LPA — no funding figures found for Awear AI (smart-glasses software platform, founder Ash Saulsbury); st… | 1 |
 | cannot support target comp: €1.3M seed (Apr 2026, 4Founders Capital), below $2M Gate 3 threshold; no disclosed current revenue/ARR, only a f… | 1 |
@@ -1508,7 +1539,7 @@ _Last updated 2026-12-01._
 | theme:llm-eval | LLM eval and observability | 2026-11-30 | 3 | 44 |
 | theme:memory-context | Memory and context systems | 2026-12-01 | 3 | 33 |
 | theme:rag-docs | Document and RAG products | 2026-12-01 | 3 | 33 |
-| theme:voice-ai | Voice AI | 2026-09-17 | 2 | 14 |
+| theme:voice-ai | Voice AI | 2026-12-02 | 3 | 33 |
 | vertical:edtech-ai | Applied AI — edtech | 2026-09-18 | 2 | 25 |
 | vertical:fintech-ai | AI-first fintech | 2026-09-20 | 2 | 18 |
 | vertical:healthtech-ai | Applied AI — healthtech | 2026-09-20 | 2 | 30 |
