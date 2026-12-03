@@ -1,10 +1,24 @@
 # Job search pipeline — results
 
-_Last updated 2026-12-02._
+_Last updated 2026-12-03._
 
-**854** companies seen total — **393** enriched, **404** rejected, **57** still queued.
+**869** companies seen total — **403** enriched, **407** rejected, **59** still queued.
 
 ## Outreach queue — email these
+
+### Session: 2026-12-03
+
+| Session | Score | Company | Who to contact | Angle |
+|---|---|---|---|---|
+| 2026-12-03 | 70.0 | Hyperspell (hyperspell.com) | Conor Brennan-Burke, Founder & CEO - no email found; LinkedIn not verified in this research, search 'Conor Brennan-Burke Hyperspell LinkedIn… | 1) Open with their YC F25 batch and the live 'Founding AI Engineer' posting. 2) Lead directly with CLAI - his own context-aware CLI AI assis… |
+| 2026-12-03 | 66.0 | SageOx (sageox.ai) | unknown - no public email found; LinkedIn for Milkana Brace, Ajit Banerjee, or Ryan Snodgrass not verified in this research | 1) Open with the $15M Canaan-led seed (announced ~2026-05-06) and the 'agentic context infrastructure' framing. 2) Lead directly with CLAI -… |
+| 2026-12-03 | 62.0 | Judgment Labs (judgmentlabs.ai) | Alex Shan, Co-Founder & CEO - no public email found via commit mining; LinkedIn not verified in this research, search 'Alex Shan Judgment La… | 1) Open with the $32M Lightspeed/Greenoaks round announced 2026-05-12 and their open-source Judgeval SDK. 2) Ask about founding/early engine… |
+| 2026-12-03 | 61.0 | Euno (euno.ai) | Sarah Levy (CEO) or Eyal Firstenberg (CTO) - no public email found; LinkedIn not verified in this research | 1) Open with the $23M Series A (Sept 9, 2026, led by N47) and the Gartner Coolest Vendor Innovations recognition. 2) Lead with CLAI's RAG/co… |
+| 2026-12-03 | 60.0 | HydraDB (hydradb.com) | unknown - no named founders found; try the project's GitHub org (github.com/hydra-db) or the company LinkedIn page directly | 1) Open with the reported $6.5M seed (Mar 2026) and the open-sourced graph-based agent-memory core. 2) Lead with his Neo4j/Cypher experience… |
+| 2026-12-03 | 59.0 | Subconscious (subconscious.dev) | unknown - no named founder confirmed; try the company LinkedIn page or the MassVentures portfolio page | 1) Open with the $5.1M MassVentures-led pre-seed/seed (Aug/Sept 2026) and their inference-efficiency pitch for long-running agents. 2) Lead … |
+| 2026-12-03 | 57.0 | Kolena (kolena.com) | Mohamed Elgendy, Co-Founder & CEO - no public email found; LinkedIn not verified in this research, search 'Mohamed Elgendy Kolena LinkedIn' | 1) Open acknowledging Kolena's ML-testing platform (TechCrunch coverage of the 2023-09-26 raise) and ask whether they're still actively hiri… |
+| 2026-12-03 | 56.0 | Uvi (legal entity reported as Naboo Research Ltd.) (uvi.ai) | unknown - no founder named in available sources; verify via uvi.io directly before outreach | 1) Open with the $7.5M seed (Oct 14, 2026, CT Innovations/Cardumen) and name-drop their monday.com/Lemonade/Melio traction. 2) Lead with CLA… |
+| 2026-12-03 | 55.0 | Subquadratic (product: SubQ) (subq.ai) | Justin Dangel, CEO - no email found; LinkedIn not verified in this research, search 'Justin Dangel Subquadratic LinkedIn' | 1) Open with the $29M seed (announced 2026-05-05) and the 12M-token context window claim. 2) Lead with backend/FastAPI + LLM API work (Ranki… |
 
 ### Session: 2026-12-02
 
@@ -509,6 +523,21 @@ _Last updated 2026-12-02._
 | 2026-08-17 | 47.0 | Steps AI (stepsai.co) | Reshmanth Jonnalagadda, Co-Founder. LinkedIn: https://ca.linkedin.com/in/reshmanth-jonnalagadda. No public email found - do not invent one. | 1. Open with: Steps AI ('AI Agents That Sell, Support, and Act') is a bootstrapped, 29-person agentic-AI product company with an open Softwa… |
 
 ## Ranked candidates
+
+### Session: 2026-12-03
+
+| Session | Tier | Score | Company | Domain | Location | Funding | Last round | Headcount | Sector | Risk flags | Careers |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-03 | B | 70.0 | Hyperspell | hyperspell.com | unknown exact city (YC-backed, US-based inferred) | Disputed across sources: CB Insights lists $5.7M total; Neuronfeed lists a $500K seed dated Jan 2025. Treating CB Insights total as more cre… | Seed, ~Jan 2025 (date per Neuronfeed, amount disputed) | ~6 (YC company profile, Team Size: 6) | AI-native infrastructure and devtools | Funding figures inconsistent across sources ($500K to $5.7M) - treat total as uncertain. No layoffs/shutdown/negative signals found. | [link](https://www.ycombinator.com/companies/hyperspell/jobs) |
+| 2026-12-03 | B | 66.0 | SageOx | sageox.ai | Seattle, WA | $15M seed | Seed, announced ~2026-05-06, led by Canaan Partners with A.Capital, Pioneer Square Labs, and Founders' Co-op participating | small, explicitly kept lean ('intentionally lean team,' relying heavily on agentic teammates; exact count unknown) | AI-native infrastructure and devtools | none found - searched for layoffs/negative signals, none surfaced | unknown |
+| 2026-12-03 | C | 62.0 | Judgment Labs | judgmentlabs.ai | San Francisco, CA | $32M combined seed + Series A | Seed led by Lightspeed Venture Partners + Series A co-led by Greenoaks and Lightspeed, announced 2026-05-12 (Pulse2, SalesTechStar); reporte… | ~20-24 (reported range across sources) | AI-native infrastructure and devtools | none found - actively searched for layoffs, down-round, founder departure news (Dec 2026); none surfaced | unknown |
+| 2026-12-03 | C | 61.0 | Euno | euno.ai | US and Israel (dual presence reported) | $29M total ($6.25M seed + $23M Series A) | Series A, $23M, announced 2026-09-09, led by N47 with existing investor 10D participating; angel investors include Wiz co-founder Yinon Kost… | ~30, across the US and Israel, expected to double by end of 2026 | AI-native infrastructure and devtools | none found - searched for layoffs/negative signals, none surfaced | unknown |
+| 2026-12-03 | C | 60.0 | HydraDB | hydradb.com | conflicting - CB Insights lists Lewes, Delaware (likely just incorporation state); VCBacked lists San Francisco, CA | $6.5M seed | Seed, reported Mar 2026 (date given by Blockchain.News coverage dated 2026-06-01 citing a social post); no primary press release found | unknown | AI-native infrastructure and devtools | Funding only verified via secondary aggregators, not a primary company announcement - treat total/date as moderately uncertain. No negative … | unknown |
+| 2026-12-03 | C | 59.0 | Subconscious | subconscious.dev | Cambridge, MA | $5.1M combined pre-seed and seed | Pre-seed + seed, dated Aug or Sept 2026 (sources disagree on exact month), led by MassVentures | unknown | AI-native infrastructure and devtools | none found - searched for layoffs/negative signals, none surfaced. Founder identity unclear, which also limits outreach confidence. | unknown |
+| 2026-12-03 | C | 57.0 | Kolena | kolena.com | San Francisco, CA | $15-21M (sources disagree; CB Insights lists $21M Series A total, TechCrunch/SiliconANGLE report the $15M round itself) | Series A, dated 2023-09-26 per TechCrunch/SiliconANGLE (CB Insights lists 2023-07-17); reportedly led in part by Lobby Capital per Pulse2 | ~24 (Employbl) | AI-native infrastructure and devtools | Stale funding risk - last confirmed round is >2 years old (Sept 2023) with no newer raise found, runway is questionable. Actively searched f… | unknown |
+| 2026-12-03 | C | 56.0 | Uvi (legal entity reported as Naboo Research Ltd.) | uvi.ai | unknown | $7.5M seed | Seed, announced 2026-10-14, led by CT Innovations and Cardumen with Mana VC, 91 Ventures, and Gaingles VC participating | unknown | AI-native infrastructure and devtools | Domain discrepancy: this record was enqueued under uvi.ai, but every source found points to uvi.io as the real site (legal entity reported a… | unknown |
+| 2026-12-03 | C | 55.0 | Subquadratic (product: SubQ) | subq.ai | Miami, FL | $29M seed (one source says $25M; most agree on $29M) | Seed, emerged from stealth 2026-05-05, investors include Javier Villamizar, Justin Mateen, and early backers of Anthropic, OpenAI, Stripe, a… | unknown - described only as a 'tiny Miami-based startup' (MIT Technology Review) | AI-native infrastructure and devtools | Technical claims are publicly contested - at least one independent commentary (dev.to) noted no outside validation of the 'Subquadratic Sele… | unknown |
+| 2026-12-03 | C | 48.0 | Wald.ai | wald.ai | unknown | $4M seed | Seed, closed Dec 2024, led by Entrada Ventures with Inventus Capital Partners participating (some trackers also list MFV Partners, SVQUAD - … | unknown | AI-first SaaS / B2B | Stale funding risk - last confirmed round is ~2 years old (Dec 2024) with no newer raise found. No layoffs/shutdown news found. | unknown |
 
 ### Session: 2026-12-02
 
@@ -1258,6 +1287,7 @@ _Last updated 2026-12-02._
 | not AI-native per Gate 1 - core product is asset-backed credit/banking infrastructure (secured credit cards, lending rails); AI is an automa… | 1 |
 | non-AI software — Kubernetes/OpenStack cloud infrastructure platform; AI is a customer workload it hosts, not the core AI/ML product; also a… | 1 |
 | no verifiable product, funding, founder, or company information found via web/Crunchbase/LinkedIn search | 1 |
+| no verifiable product, company, or funding information found in two research passes (prior run 2026-09, this run 2026-12); domain appears un… | 1 |
 | no verifiable company/product information found for this domain; original note describes a solo-founder US email client with no funding evid… | 1 |
 | no verifiable company or product found for this domain on re-check; unreachable/unidentifiable domain | 1 |
 | no verifiable company or product found for this domain (reconfirmed on a second research pass — domain appears dead/unused) | 1 |
@@ -1276,7 +1306,6 @@ _Last updated 2026-12-02._
 | location (HQ Mandi, Himachal Pradesh, onsite, no remote evidence) | 1 |
 | location (HQ Lucknow, onsite, no remote evidence) | 1 |
 | location (HQ Gurugram, onsite, no remote evidence) | 1 |
-| insufficient verifiable public information to confirm product (conflated with unrelated 'Ventura' YC W26 and 'Ventura AI' entities in search… | 1 |
 | hard-exclusion services/outsourcing: global BPO and AI-amplified staffing firm, 201-500 employees, not an AI-native product company | 1 |
 | hard-exclusion services/consulting: AI-native management consulting and engineering firm (Austin), project-based engagements $10k+ minimum, … | 1 |
 | hard-exclusion recruiting firm: AI outbound-recruiting/sourcing agent selling to other companies' hiring teams, not a customer product outsi… | 1 |
@@ -1360,6 +1389,7 @@ _Last updated 2026-12-02._
 | dead - acquired and absorbed by Cisco, deal closed 2026-05-22 (Cisco's own acquisition page), folded into Splunk Observability Cloud. Fails … | 1 |
 | cannot verify as an independent company: all evidence found describes K-Dense as Biostate AI's 'K-Dense Beta' research-agent product line, n… | 1 |
 | cannot verify ability to pay 25-30+ LPA — no funding figures found for Awear AI (smart-glasses software platform, founder Ash Saulsbury); st… | 1 |
+| cannot verify Gate 3 - Kakao Ventures pre-seed amount is undisclosed in all sources found; unknown funding amount treated as failing the M b… | 1 |
 | cannot support target comp: €1.3M seed (Apr 2026, 4Founders Capital), below $2M Gate 3 threshold; no disclosed current revenue/ARR, only a f… | 1 |
 | cannot support target comp: total funding ~.33M across 5 rounds (Tracxn/PitchBook), below the M Gate 3 threshold; the .1M ARR figure is a La… | 1 |
 | cannot support target comp: total funding only ~00K (standard YC W26 deal), no seed round found despite investor list (General Catalyst/Nexu… | 1 |
@@ -1464,12 +1494,14 @@ _Last updated 2026-12-02._
 | cannot support target comp - solo founder, no funding beyond YC standard deal found, no revenue evidence (3.8k GitHub stars is traction, not… | 1 |
 | cannot support target comp - raising a M pre-seed round (below $2M threshold), no closed round confirmed; revenue limited to private-beta wi… | 1 |
 | cannot support target comp - only ~$500K YC funding disclosed, no revenue evidence | 1 |
+| cannot support target comp - only ~$1.2-1.4M raised (Cedar-IBSi Capital, Feb 2025), below the $2M bar, no revenue evidence found | 1 |
 | cannot support target comp - only standard YC W26 investment (~00K) confirmed, no additional seed/revenue evidence found | 1 |
 | cannot support target comp - only funding on record is a non-equity NUMA assistance program, no VC funding or verifiable revenue evidence fo… | 1 |
 | cannot support target comp - only 0K total raised (InsurTech NY, BrokerTech Ventures), far below the ~M bar and no revenue evidence found (G… | 1 |
 | cannot support target comp - only .1M raised across 6 small rounds since 2018, no confirmed recent round found despite 8 years of operation,… | 1 |
 | cannot support target comp - only $1.25M raised (Feb 2024, ~2.5yr old); Series A reportedly in talks since mid-2025 but no confirmed close f… | 1 |
 | cannot support target comp - nonprofit legal-tech; total funding ~$525K ($25K Fast Forward grant + YC F26 $500K SAFE), well below the $2M+ b… | 1 |
+| cannot support target comp - no verifiable funding found (M+ bar not met); one source describes it as bootstrapped, no revenue evidence | 1 |
 | cannot support target comp - no seed round found beyond YC standard deal, 2-person founding team, no revenue evidence | 1 |
 | cannot support target comp - no funding or revenue evidence found (early pilot stage, no investors/team info surfaced) | 1 |
 | cannot support target comp - no funding evidence found; hiring for CTO role suggests pre-funding/idea stage | 1 |
@@ -1557,7 +1589,7 @@ _Last updated 2026-12-02._
 | theme:rag-docs | Document and RAG products | 2026-12-01 | 3 | 33 |
 | theme:voice-ai | Voice AI | 2026-12-02 | 3 | 33 |
 | vertical:edtech-ai | Applied AI — edtech | 2026-12-02 | 3 | 40 |
-| vertical:fintech-ai | AI-first fintech | 2026-09-20 | 2 | 18 |
+| vertical:fintech-ai | AI-first fintech | 2026-12-03 | 3 | 33 |
 | vertical:healthtech-ai | Applied AI — healthtech | 2026-09-20 | 2 | 30 |
 | vertical:legal-ai | Applied AI — legal and compliance | 2026-09-21 | 2 | 43 |
 | vertical:sales-support-ai | Applied AI — sales and support | 2026-09-21 | 2 | 27 |
