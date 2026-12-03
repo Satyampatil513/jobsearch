@@ -2,7 +2,7 @@
 
 _Last updated 2026-12-03._
 
-**869** companies seen total — **403** enriched, **407** rejected, **59** still queued.
+**888** companies seen total — **413** enriched, **412** rejected, **63** still queued.
 
 ## Outreach queue — email these
 
@@ -10,6 +10,7 @@ _Last updated 2026-12-03._
 
 | Session | Score | Company | Who to contact | Angle |
 |---|---|---|---|---|
+| 2026-12-03 | 76.0 | Karta AI (karta.ai) | Vijaypal Singh, co-founder/CEO - no verifiable email found (no public GitHub commit metadata for karta.ai); LinkedIn is the recommended chan… | Open with the Oct/Nov 2026 $3M seed and the explicit plan to scale the engineering team. Ask about a backend/founding engineer role building… |
 | 2026-12-03 | 70.0 | Hyperspell (hyperspell.com) | Conor Brennan-Burke, Founder & CEO - no email found; LinkedIn not verified in this research, search 'Conor Brennan-Burke Hyperspell LinkedIn… | 1) Open with their YC F25 batch and the live 'Founding AI Engineer' posting. 2) Lead directly with CLAI - his own context-aware CLI AI assis… |
 | 2026-12-03 | 66.0 | SageOx (sageox.ai) | unknown - no public email found; LinkedIn for Milkana Brace, Ajit Banerjee, or Ryan Snodgrass not verified in this research | 1) Open with the $15M Canaan-led seed (announced ~2026-05-06) and the 'agentic context infrastructure' framing. 2) Lead directly with CLAI -… |
 | 2026-12-03 | 62.0 | Judgment Labs (judgmentlabs.ai) | Alex Shan, Co-Founder & CEO - no public email found via commit mining; LinkedIn not verified in this research, search 'Alex Shan Judgment La… | 1) Open with the $32M Lightspeed/Greenoaks round announced 2026-05-12 and their open-source Judgeval SDK. 2) Ask about founding/early engine… |
@@ -19,6 +20,8 @@ _Last updated 2026-12-03._
 | 2026-12-03 | 57.0 | Kolena (kolena.com) | Mohamed Elgendy, Co-Founder & CEO - no public email found; LinkedIn not verified in this research, search 'Mohamed Elgendy Kolena LinkedIn' | 1) Open acknowledging Kolena's ML-testing platform (TechCrunch coverage of the 2023-09-26 raise) and ask whether they're still actively hiri… |
 | 2026-12-03 | 56.0 | Uvi (legal entity reported as Naboo Research Ltd.) (uvi.ai) | unknown - no founder named in available sources; verify via uvi.io directly before outreach | 1) Open with the $7.5M seed (Oct 14, 2026, CT Innovations/Cardumen) and name-drop their monday.com/Lemonade/Melio traction. 2) Lead with CLA… |
 | 2026-12-03 | 55.0 | Subquadratic (product: SubQ) (subq.ai) | Justin Dangel, CEO - no email found; LinkedIn not verified in this research, search 'Justin Dangel Subquadratic LinkedIn' | 1) Open with the $29M seed (announced 2026-05-05) and the 12M-token context window claim. 2) Lead with backend/FastAPI + LLM API work (Ranki… |
+| 2026-12-03 | 34.0 | Extend (Extend AI) (extend.app) | Kushal Byatnal, co-founder/CEO - no verifiable email found (no public GitHub commit metadata for extend.app); LinkedIn only, not independent… | Open with the active AI Engineer opening and the June 2025 $17M round. Ask specifically about the AI Engineer role given the overlap with do… |
+| 2026-12-03 | 33.0 | Antfly (antfly.io) | James McDermott, co-founder/CEO - no verifiable email found (no public GitHub commit metadata for antfly.io); LinkedIn only, not independent… | Open with the Sept 2026 $2M Heavybit-led pre-seed and that this is McDermott's third Portland company after selling Lytics to Contentstack -… |
 
 ### Session: 2026-12-02
 
@@ -528,6 +531,7 @@ _Last updated 2026-12-03._
 
 | Session | Tier | Score | Company | Domain | Location | Funding | Last round | Headcount | Sector | Risk flags | Careers |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-03 | B | 76.0 | Karta AI | karta.ai | Bengaluru, India | $3M (₹28.52 crore) | $3M seed, announced 2026-10-22 (INR figure reported 2026-11-17), led by PeerCapital and Cedar Hill Capital, with Wyser VC, CDM Capital, and … | unknown, but seed proceeds explicitly earmarked to "scale its engineering and sales teams and expand internationally" | Applied AI in a vertical | None found. No layoffs/shutdown/down-round signals found for Karta AI in a dedicated search; round is only ~2 months old. | unknown - not found this run |
 | 2026-12-03 | B | 70.0 | Hyperspell | hyperspell.com | unknown exact city (YC-backed, US-based inferred) | Disputed across sources: CB Insights lists $5.7M total; Neuronfeed lists a $500K seed dated Jan 2025. Treating CB Insights total as more cre… | Seed, ~Jan 2025 (date per Neuronfeed, amount disputed) | ~6 (YC company profile, Team Size: 6) | AI-native infrastructure and devtools | Funding figures inconsistent across sources ($500K to $5.7M) - treat total as uncertain. No layoffs/shutdown/negative signals found. | [link](https://www.ycombinator.com/companies/hyperspell/jobs) |
 | 2026-12-03 | B | 66.0 | SageOx | sageox.ai | Seattle, WA | $15M seed | Seed, announced ~2026-05-06, led by Canaan Partners with A.Capital, Pioneer Square Labs, and Founders' Co-op participating | small, explicitly kept lean ('intentionally lean team,' relying heavily on agentic teammates; exact count unknown) | AI-native infrastructure and devtools | none found - searched for layoffs/negative signals, none surfaced | unknown |
 | 2026-12-03 | C | 62.0 | Judgment Labs | judgmentlabs.ai | San Francisco, CA | $32M combined seed + Series A | Seed led by Lightspeed Venture Partners + Series A co-led by Greenoaks and Lightspeed, announced 2026-05-12 (Pulse2, SalesTechStar); reporte… | ~20-24 (reported range across sources) | AI-native infrastructure and devtools | none found - actively searched for layoffs, down-round, founder departure news (Dec 2026); none surfaced | unknown |
@@ -538,6 +542,15 @@ _Last updated 2026-12-03._
 | 2026-12-03 | C | 56.0 | Uvi (legal entity reported as Naboo Research Ltd.) | uvi.ai | unknown | $7.5M seed | Seed, announced 2026-10-14, led by CT Innovations and Cardumen with Mana VC, 91 Ventures, and Gaingles VC participating | unknown | AI-native infrastructure and devtools | Domain discrepancy: this record was enqueued under uvi.ai, but every source found points to uvi.io as the real site (legal entity reported a… | unknown |
 | 2026-12-03 | C | 55.0 | Subquadratic (product: SubQ) | subq.ai | Miami, FL | $29M seed (one source says $25M; most agree on $29M) | Seed, emerged from stealth 2026-05-05, investors include Javier Villamizar, Justin Mateen, and early backers of Anthropic, OpenAI, Stripe, a… | unknown - described only as a 'tiny Miami-based startup' (MIT Technology Review) | AI-native infrastructure and devtools | Technical claims are publicly contested - at least one independent commentary (dev.to) noted no outside validation of the 'Subquadratic Sele… | unknown |
 | 2026-12-03 | C | 48.0 | Wald.ai | wald.ai | unknown | $4M seed | Seed, closed Dec 2024, led by Entrada Ventures with Inventus Capital Partners participating (some trackers also list MFV Partners, SVQUAD - … | unknown | AI-first SaaS / B2B | Stale funding risk - last confirmed round is ~2 years old (Dec 2024) with no newer raise found. No layoffs/shutdown news found. | unknown |
+| 2026-12-03 | C | 34.0 | Extend (Extend AI) | extend.app | New York, NY, USA (one source lists Quebec, Canada - inconsistent; NYC is the dominant signal across job postings) | $17M (seed + Series A combined) | $17M seed+Series A, announced 2025-06-17, led by Innovation Endeavors with Y Combinator, Character Capital, Guillermo Rauch, Scott Belsky an… | unknown - multiple open roles posted across YC, Greenhouse, BuiltIn NYC | AI-native infrastructure and devtools | None found. Searched for layoffs/shutdown signals in 2026 - no negative coverage found. | [link](https://www.ycombinator.com/companies/extend/jobs) |
+| 2026-12-03 | C | 33.0 | Antfly | antfly.io | Portland, Oregon, USA | $2M | $2M pre-seed, announced 2026-09-17/18, led by Heavybit with participation from 8-Bit Capital | 6 engineers (Portland) | AI-native infrastructure and devtools | None found. Searched specifically for layoffs/shutdown signals for Antfly in 2026 - no negative coverage found. | unknown |
+| 2026-12-03 | C | 33.0 | Jedify | jedify.com | New York, NY, USA | ~$33M (sources vary $32.5M-$33M) | $24M Series A, announced 2026-06-10, led by Norwest with Snowflake Ventures as strategic investor, S Capital VC, Cerca Partners, Oceans Vent… | unknown | AI-native infrastructure and devtools | None found. No layoffs/shutdown/down-round signals found for Jedify in a dedicated search. | unknown |
+| 2026-12-03 | C | 32.0 | Simple AI | simple.ai | USA (specific city not confirmed in available coverage) | $14M | $14M seed, announced 2026-02-10, led by First Harmonic with Y Combinator, Massive Tech Ventures, True Ventures, Conviction Embed, and HNVR p… | unknown | Applied AI in a vertical | None found. No layoffs/shutdown/down-round signals found for Simple AI (usesimple.ai) in a dedicated search. | unknown |
+| 2026-12-03 | C | 29.0 | Retab | retab.com | Paris, France (legal entity also lists Dover, Delaware) | $3.5M (~€3M) | $3.5M pre-seed, announced 2025-07-30, led by VentureFriends, Kima Ventures, K5 Global (one source also lists Eric Schmidt as an individual b… | 6-10 (sources disagree: SeedTable says 6, another source says 10) | AI-native infrastructure and devtools | None found. Searched specifically for layoffs/shutdown/down-round signals for Retab in 2026 - no negative coverage found. | retab.com/careers (referenced, not independently verified) |
+| 2026-12-03 | C | 27.0 | Syntracts | syntracts.com | Washington, DC, USA | $5.3M (one aggregator lists $6.7M total, unconfirmed) | $5.3M seed, announced 2025-10-21, led by Hyperplane with Khosla Ventures, Top Harvest Capital, Fortitude Ventures, Myriad Venture Partners, … | unknown | AI-first SaaS / B2B | None found. No layoffs/shutdown/down-round signals found for Syntracts in a dedicated 2026 search. | unknown |
+| 2026-12-03 | C | 25.0 | PostSig | postsig.com | San Francisco, CA, USA | $5.3M-$5.6M (sources disagree: PitchBook $5.61M, Raising.fi $5.3M) | $4.1M seed, announced 2025-09-16/22, led by Differential Ventures with Tandem Ventures, Denver Ventures, Frontier Venture Capital, Unbound V… | unknown | AI-first SaaS / B2B | None found. No layoffs/shutdown/down-round signals found for PostSig in a dedicated 2026 search. | unknown |
+| 2026-12-03 | C | 22.0 | HeyBreez (Breez AI) | heybreez.ai | Amman, Jordan (one source also lists a Delaware legal entity with Amman/Dubai offices) | $3.8M ($1.3M pre-seed + $2.5M seed) | $2.5M seed, announced 2026-08-19/20, reportedly led by Lunara Partners with Jabbar Group, DASH Ventures and strategic angels (one secondary … | unknown - very early stage | AI-native infrastructure and devtools | None found. No layoffs/shutdown/down-round signals found for Breez AI/HeyBreez in a dedicated search. Note: coverage is inconsistent on roun… | unknown |
+| 2026-12-03 | C | 18.0 | Credal.ai | credal.ai | Brooklyn (Dumbo), New York, USA | $4.8M-$5.3M (sources vary; CB Insights: $5.3M) | $4.8M seed, announced 2023-10-26, led by Spark Capital - now ~38 months old with no newer round found; stale-funding risk per Gate 4. | ~10-19 (sources disagree; Built In profile lists ~10 product/tech employees) | AI-native infrastructure and devtools | Stale funding: last disclosed round is Oct 2023 (~38 months old) with no newer round found despite continued 2026 feature shipping - treat r… | [link](https://www.credal.ai/careers) |
 
 ### Session: 2026-12-02
 
@@ -1183,6 +1196,8 @@ _Last updated 2026-12-03._
 | pure security/infosec product (autonomous AI pentesting agents) — hard exclusion | 1 |
 | pure security/infosec focus - now marketed as 'Exploit-Based Agentic Security Platform', hard exclusion | 1 |
 | pure security/infosec - AI-augmented cybersecurity control plane (risk quantification, cyber agents); hard exclusion per criteria.md regardl… | 1 |
+| not-a-company: domain mismatch - librari.io is an unrelated personal book-cataloging hobby app (Show HN, July 2025, news.ycombinator.com/ite… | 1 |
+| not-a-company: domain mismatch - guava.sh shows no connection to the funded voice-AI company Guava/goguava.ai ($12.5M seed led by Acrew Capi… | 1 |
 | not-AI-native: core product is confidential computing/privacy-enhancing tech (TEEs via AWS Nitro Enclaves + differential privacy, OBLV Deplo… | 1 |
 | not an AI-native software product company - positions itself as an IT services/consulting shop (RPA, computer vision, workflow automation co… | 1 |
 | not an AI-native software product (kids audio storytelling/podcasting platform); funding is grant/impact-fund backed (Allia Impact Fund, Inn… | 1 |
@@ -1371,6 +1386,7 @@ _Last updated 2026-12-03._
 | dead: confirmed company shutdown -- Ragie's RAG-as-a-service platform ended July 19 2026, customers directed to export data by Jul 3 deadlin… | 1 |
 | dead: company announced it is shutting down in 2026, customers told to migrate off platform before service termination (per buildbetter.ai a… | 1 |
 | dead: acquired by Adobe Sept 2026, team absorbed, product shut down (techcrunch.com/2026/09/02/adobe-acquires-indian-market-intelligence-sta… | 1 |
+| dead: acquired and absorbed by Salesforce, completed 2025-12-01 (salesforce.com/news/stories/salesforce-signs-definitive-agreement-to-acquir… | 1 |
 | dead: acquired and absorbed by Privateer (May 2024) after near-bankruptcy and layoffs | 1 |
 | dead: acquired and absorbed by OpenAI (April 2025), product wound down, founder now PM at OpenAI | 1 |
 | dead: acquired and absorbed by MotherDuck, announced 2026-08-25, both founders and team moved to MotherDuck; company no longer operates inde… | 1 |
@@ -1513,6 +1529,8 @@ _Last updated 2026-12-03._
 | cannot support target comp - company only days old (YC W26), funding unknown, no revenue evidence | 1 |
 | cannot support target comp - Series A confirmed (Crunchbase) with 8 institutional investors incl. Peak XV, Makers Fund, HF0, Soma Capital, b… | 1 |
 | cannot support target comp - 00K total raised (YC + angels), below M threshold, no revenue evidence | 1 |
+| cannot support target comp - 00K pre-seed only (Sept 2025, led by Venture Catalysts), well below M threshold, no revenue evidence (entrackr.… | 1 |
+| cannot support target comp - .7M pre-seed (Sept 2026) below M threshold, no revenue evidence found (siliconangle.com 2026/09/23, dealroom.co… | 1 |
 | cannot support target comp - $1.5M total raised (Feb/Jun 2024 seed, 20 investors), below the ~$2M bar and no verified revenue figure despite… | 1 |
 | cannot support target comp - $1.2M pre-seed (Kalaari Capital's CXXO), below the ~$2M bar | 1 |
 | cannot support target comp (total funding ~$950K-$1.4M seed, Aug 2024, below $2M threshold; no revenue evidence found; round also >24mo old) | 1 |
@@ -1590,7 +1608,7 @@ _Last updated 2026-12-03._
 | theme:voice-ai | Voice AI | 2026-12-02 | 3 | 33 |
 | vertical:edtech-ai | Applied AI — edtech | 2026-12-02 | 3 | 40 |
 | vertical:fintech-ai | AI-first fintech | 2026-12-03 | 3 | 33 |
-| vertical:healthtech-ai | Applied AI — healthtech | 2026-09-20 | 2 | 30 |
+| vertical:healthtech-ai | Applied AI — healthtech | 2026-12-03 | 3 | 49 |
 | vertical:legal-ai | Applied AI — legal and compliance | 2026-09-21 | 2 | 43 |
 | vertical:sales-support-ai | Applied AI — sales and support | 2026-09-21 | 2 | 27 |
 | vertical:space-deeptech | Space and deep tech with software/AI core (CanSat + ISRO hook) | 2026-09-22 | 2 | 23 |
