@@ -1,10 +1,17 @@
 # Job search pipeline — results
 
-_Last updated 2026-12-03._
+_Last updated 2026-12-06._
 
-**888** companies seen total — **413** enriched, **412** rejected, **63** still queued.
+**897** companies seen total — **422** enriched, **418** rejected, **57** still queued.
 
 ## Outreach queue — email these
+
+### Session: 2026-12-06
+
+| Session | Score | Company | Who to contact | Angle |
+|---|---|---|---|---|
+| 2026-12-06 | 72.0 | Hamming AI (hamming.ai) | careers@hamming.ai (published on hamming.ai/careers: "write to careers@hamming.ai with a short note if no listed role fits"); also Marius Bu… | 1) Open with hamming.ai/careers' own invite to email careers@hamming.ai directly, referencing their $3.8M seed (Dec 2024, led by Mischief) a… |
+| 2026-12-06 | 67.0 | Phonely (phonely.ai) | Will Bodewes, CEO & Co-founder - no verified email found; reachable via Product Hunt (@will_bodewes) or LinkedIn (search 'Will Bodewes Phone… | 1) Open with their $16M Series A (April 2026, Base10-led) and the 500%+ user growth since YC launch. 2) Ask about engineering roles behind t… |
 
 ### Session: 2026-12-03
 
@@ -526,6 +533,20 @@ _Last updated 2026-12-03._
 | 2026-08-17 | 47.0 | Steps AI (stepsai.co) | Reshmanth Jonnalagadda, Co-Founder. LinkedIn: https://ca.linkedin.com/in/reshmanth-jonnalagadda. No public email found - do not invent one. | 1. Open with: Steps AI ('AI Agents That Sell, Support, and Act') is a bootstrapped, 29-person agentic-AI product company with an open Softwa… |
 
 ## Ranked candidates
+
+### Session: 2026-12-06
+
+| Session | Tier | Score | Company | Domain | Location | Funding | Last round | Headcount | Sector | Risk flags | Careers |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-06 | B | 72.0 | Hamming AI | hamming.ai | San Francisco, CA | $3.8M (one CBInsights aggregate shows $4.3M across 3 rounds, unconfirmed) | $3.8M seed, announced Dec 18 2024, led by Mischief | small (YC seed-stage; exact count not found) | AI-native infrastructure and devtools | none found - actively searched for layoffs/shutdown/founder departure, nothing surfaced. | hamming.ai/careers |
+| 2026-12-06 | B | 67.0 | Phonely | phonely.ai | Now based in California, USA; co-founder Nisal Ranasinghe still based in Melbourne, Australia | ~$19M (incl. earlier $500K-$750K YC/pre-seed money) | $16M Series A, announced April 2026, led by Base10 Partners | small, early Series A stage (exact count not found) | AI-native infrastructure / applied AI | none found - actively searched for layoffs/shutdown/founder departure, nothing surfaced. | ycombinator.com/companies/phonely |
+| 2026-12-06 | C | 48.0 | Newo | newo.ai | San Francisco, California, USA | ~$32M | $25M Series A, announced Feb 10 2026, led by Ratmir Timashev (Veeam co-founder) | conflicting estimates: 20-26 (BuiltIn/Latka) vs. ~107 worldwide (Revelio Labs, March 2026) | AI-native infrastructure / applied AI | Founder identity is inconsistent across sources (Jason Luo vs. David Yang/Luba Ovtsinnikova) - flagging as a data-quality concern rather tha… | builtin.com/company/newo-inc/jobs |
+| 2026-12-06 | C | 43.0 | Telli | telli.com | Berlin, Germany | ~$18.6M ($3.6M pre-seed Apr 2025 + $15M/€13.1M seed Jul 2026) | $15M seed, announced July 23 2026, led by Redalpine | ~150 (per WHU magazine profile: 'grew the team from two to 150 people in just one year') | AI-first SaaS / B2B | none found - actively searched for layoffs/shutdown/founder departure, nothing surfaced. | ycombinator.com/companies/telli/jobs |
+| 2026-12-06 | C | 40.0 | Medly AI | medly.ai | London, UK | ~$10M (£1.7M seed Feb 2025 + $8M/£6M seed Aug 2026) | $8M seed, announced August 2026, led by Felix Capital | 1-20 (Welcome to the Jungle) | Applied AI in a vertical | none found - actively searched for layoffs/shutdown/founder departure, nothing surfaced. | medly.ai (not directly checked) |
+| 2026-12-06 | C | 33.0 | Loman AI | loman.ai | Austin, Texas, USA | $3.5M (one aggregator lists $3.7M total) | $3.5M seed, announced August 2025, led by Next Coast Ventures | small (seed-stage; exact count not found, recently added a VP of Revenue - Martin Briant, April 2026) | Applied AI in a vertical | none found - actively searched for layoffs/shutdown/founder departure, nothing surfaced. | loman.ai (not directly checked) |
+| 2026-12-06 | C | 30.0 | VoiceOps | voiceops.com | San Francisco, CA (BuiltIn); one source places CEO in New York - location unclear | unknown - conflicting figures $11M-$24M across Dealroom/CBInsights/Craft/Crunchbase aggregators | ~$5M reported ~March 2025 per one review aggregator (nubiapage.com); not corroborated by a primary press release - treat date/amount with ca… | unknown - conflicting, 11-13 per BuiltIn/review sites vs <100 per Dealroom | AI-native SaaS | Headcount (11-13 reported) unusually small given $16M+ raised across multiple rounds since 2017 - possible undisclosed restructuring, not co… | voiceops.com/about (no careers page found) |
+| 2026-12-06 | C | 30.0 | Modulate | modulate.ai | Somerville, Massachusetts (Boston area), USA | ~$60M (company-stated); one aggregator lists $66M, another $36M - treat precise figure with caution | $25M, announced Sept 28 2026, led by Future Ventures with Hyperplane and Lakestar | ~52 (unverified third-party estimate; normal turnover noted, no mass departures) | AI-native infrastructure | none found - actively searched for layoffs/shutdown/founder departure, nothing surfaced. | modulate.ai (careers page not directly checked) |
+| 2026-12-06 | C | 24.0 | AethexAI | aethexai.com | London, UK (per Preqin/tech.eu), targeting Africa and Middle East markets | $3M | $3M pre-seed, announced June 2026, led by 4DX Ventures | unknown, very small (pre-seed, founded 2025) | AI-native infrastructure and devtools | none found - actively searched for layoffs/shutdown/founder departure, nothing surfaced. | aethexai.com (not directly checked) |
 
 ### Session: 2026-12-03
 
@@ -1372,6 +1393,10 @@ _Last updated 2026-12-03._
 | exceeds target stage/size for cold-outreach fit: Series F, $425M total raised, $1B valuation, 229 employees - large scale-up, not a founder-… | 1 |
 | education/training service (cohort-based AI skills course for professionals), not an AI-native software product — fails Gate 1 litmus test | 1 |
 | duplicate of aina.com (same company, formerly stealth-named Project Mirage) | 1 |
+| domain unverifiable - no source confirms revox.ai as the Paris-based Revox voice-AI company's domain, and that company's own funding amount … | 1 |
+| domain mismatch/unverifiable - no evidence of any company at besideai.com; the real 'Beside' AI receptionist startup ($32M raised Nov 2025) … | 1 |
+| domain mismatch/unverifiable - no evidence of a company at voxtalk.ai; the real Dublin-based Vox Talk AI (alarm/CCTV voice AI, EUR1.35M rais… | 1 |
+| domain mismatch/unverifiable - no evidence of a company at phonic.ai; the real Phonic voice-AI platform ($4M seed, Lux Capital) operates at … | 1 |
 | declining/negative signals - last funding round was in 2019 (7 years stale), headcount has fallen to ~2 employees, no recent traction signal… | 1 |
 | declining / negative signals: funding stale (Series B $50M was March 2022, ~4.5yr old, no round since), confirmed layoffs per co-founder blo… | 1 |
 | declining / negative signals: co-founder/CEO Jared Zoneraich departed PromptLayer in 2026 to become builder-in-residence at Cognition (per a… | 1 |
@@ -1403,6 +1428,7 @@ _Last updated 2026-12-03._
 | dead - acquired and absorbed by ServiceNow, confirmed by company blog and press (deal ~$60-80M, announced/closed March 2026), folded into Se… | 1 |
 | dead - acquired and absorbed by ClickHouse, January 2026 per Langfuse's own press page and CB Insights. Fails Gate 4. Source: https://langfu… | 1 |
 | dead - acquired and absorbed by Cisco, deal closed 2026-05-22 (Cisco's own acquisition page), folded into Splunk Observability Cloud. Fails … | 1 |
+| cannot verify current funding - only disclosed round (~$3M seed, dated 2022, investors YC/Dubai Future District Fund/Goodwater/Rebel Fund) p… | 1 |
 | cannot verify as an independent company: all evidence found describes K-Dense as Biostate AI's 'K-Dense Beta' research-agent product line, n… | 1 |
 | cannot verify ability to pay 25-30+ LPA — no funding figures found for Awear AI (smart-glasses software platform, founder Ash Saulsbury); st… | 1 |
 | cannot verify Gate 3 - Kakao Ventures pre-seed amount is undisclosed in all sources found; unknown funding amount treated as failing the M b… | 1 |
@@ -1518,6 +1544,7 @@ _Last updated 2026-12-03._
 | cannot support target comp - only $1.25M raised (Feb 2024, ~2.5yr old); Series A reportedly in talks since mid-2025 but no confirmed close f… | 1 |
 | cannot support target comp - nonprofit legal-tech; total funding ~$525K ($25K Fast Forward grant + YC F26 $500K SAFE), well below the $2M+ b… | 1 |
 | cannot support target comp - no verifiable funding found (M+ bar not met); one source describes it as bootstrapped, no revenue evidence | 1 |
+| cannot support target comp - no verifiable funding amount found (Wellfound lists 'recently funded' with $0 valuation and no disclosed round … | 1 |
 | cannot support target comp - no seed round found beyond YC standard deal, 2-person founding team, no revenue evidence | 1 |
 | cannot support target comp - no funding or revenue evidence found (early pilot stage, no investors/team info surfaced) | 1 |
 | cannot support target comp - no funding evidence found; hiring for CTO role suggests pre-funding/idea stage | 1 |
@@ -1609,6 +1636,6 @@ _Last updated 2026-12-03._
 | vertical:edtech-ai | Applied AI — edtech | 2026-12-02 | 3 | 40 |
 | vertical:fintech-ai | AI-first fintech | 2026-12-03 | 3 | 33 |
 | vertical:healthtech-ai | Applied AI — healthtech | 2026-12-03 | 3 | 49 |
-| vertical:legal-ai | Applied AI — legal and compliance | 2026-09-21 | 2 | 43 |
+| vertical:legal-ai | Applied AI — legal and compliance | 2026-12-06 | 3 | 52 |
 | vertical:sales-support-ai | Applied AI — sales and support | 2026-09-21 | 2 | 27 |
 | vertical:space-deeptech | Space and deep tech with software/AI core (CanSat + ISRO hook) | 2026-09-22 | 2 | 23 |
