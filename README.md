@@ -1,10 +1,19 @@
 # Job search pipeline — results
 
-_Last updated 2026-12-07._
+_Last updated 2026-12-08._
 
-**944** companies seen total — **458** enriched, **427** rejected, **59** still queued.
+**956** companies seen total — **468** enriched, **432** rejected, **56** still queued.
 
 ## Outreach queue — email these
+
+### Session: 2026-12-08
+
+| Session | Score | Company | Who to contact | Angle |
+|---|---|---|---|---|
+| 2026-12-08 | 68.0 | Lucio (lucio.ai) | Vasu Aggarwal or Darsan Guruvayurappan (co-founders) — no email found (find_contacts.py: no public GitHub presence); contact via LinkedIn DM | Open with the Oct 2025 $5M seed and the fact they're actively hiring a Backend Engineer (Python/Celery/Flask/LLM) based anywhere in India. A… |
+| 2026-12-08 | 54.0 | Insight Health (insighthealth.ai) | Jaimal Soni (CEO) or Saran Siva (CTO) — no email or verified LinkedIn URL found; search "Jaimal Soni Insight Health" / "Saran Siva Insight H… | Stretch outreach given unusually strong founder quality: open with the April 2026 $11M Series A led by Standard Capital and Jaimal Soni's Tw… |
+| 2026-12-08 | 51.0 | Chamelio (chamelio.ai) | unknown confirmed email/LinkedIn — company LinkedIn page exists (linkedin.com/company/chamelio, unconfirmed); recommend direct LinkedIn sear… | Open with the Sept 2026 $26M Series A (Entrée Capital) and the reported 4x ARR growth with Wiz/monday.com/AppsFlyer as customers. Ask about … |
+| 2026-12-08 | 48.0 | LawX (lawx.de) | torben@lawx.de (Torben Rabe, co-founder) — direct email published in their own job posting, not from find_contacts.py (which found nothing) | Open with the May 2026 €7.5M Motive Partners seed and the ~€1M ARR since the Nov 2025 launch. Ask specifically about the Legal Data Engineer… |
 
 ### Session: 2026-12-07
 
@@ -552,6 +561,21 @@ _Last updated 2026-12-07._
 | 2026-08-17 | 47.0 | Steps AI (stepsai.co) | Reshmanth Jonnalagadda, Co-Founder. LinkedIn: https://ca.linkedin.com/in/reshmanth-jonnalagadda. No public email found - do not invent one. | 1. Open with: Steps AI ('AI Agents That Sell, Support, and Act') is a bootstrapped, 29-person agentic-AI product company with an open Softwa… |
 
 ## Ranked candidates
+
+### Session: 2026-12-08
+
+| Session | Tier | Score | Company | Domain | Location | Funding | Last round | Headcount | Sector | Risk flags | Careers |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-08 | B | 68.0 | Lucio | lucio.ai | Bangalore, India | $5M (seed) | $5M seed, Oct 6 2025, led by DeVC + angels (Kacholia, Sanghvi) | 11-50 (Wellfound) | AI-native infrastructure and devtools | none found — actively searched for layoffs/down-round/founder-exit signals, nothing found | wellfound.com/company/lucioai |
+| 2026-12-08 | C | 54.0 | Insight Health | insighthealth.ai | Austin, TX (some sources say NY) | $15.6M total ($4.6M seed + $11M Series A) | $11M Series A, April 3 2026, led by Standard Capital (Pear VC, Kindred, Eudemian, ElevenLabs, 43 participating) | ~10 (BuiltIn) | Applied AI in a vertical | none found — actively searched for layoffs/down-round/founder-exit signals, nothing found | insighthealth.ai/about-us (not resolvable from this session's network) |
+| 2026-12-08 | C | 51.0 | Chamelio | chamelio.ai | NYC / Israel | ~$36M total | $26M Series A led by Entrée Capital, Sept 2026 | 38 (BuiltIn NYC) | AI-first SaaS / B2B | none found — actively searched for layoffs/down-round/founder-exit signals, nothing found | unknown |
+| 2026-12-08 | C | 48.0 | LawX | lawx.de | Berlin, Germany | €7.5M (seed) | €7.5M seed, May 2026, led by Motive Partners | unknown | AI-first SaaS / B2B | none found — actively searched for layoffs/down-round/founder-exit signals, nothing found | remotely.de/job/lawx-legal-data-engineer-mwd |
+| 2026-12-08 | C | 47.0 | Blackletter | blackletter.ai | NYC / Toronto | $6M (seed) | $6M seed led by Lerer Hippeau, Nov 9 2026 | 11 (per BuiltIn) | AI-first SaaS / B2B | none found — actively searched for layoffs/down-round/founder-exit signals, nothing found | unknown |
+| 2026-12-08 | C | 38.0 | Origami Agents | origamiagents.com | San Francisco, USA | $2M (seed) | $2M seed, Jan 2025 (~23 months old — approaching but not past the 24-month stale threshold; no newer round found) | unknown | AI-first SaaS / B2B | Round is ~23 months old approaching the 24-month stale-funding threshold with no newer raise found — flagging as a watch item, not yet a rej… | unknown |
+| 2026-12-08 | C | 34.0 | Solve Intelligence | solveintelligence.com | London, UK | ~$55M total | $40M Series B, Dec 2025 | 25-43 (sources disagree) | AI-first SaaS / B2B | none found — actively searched for layoffs/down-round/founder-exit signals, nothing found | unknown |
+| 2026-12-08 | C | 31.0 | Decimal AI | decimal.app | San Mateo, USA | $4M (seed) | $4M seed, Sept 15 2026, led by Khosla Ventures (Kearny Jackson, Atlassian Ventures participating) | 4 (at time of raise) | AI-first SaaS / B2B | none found — actively searched for layoffs/down-round/founder-exit signals, nothing found | unknown |
+| 2026-12-08 | C | 29.0 | Bayshore | bayshore.ai | Munich, Germany | ~€6.9M / $8M (seed) | ~€6.9M seed led by Earlybird, June 2026 | ~19 (Tracxn, single unverified source) | AI-first SaaS / B2B | none found — actively searched for layoffs/down-round/founder-exit signals, nothing found | unknown |
+| 2026-12-08 | C | 13.0 | Kalipso | kalipso.ai | Barcelona / London (sources conflict) | $3.2M (seed) | $3.2M seed, June 2026, led by Varsity/Lanai/Plug and Play/Kima/Vento | unknown | AI-first SaaS / B2B | none found — actively searched for layoffs/down-round/founder-exit signals, nothing found | unknown |
 
 ### Session: 2026-12-07
 
@@ -1251,6 +1275,7 @@ _Last updated 2026-12-07._
 | web3/crypto-only (DeFi lending protocol on Ethereum), not an AI-native software company — hard exclusion | 1 |
 | web3/crypto — European crypto neobank/debit card, hard exclusion | 1 |
 | web3-only | 1 |
+| unreachable domain - DNS does not resolve; actual company (Amanda Kahlow's AI sales startup) is at 1mind.com, a different domain not discove… | 1 |
 | too late stage — Series D, $156M raised, ~300-590 headcount, exceeds Series B/200-headcount cap | 1 |
 | too large for target profile: 326 employees as of Jul 2026, well above Series-B/200-person cap; last raise (Series B, Mar 2024) also aging t… | 1 |
 | too large for target company profile: ~700-930 employees, unicorn scale ($1.15B valuation) and $150M+ raised despite still being labeled 'Se… | 1 |
@@ -1404,6 +1429,7 @@ _Last updated 2026-12-07._
 | location (HQ Mandi, Himachal Pradesh, onsite, no remote evidence) | 1 |
 | location (HQ Lucknow, onsite, no remote evidence) | 1 |
 | location (HQ Gurugram, onsite, no remote evidence) | 1 |
+| hardware/clinical-device company (edge-enabled AI models and clinical hardware, O-Health band device), not AI-native software | 1 |
 | hard-exclusion services/outsourcing: global BPO and AI-amplified staffing firm, 201-500 employees, not an AI-native product company | 1 |
 | hard-exclusion services/consulting: AI-native management consulting and engineering firm (Austin), project-based engagements $10k+ minimum, … | 1 |
 | hard-exclusion recruiting firm: AI outbound-recruiting/sourcing agent selling to other companies' hiring teams, not a customer product outsi… | 1 |
@@ -1603,9 +1629,11 @@ _Last updated 2026-12-07._
 | cannot support target comp - raising a M pre-seed round (below $2M threshold), no closed round confirmed; revenue limited to private-beta wi… | 1 |
 | cannot support target comp - pre-seed round still open/unclosed as of May 2026 per Wesley Clover writeup, no closed funding amount disclosed… | 1 |
 | cannot support target comp - pre-seed $825K (South Park Commons, Nov 2025), below $2M threshold; only 1 paying customer disclosed, no revenu… | 1 |
+| cannot support target comp - only ~EUR1.3-2M raised, below $2M threshold, no revenue evidence | 1 |
 | cannot support target comp - only ~$500K YC funding disclosed, no revenue evidence | 1 |
 | cannot support target comp - only ~$1.2-1.4M raised (Cedar-IBSi Capital, Feb 2025), below the $2M bar, no revenue evidence found | 1 |
 | cannot support target comp - only standard YC W26 investment (~00K) confirmed, no additional seed/revenue evidence found | 1 |
+| cannot support target comp - only raised ~$500K pre-seed (Rs 4.2 Cr, Nov 2025), no revenue evidence | 1 |
 | cannot support target comp - only funding on record is a non-equity NUMA assistance program, no VC funding or verifiable revenue evidence fo… | 1 |
 | cannot support target comp - only 0K total raised (InsurTech NY, BrokerTech Ventures), far below the ~M bar and no revenue evidence found (G… | 1 |
 | cannot support target comp - only .1M raised across 6 small rounds since 2018, no confirmed recent round found despite 8 years of operation,… | 1 |
@@ -1615,6 +1643,7 @@ _Last updated 2026-12-07._
 | cannot support target comp - no verifiable funding amount found (Wellfound lists 'recently funded' with $0 valuation and no disclosed round … | 1 |
 | cannot support target comp - no seed round found beyond YC standard deal, 2-person founding team, no revenue evidence | 1 |
 | cannot support target comp - no funding or revenue evidence found (early pilot stage, no investors/team info surfaced) | 1 |
+| cannot support target comp - no funding or revenue evidence found (Stanford CodeX TechIndex listing, funding field blank) | 1 |
 | cannot support target comp - no funding evidence found; hiring for CTO role suggests pre-funding/idea stage | 1 |
 | cannot support target comp - no funding evidence found across multiple searches; appears to be a very small early-stage team (Vapi, Gujarat … | 1 |
 | cannot support target comp - no funding beyond YC standard deal found, no revenue evidence (2-person team, YC S26) | 1 |
@@ -1680,7 +1709,7 @@ _Last updated 2026-12-07._
 |---|---|---|---|---|
 | board:remoteok-ai | Remote OK — AI startups | 2026-12-07 | 4 | 71 |
 | board:wellfound-remote-ai | Wellfound — remote AI startups | 2026-12-07 | 4 | 77 |
-| geo:bangalore-ai | Bangalore AI startups hiring engineers | 2026-09-23 | 3 | 28 |
+| geo:bangalore-ai | Bangalore AI startups hiring engineers | 2026-12-08 | 4 | 40 |
 | geo:bangalore-ai-devtools | Bangalore AI devtools and infrastructure startups | 2026-09-24 | 3 | 21 |
 | geo:bangalore-ai-seed | Bangalore AI startups, seed to Series A, funded in last 12 months | 2026-09-25 | 3 | 22 |
 | geo:europe-non-yc-early | Europe (esp. Luxembourg) AI startups, non-YC-backed, funded by other reputable VCs, early stage | 2026-09-29 | 3 | 27 |
@@ -1707,4 +1736,4 @@ _Last updated 2026-12-07._
 | vertical:healthtech-ai | Applied AI — healthtech | 2026-12-03 | 3 | 49 |
 | vertical:legal-ai | Applied AI — legal and compliance | 2026-12-06 | 3 | 52 |
 | vertical:sales-support-ai | Applied AI — sales and support | 2026-12-06 | 3 | 42 |
-| vertical:space-deeptech | Space and deep tech with software/AI core (CanSat + ISRO hook) | 2026-09-22 | 2 | 23 |
+| vertical:space-deeptech | Space and deep tech with software/AI core (CanSat + ISRO hook) | 2026-12-08 | 3 | 23 |
