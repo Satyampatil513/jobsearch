@@ -1,10 +1,19 @@
 # Job search pipeline — results
 
-_Last updated 2026-12-08._
+_Last updated 2026-12-09._
 
-**963** companies seen total — **481** enriched, **434** rejected, **48** still queued.
+**981** companies seen total — **486** enriched, **444** rejected, **51** still queued.
 
 ## Outreach queue — email these
+
+### Session: 2026-12-09
+
+| Session | Score | Company | Who to contact | Angle |
+|---|---|---|---|---|
+| 2026-12-09 | 52.0 | Kalepa (kalepa.com) | Paul Monasterio, CEO & co-founder - LinkedIn (no verified email found; do not guess an address) | Open with the Nov 5 2026 $75M Series B at $470M valuation and the stated plan to double the engineering workforce in 2027. Ask about backend… |
+| 2026-12-09 | 43.0 | Feathery (feathery.io) | Peter Dun, Founder & CEO - LinkedIn (no verified email found; do not guess an address) | Open with the ~$25M Series A (Portage Ventures, ~July 2026) - very fresh. Ask about backend/AI engineering roles on the AI form-building eng… |
+| 2026-12-09 | 31.0 | GC AI (gc.ai) | Cecilia Ziniti, CEO & co-founder - LinkedIn (no verified email found; do not guess an address) | Open with the $60M Series B (Nov 2025, $555M valuation) and the +367% headcount growth signal. Ask about backend/AI engineering roles on the… |
+| 2026-12-09 | 30.0 | Trunk Tools (trunktools.com) | Dr. Sarah Buchner, Founder & CEO - LinkedIn (no verified email found; do not guess an address) | Open with the $40M Series B (Insight Partners, July 2025) and the company's framing as bringing 'ChatGPT to construction' documents. Ask abo… |
 
 ### Session: 2026-12-08
 
@@ -562,6 +571,16 @@ _Last updated 2026-12-08._
 | 2026-08-17 | 47.0 | Steps AI (stepsai.co) | Reshmanth Jonnalagadda, Co-Founder. LinkedIn: https://ca.linkedin.com/in/reshmanth-jonnalagadda. No public email found - do not invent one. | 1. Open with: Steps AI ('AI Agents That Sell, Support, and Act') is a bootstrapped, 29-person agentic-AI product company with an open Softwa… |
 
 ## Ranked candidates
+
+### Session: 2026-12-09
+
+| Session | Tier | Score | Company | Domain | Location | Funding | Last round | Headcount | Sector | Risk flags | Careers |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-09 | C | 52.0 | Kalepa | kalepa.com | New York, NY | $91M total ($14M Series A 2021 + $75M Series B Nov 2026) | $75M Series B at $470M valuation, led by Updata Partners, announced 2026-11-05 (source: alleywatch.com, fintech.global) | ~60-93 (sources conflict: Revelio Labs 93 as of June 2026, Built In 60, LeadIQ 55; LinkedIn range not confirmed) | AI-first fintech | None found. Checked explicitly for layoffs/down-round/founder departure - found none. Funding is fresh (Nov 2026), company reports profitabi… | [link](https://job-boards.greenhouse.io/kalepa) |
+| 2026-12-09 | C | 43.0 | Feathery | feathery.io | San Francisco, CA | ~$30-38M total (sources conflict: Seedtable/Simplify ~$30M, Caplight $38M; CB Insights shows an outlier $50K that appears to be a data error… | ~$25M Series A led by Portage Ventures, with seed investors Index Ventures and Bain Capital Ventures participating, announced ~2026-07 (sour… | ~27-37 (Wellfound 11-50, Dealroom 37, Built In SF 27) - small team, near the 5-25 sweet spot | AI-native infrastructure and devtools | None found. Checked explicitly for layoffs/down-round/founder departure - no negative signals surfaced. Funding is very fresh (~July 2026), … | unknown - not confirmed in research; check feathery.io/about or company LinkedIn |
+| 2026-12-09 | C | 31.0 | GC AI | gc.ai | San Francisco Bay Area, CA | ~$73M total (seed ~$1.65M May 2024 + $60M Series B Nov 2025) | $60M Series B at $555M valuation, led by Scale Venture Partners and Northzone, announced 2025-11-07 (source: businesswire.com, artificiallaw… | ~100-142 (LinkedIn range 51-200; PitchBook 142; TrueUp 120; Built In 100; Kscope ~105) - converging around 100-140 | AI-first SaaS / B2B | None found. Checked explicitly for layoffs/down-round/founder departure via web search alongside other legal-tech layoffs (Robin AI, SirionL… | [link](https://builtin.com/company/gc-ai/jobs) |
+| 2026-12-09 | C | 30.0 | Trunk Tools | trunktools.com | New York, NY | $70M total ($20M Series A 2024 + $40M Series B July 2025) | $40M Series B led by Insight Partners, announced 2025-07-24 (source: insightpartners.com, siliconangle.com, commercialobserver.com) | ~100-115 (Revelio Labs ~109 as of March 2026, TipRanks 113 as of Aug 2026, Tracxn 107, PitchBook 101 - converging around 100-115) | Applied AI in a vertical | None found. Checked explicitly for layoffs/down-round/founder departure via web search - no negative signals surfaced. Funding is within the… | [link](https://jobs.insightpartners.com/companies/trunk-tools-2-e8102c0f-040a-40ca-84f3-0079f44031a4) |
+| 2026-12-09 | C | 25.0 | Radformation | radformation.com | New York, NY | $11.72M total over 7 rounds per CB Insights (figures conflict across sources: ZoomInfo shows $2.6M, Welcome to the Jungle shows $9.2M) | ~$6.86M Series A-ish round dated May 2023 with Bessemer Venture Partners / BVP Forge participation (CB Insights); this round is now >24 mont… | ~115-150 (Built In 115 total employees, RemoteOK 150, Jobgether range 51-200) | Applied AI in a vertical | Stale-funding risk: most recent identifiable round is ~May 2023, now >24 months old, with no newer raise found despite active product shippi… | [link](https://radformation.com/careers) |
 
 ### Session: 2026-12-08
 
@@ -1299,6 +1318,8 @@ _Last updated 2026-12-08._
 | stale funding / questionable runway - total $2.84M raised, last round only $1.1M and closed Sep 2023 (~3yr old), no newer round found despit… | 1 |
 | stage/size — Series C (25M total, 00M valuation), 190-235 employees; exceeds target stage/size criteria (Series B only if under 200, sweet s… | 1 |
 | stage/size mismatch — Series B2+ company (~$23-32M cumulative across multiple rounds per CB Insights/Dealroom; latest confirmed $8.5M Series… | 1 |
+| stage/size exclusion: ~270-300 employees per Revelio Labs/LeadIQ/StartupHub (2026 estimates), far past the 200-person Series B cutoff at $1B… | 1 |
+| stage/size exclusion: major foundation-model company, hundreds-1000+ employees and far past Series D funding, well beyond the 200-person Ser… | 1 |
 | stage/size exclusion: Series C, ~$73M raised, ~200-214 employees (LeadIQ/PitchBook) — past the Series-A/under-200-people ceiling for Series … | 1 |
 | stage/size exceeds criteria: Series C, 232 employees, no APAC/India remote signal (LA/NYC/Toronto only) | 1 |
 | stage too late — Series B+ (~$88.5-113M raised), ~350 employees, exceeds the 200-headcount cap for Series B-stage companies | 1 |
@@ -1452,6 +1473,7 @@ _Last updated 2026-12-08._
 | hard exclusion: digital production consultancy/agency, not a product company (distinct from FutureSight Ventures) | 1 |
 | hard exclusion: dead - domain unreachable (ENOTFOUND), no product, likely miscategorized board listing | 1 |
 | hard exclusion: Web3/crypto-only — DePIN decentralized-compute orchestration network secured by $NODE token economics, Gate 1 permanent | 1 |
+| hard exclusion: Web3/crypto-only - decentralized data network (DePIN) monetized via token/Foundation structure, blockchain infrastructure co… | 1 |
 | hard exclusion Gate 1: space launch vehicles, hardware not software (user feedback) | 1 |
 | hard exclusion Gate 1: satellite telecom hardware, no software product fit (user feedback) | 1 |
 | hard exclusion Gate 1: non-AI fintech, no meaningful AI core (user feedback) | 1 |
@@ -1514,7 +1536,9 @@ _Last updated 2026-12-08._
 | dead: shut down / no longer active (deadpooled) | 1 |
 | dead: confirmed company shutdown -- Ragie's RAG-as-a-service platform ended July 19 2026, customers directed to export data by Jul 3 deadlin… | 1 |
 | dead: company announced it is shutting down in 2026, customers told to migrate off platform before service termination (per buildbetter.ai a… | 1 |
+| dead: acquired by Apple in 2017 (acqui-hire), service discontinued, no independent operations since | 1 |
 | dead: acquired by Adobe Sept 2026, team absorbed, product shut down (techcrunch.com/2026/09/02/adobe-acquires-indian-market-intelligence-sta… | 1 |
+| dead: acquired and absorbed by Voltron Data (Jan 2024); founder joined Voltron as VP AI&OSS | 1 |
 | dead: acquired and absorbed by Salesforce, completed 2025-12-01 (salesforce.com/news/stories/salesforce-signs-definitive-agreement-to-acquir… | 1 |
 | dead: acquired and absorbed by Privateer (May 2024) after near-bankruptcy and layoffs | 1 |
 | dead: acquired and absorbed by OpenAI (April 2025), product wound down, founder now PM at OpenAI | 1 |
@@ -1706,16 +1730,21 @@ _Last updated 2026-12-08._
 | Gate1 fail: not an AI-native software product company — custom AI development/consulting agency (services/consulting/agency hard exclusion).… | 1 |
 | Gate 4 negative signals: round is ~2yrs old not 2026, reportedly failed to raise Series A, recent layoffs (user feedback - pipeline data was… | 1 |
 | Gate 4 negative signals - co-founder Venkat Mani has departed (now listed as 'Former Co-Founder'); combined with stale funding (last Series … | 1 |
+| Gate 4 fail / dead: sources conflict but indicate shutdown or acquisition by HME Hospitality & Specialty Communications (2025); last raise o… | 1 |
 | Gate 3 — no verifiable funding found despite multiple searches (very early team, 1-10 people, founding-engineer roles being posted); funding… | 1 |
 | Gate 3 — no verifiable funding amount found; only backing mentioned is University of Chicago (incubator-level), not a confirmed M+ VC raise;… | 1 |
 | Gate 3 — funding amount undisclosed despite strong team pedigree (Stanford/Harvard/IIT Delhi/Penn) and named angel backers; no confirmed dol… | 1 |
 | Gate 3 — cannot support target comp. Founded 2021/YC S22, still only 4 employees per Crunchbase/PitchBook; no confirmed funding round beyond… | 1 |
 | Gate 3 fail: cannot support target comp. Recall (Amsterdam, founded 2022 by Paul Richards) has raised only ~$1.62M total (a $1.5M Calacanis-… | 1 |
 | Gate 3 fail: cannot support target comp. Raised only $500K (YC-standard pre-seed, Jun 2025) per Crunchbase/PitchBook/aVenture — well under t… | 1 |
+| Gate 3 fail: cannot support target comp - total funding only ~$200K (GBP120k seed + ~$46K pre-seed), reported ~$1M revenue with only 9 staff… | 1 |
 | Gate 3 fail per criteria.md's explicit rule: funding amount genuinely could not be found. Unstract (Zipstack Inc.) raised one Lightspeed-led… | 1 |
 | Gate 3 comp: unfunded 13-person team, cannot plausibly pay 25-30 LPA; founder quality concerns (user feedback) | 1 |
 | Gate 3 comp: bootstrapped with no revenue evidence; team quality concerns (user feedback) | 1 |
 | Gate 2 location: Noida-onsite, the city he is leaving (user feedback); also comp doubts | 1 |
+| Gate 1 fail: physical products company (custom stickers, labels, magnets, apparel, printing/manufacturing), not an AI-native software compan… | 1 |
+| Gate 1 fail: insurance brokerage/comparison platform (insurtech); AI (fraud detection, claims automation) is a feature bolted onto an existi… | 1 |
+| Gate 1 fail: Shopify quiz/marketing SaaS tool founded 2016; new AI quiz builder (Phoenix, Oct 2026) is a feature layered onto an existing no… | 1 |
 | Dead: acquired and absorbed. Mintlify acquired Trieve (announced Jul 24, 2025); Trieve is being sunset Nov 1 with its license changed to MIT… | 1 |
 | AI features (Magic Fields, Recap Assistant, follow-up detection) are assistive additions to a core CRM/contact-management SaaS product, not … | 1 |
 
@@ -1730,7 +1759,7 @@ _Last updated 2026-12-08._
 | geo:bangalore-ai-seed | Bangalore AI startups, seed to Series A, funded in last 12 months | 2026-09-25 | 3 | 22 |
 | geo:europe-non-yc-early | Europe (esp. Luxembourg) AI startups, non-YC-backed, funded by other reputable VCs, early stage | 2026-09-29 | 3 | 27 |
 | geo:india-ai-devtools | India-based AI devtools and infrastructure startups | 2026-12-08 | 4 | 27 |
-| geo:india-ai-seed | India AI startups, pre-seed to Series A, funded in last 12 months | 2026-09-23 | 3 | 13 |
+| geo:india-ai-seed | India AI startups, pre-seed to Series A, funded in last 12 months | 2026-12-09 | 4 | 31 |
 | geo:remote-india-ai | AI startups hiring remote-within-India engineers | 2026-09-25 | 3 | 37 |
 | geo:us-non-yc-early | US AI startups, non-YC-backed, funded by other reputable VCs, early stage | 2026-11-30 | 3 | 21 |
 | investor:accel-seed | Accel seed-stage AI cheques | 2026-09-23 | 3 | 27 |
