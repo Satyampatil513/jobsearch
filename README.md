@@ -2,7 +2,7 @@
 
 _Last updated 2026-12-09._
 
-**981** companies seen total — **486** enriched, **444** rejected, **51** still queued.
+**988** companies seen total — **489** enriched, **456** rejected, **43** still queued.
 
 ## Outreach queue — email these
 
@@ -10,6 +10,7 @@ _Last updated 2026-12-09._
 
 | Session | Score | Company | Who to contact | Angle |
 |---|---|---|---|---|
+| 2026-12-09 | 76.0 | Desible.ai (desible.ai) | Omkar Raikar or Uttam Tiwari (co-founders) — no email found via public GitHub commit search (find_contacts.py returned no results); reach vi… | 1) Open with the ₹32 Cr seed-plus round led by Prime Venture Partners, announced Oct 2026 — ask what the funding unlocks on the engineering … |
 | 2026-12-09 | 52.0 | Kalepa (kalepa.com) | Paul Monasterio, CEO & co-founder - LinkedIn (no verified email found; do not guess an address) | Open with the Nov 5 2026 $75M Series B at $470M valuation and the stated plan to double the engineering workforce in 2027. Ask about backend… |
 | 2026-12-09 | 43.0 | Feathery (feathery.io) | Peter Dun, Founder & CEO - LinkedIn (no verified email found; do not guess an address) | Open with the ~$25M Series A (Portage Ventures, ~July 2026) - very fresh. Ask about backend/AI engineering roles on the AI form-building eng… |
 | 2026-12-09 | 31.0 | GC AI (gc.ai) | Cecilia Ziniti, CEO & co-founder - LinkedIn (no verified email found; do not guess an address) | Open with the $60M Series B (Nov 2025, $555M valuation) and the +367% headcount growth signal. Ask about backend/AI engineering roles on the… |
@@ -576,11 +577,14 @@ _Last updated 2026-12-09._
 
 | Session | Tier | Score | Company | Domain | Location | Funding | Last round | Headcount | Sector | Risk flags | Careers |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-09 | B | 76.0 | Desible.ai | desible.ai | Bengaluru, India | ₹32 Cr (~$3.7M USD) | Seed-plus, announced 2026-10-07 (Inc42, Indian Startup News) | 1-10 (FundedIQ, Oct 2026) | Applied AI vertical | None found — actively searched for layoffs/down-round/founder-exit signals via web search on 2026-12-09; no negative coverage found. Round i… | unknown |
 | 2026-12-09 | C | 52.0 | Kalepa | kalepa.com | New York, NY | $91M total ($14M Series A 2021 + $75M Series B Nov 2026) | $75M Series B at $470M valuation, led by Updata Partners, announced 2026-11-05 (source: alleywatch.com, fintech.global) | ~60-93 (sources conflict: Revelio Labs 93 as of June 2026, Built In 60, LeadIQ 55; LinkedIn range not confirmed) | AI-first fintech | None found. Checked explicitly for layoffs/down-round/founder departure - found none. Funding is fresh (Nov 2026), company reports profitabi… | [link](https://job-boards.greenhouse.io/kalepa) |
+| 2026-12-09 | C | 50.0 | AllSpice.io | allspice.io | Somerville, Massachusetts, US (one source says San Francisco — unresolved discrepancy) | ~$25M total (sources vary $21M-$24.9M pre-Series A, ~$25M post) | $15M Series A led by Rethink Impact, announced mid-2025 (~June 2025) | ~44 worldwide as of March 2026 (Revelio Labs); other trackers show 10-50, wide variance | AI-native infrastructure and devtools | None found — actively searched for layoffs/down-round/founder-departure signals on 2026-12-09; no negative coverage found. Series A is ~18 m… | unknown |
 | 2026-12-09 | C | 43.0 | Feathery | feathery.io | San Francisco, CA | ~$30-38M total (sources conflict: Seedtable/Simplify ~$30M, Caplight $38M; CB Insights shows an outlier $50K that appears to be a data error… | ~$25M Series A led by Portage Ventures, with seed investors Index Ventures and Bain Capital Ventures participating, announced ~2026-07 (sour… | ~27-37 (Wellfound 11-50, Dealroom 37, Built In SF 27) - small team, near the 5-25 sweet spot | AI-native infrastructure and devtools | None found. Checked explicitly for layoffs/down-round/founder departure - no negative signals surfaced. Funding is very fresh (~July 2026), … | unknown - not confirmed in research; check feathery.io/about or company LinkedIn |
 | 2026-12-09 | C | 31.0 | GC AI | gc.ai | San Francisco Bay Area, CA | ~$73M total (seed ~$1.65M May 2024 + $60M Series B Nov 2025) | $60M Series B at $555M valuation, led by Scale Venture Partners and Northzone, announced 2025-11-07 (source: businesswire.com, artificiallaw… | ~100-142 (LinkedIn range 51-200; PitchBook 142; TrueUp 120; Built In 100; Kscope ~105) - converging around 100-140 | AI-first SaaS / B2B | None found. Checked explicitly for layoffs/down-round/founder departure via web search alongside other legal-tech layoffs (Robin AI, SirionL… | [link](https://builtin.com/company/gc-ai/jobs) |
 | 2026-12-09 | C | 30.0 | Trunk Tools | trunktools.com | New York, NY | $70M total ($20M Series A 2024 + $40M Series B July 2025) | $40M Series B led by Insight Partners, announced 2025-07-24 (source: insightpartners.com, siliconangle.com, commercialobserver.com) | ~100-115 (Revelio Labs ~109 as of March 2026, TipRanks 113 as of Aug 2026, Tracxn 107, PitchBook 101 - converging around 100-115) | Applied AI in a vertical | None found. Checked explicitly for layoffs/down-round/founder departure via web search - no negative signals surfaced. Funding is within the… | [link](https://jobs.insightpartners.com/companies/trunk-tools-2-e8102c0f-040a-40ca-84f3-0079f44031a4) |
 | 2026-12-09 | C | 25.0 | Radformation | radformation.com | New York, NY | $11.72M total over 7 rounds per CB Insights (figures conflict across sources: ZoomInfo shows $2.6M, Welcome to the Jungle shows $9.2M) | ~$6.86M Series A-ish round dated May 2023 with Bessemer Venture Partners / BVP Forge participation (CB Insights); this round is now >24 mont… | ~115-150 (Built In 115 total employees, RemoteOK 150, Jobgether range 51-200) | Applied AI in a vertical | Stale-funding risk: most recent identifiable round is ~May 2023, now >24 months old, with no newer raise found despite active product shippi… | [link](https://radformation.com/careers) |
+| 2026-12-09 | C | 15.0 | AppZen | appzen.com | San Jose / Silicon Valley, US (not re-verified exact city this run) | ~$276-290M (sources disagree; trackers cite $276M-$290M total) | $180M Series D led by Riverwood Capital, announced 2025-09-22 | ~370-373 as of mid-2026 per one tracker (down from ~500 reported Feb 2026) — figures are inconsistent across sources (311-500 range seen) | AI-first SaaS / B2B | Headcount tracker (webflow.unifygtm.com insights) shows ~500 employees Feb 2026 dropping to ~373 by Jun 2026 — a ~25% decline with no corrob… | [link](https://www.appzen.com/press-page (press page only, not verified careers URL)) |
 
 ### Session: 2026-12-08
 
@@ -1417,6 +1421,7 @@ _Last updated 2026-12-09._
 | not an AI-native software company - AI (question-generation, AI Engine) is a bolted-on feature added to an established 2009 assessment/e-lea… | 1 |
 | not an AI-native software company (wealthtech/RSU tax platform, rule-based lot-selection and tax computation, no AI/ML core found) | 1 |
 | not an AI-native software company (solar design/CAD SaaS, not AI-core product) | 1 |
+| not an AI-native software company (social-media community management / DM-subscription / loyalty SaaS; AI features such as a content co-pilo… | 1 |
 | not an AI-native software company (skin-health service/clinical program with AI feature bolted on, not an AI-native software product) | 1 |
 | not an AI-native software company (robotics-first — core product is robot foundation models/control for physical robots & actuated devices);… | 1 |
 | not an AI-native software company (ready-to-cook packaged food product, no software/AI core) | 1 |
@@ -1700,11 +1705,22 @@ _Last updated 2026-12-09._
 | cannot support target comp - $1.2M pre-seed (Kalaari Capital's CXXO), below the ~$2M bar | 1 |
 | cannot support target comp (total funding ~$950K-$1.4M seed, Aug 2024, below $2M threshold; no revenue evidence found; round also >24mo old) | 1 |
 | cannot support target comp (pre-seed ~M combined with GPU credits/perks, not verifiable cash funding near M; Mumbai/SF, not Bangalore) | 1 |
+| cannot support target comp (no-code AI workflow agents, Gurugram/Bengaluru, 1-10 employees; seed round via Inflection Point Ventures' IdeaSc… | 1 |
+| cannot support target comp (identity likely 'Outpost Innovations', SF gen-AI pre-seed with ~$1M total funding per VCBacked; a separate same-… | 1 |
+| cannot support target comp (identity ambiguous between a recruitment-AI co in Utrecht ~$500K funded, and a doc-intelligence co; either way f… | 1 |
 | cannot support target comp (funding/revenue unverifiable — no funding round, investor, or revenue evidence found in any source despite multi… | 1 |
 | cannot support target comp (funding amount unverifiable — named backers AICONIC Ventures and Pruven Capital but no confirmed dollar figure; … | 1 |
 | cannot support target comp (funding amount undisclosed/unverifiable — only known investor is Upsparks Capital, no dollar figure found; ~5-pe… | 1 |
+| cannot support target comp (founded 2020, Fremont CA; no funding round found in any tracker; product description itself is inconsistent acro… | 1 |
+| cannot support target comp (bootstrapped AI-SaaS-adoption layer, SF, ~3-10 people, no VC funding, ~$330K 2025 revenue — well under the reven… | 1 |
+| cannot support target comp (agentic-AI research co, Sunnyvale, 1-10 employees; no funding round, investor, or amount found anywhere) | 1 |
 | cannot support target comp (YC P26 batch, founded 2026, 3-person team; only funding found is the standard YC batch investment (~$500K) -- no… | 1 |
+| cannot support target comp (Sei AI, YC-backed mortgage-lending voice AI agents; CB Insights shows ~$500K total raised, under $2M threshold) | 1 |
 | cannot support target comp (M seed, May 2026 — below the ~M threshold, no revenue evidence found) | 1 |
+| cannot support target comp (Bengaluru aviation-AI copilot, founded 2025, 0 employees listed, no funding found) | 1 |
+| cannot support target comp (AI-powered digital-asset/brand-name marketplace, Bangalore, 1-10 employees; no funding announcement found anywhe… | 1 |
+| cannot support target comp (AI reconciliation 'coworkers' for finance ops, Techstars-backed only — accelerator cheque, not a real seed; no f… | 1 |
+| cannot support target comp (AI growth-marketing platform, 1-10 employees, founded 2024, no funding round found in any tracker) | 1 |
 | cannot support target comp (00K total funding, ~5 employees — tiny pre-seed with nothing else going for it per Gate 3; also US-based, no con… | 1 |
 | cannot support target comp | 1 |
 | biotech diagnostics — product is a physical/molecular diagnostic test (Ataraxis Breast cancer prognostic assay), fails Gate 1 hardware/devic… | 1 |
@@ -1762,7 +1778,7 @@ _Last updated 2026-12-09._
 | geo:india-ai-seed | India AI startups, pre-seed to Series A, funded in last 12 months | 2026-12-09 | 4 | 31 |
 | geo:remote-india-ai | AI startups hiring remote-within-India engineers | 2026-09-25 | 3 | 37 |
 | geo:us-non-yc-early | US AI startups, non-YC-backed, funded by other reputable VCs, early stage | 2026-11-30 | 3 | 21 |
-| investor:accel-seed | Accel seed-stage AI cheques | 2026-09-23 | 3 | 27 |
+| investor:accel-seed | Accel seed-stage AI cheques | 2026-12-09 | 4 | 34 |
 | investor:antler-elevation | Antler / Elevation recent AI cheques | 2026-09-24 | 3 | 22 |
 | investor:blume-india-quotient | Blume / India Quotient / Kae recent AI cheques | 2026-09-26 | 3 | 21 |
 | investor:peak-xv-surge | Peak XV Surge AI cohort | 2026-09-26 | 3 | 24 |
