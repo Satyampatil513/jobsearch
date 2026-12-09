@@ -136,7 +136,12 @@ CREATE TABLE IF NOT EXISTS companies (
     contact         TEXT,
     followup_due    TEXT,
     outcome         TEXT,
-    notes           TEXT
+    notes           TEXT,
+
+    notion_page_id  TEXT,
+    outreach_status TEXT,
+    outreach_draft  TEXT,
+    drafted_at      TEXT
 );
 
 CREATE TABLE IF NOT EXISTS search_log (
@@ -177,6 +182,10 @@ MIGRATIONS = [
     ("companies", "city", "TEXT"),
     ("companies", "skill_match", "REAL"),
     ("companies", "triage_note", "TEXT"),
+    ("companies", "notion_page_id", "TEXT"),
+    ("companies", "outreach_status", "TEXT"),
+    ("companies", "outreach_draft", "TEXT"),
+    ("companies", "drafted_at", "TEXT"),
     ("search_log", "pool", "TEXT DEFAULT 'other'"),
     ("search_log", "active", "INTEGER DEFAULT 1"),
     ("search_log", "cursor", "TEXT"),
@@ -563,6 +572,99 @@ def followups_due(conn: sqlite3.Connection) -> list[dict]:
     return [dict(r) for r in rows]
 
 
+# ---------------------------------------------------------------------------
+# Outreach tracking (Notion sync + drafts)
+# ---------------------------------------------------------------------------
+
+OUTREACH_STATUSES = ("To contact", "Contacted", "Replied", "Interview", "Closed")
+# Statuses that mean the user has acted on the company.
+OUTREACH_ACTIVE = OUTREACH_STATUSES[1:]
+FOLLOWUP_DAYS = 7
+
+
+def draft_batch(conn: sqlite3.Connection, limit: int = 5) -> list[dict]:
+    """Enriched outreach targets with no draft yet and not yet contacted, best score first."""
+    rows = conn.execute(
+        """
+        SELECT * FROM companies
+        WHERE status = 'enriched' AND outreach_flag = 1
+          AND (outreach_draft IS NULL OR TRIM(outreach_draft) = '')
+          AND (outreach_status IS NULL OR outreach_status = 'To contact')
+        ORDER BY score DESC, first_seen ASC
+        LIMIT ?
+        """,
+        (limit,),
+    ).fetchall()
+    return [dict(r) for r in rows]
+
+
+def set_draft(conn: sqlite3.Connection, domain: str, text: str) -> str:
+    d = _require_exists(conn, domain)
+    if text is None or not text.strip():
+        raise ValueError("draft text is empty")
+    conn.execute(
+        "UPDATE companies SET outreach_draft = ?, drafted_at = ? WHERE domain = ?",
+        (text.strip(), today(), d),
+    )
+    conn.commit()
+    return d
+
+
+def notion_push_rows(conn: sqlite3.Connection) -> list[dict]:
+    """Rows to mirror into Notion: enriched outreach targets, plus anything already synced."""
+    rows = conn.execute(
+        """
+        SELECT * FROM companies
+        WHERE (status IN ('enriched', 'applied') AND outreach_flag = 1)
+           OR notion_page_id IS NOT NULL
+        ORDER BY score DESC
+        """
+    ).fetchall()
+    return [dict(r) for r in rows]
+
+
+def set_notion_page_id(conn: sqlite3.Connection, domain: str, page_id: str) -> None:
+    d = _require_exists(conn, domain)
+    conn.execute("UPDATE companies SET notion_page_id = ? WHERE domain = ?", (page_id, d))
+    conn.commit()
+
+
+def domain_for_notion_page(conn: sqlite3.Connection, page_id: str) -> Optional[str]:
+    row = conn.execute(
+        "SELECT domain FROM companies WHERE notion_page_id = ?", (page_id,)).fetchone()
+    return row["domain"] if row else None
+
+
+def apply_outreach_status(conn: sqlite3.Connection, domain: str, status: str) -> dict:
+    """
+    Apply a status read back from Notion. The user owns Status, so it is stored as given.
+    First move to Contacted or later sets applied_at (if null) and followup_due (+7d, if
+    null). Replied/Interview/Closed also write outcome. Moving back to To contact or
+    Contacted never erases applied_at/followup_due; it only clears an outcome that this
+    function wrote earlier.
+    """
+    d = _require_exists(conn, domain)
+    if status not in OUTREACH_STATUSES:
+        raise ValueError(f"unknown outreach status {status!r}; expected one of {OUTREACH_STATUSES}")
+    row = conn.execute("SELECT * FROM companies WHERE domain = ?", (d,)).fetchone()
+    updates: dict[str, Any] = {"outreach_status": status}
+    if status in OUTREACH_ACTIVE:
+        if not row["applied_at"]:
+            updates["applied_at"] = today()
+        if not row["followup_due"]:
+            updates["followup_due"] = (date.today() + timedelta(days=FOLLOWUP_DAYS)).isoformat()
+    if status in ("Replied", "Interview", "Closed"):
+        updates["outcome"] = status
+    elif row["outcome"] in OUTREACH_STATUSES:
+        updates["outcome"] = None
+    changed = row["outreach_status"] != status
+    set_clause = ", ".join(f"{k} = ?" for k in updates)
+    conn.execute(f"UPDATE companies SET {set_clause} WHERE domain = ?",
+                 list(updates.values()) + [d])
+    conn.commit()
+    return {"domain": d, "status": status, "changed": changed}
+
+
 def export_csv(conn: sqlite3.Connection, tiers: list[str], out_path: Path) -> int:
     placeholders = ",".join("?" * len(tiers))
     rows = conn.execute(
@@ -644,7 +746,9 @@ def generate_report(conn: sqlite3.Connection) -> str:
         "## Outreach queue — email these",
         "",
     ]
-    outreach = [r for r in ranked if r["outreach_flag"]]
+    in_progress = [r for r in ranked if r["outreach_status"] in OUTREACH_ACTIVE]
+    outreach = [r for r in ranked
+                if r["outreach_flag"] and r["outreach_status"] not in OUTREACH_ACTIVE]
     if outreach:
         for session, rows in _group_by_session(outreach):
             lines.append(f"### Session: {session}")
@@ -661,6 +765,14 @@ def generate_report(conn: sqlite3.Connection) -> str:
             lines.append("")
     else:
         lines.append("_No outreach targets flagged yet._")
+    if in_progress:
+        lines += ["", "## In progress", "", "| Company | Status | Follow-up due |", "|---|---|---|"]
+        for r in sorted(in_progress, key=lambda r: (r["followup_due"] or "9999", r["domain"])):
+            lines.append(
+                f"| {_md_escape(r['name'] or r['domain'])} | {_md_escape(r['outreach_status'])} | "
+                f"{_md_escape(r['followup_due']) or '—'} |"
+            )
+        lines.append("")
     lines += [
         "## Ranked candidates",
         "",
@@ -766,6 +878,13 @@ def build_parser() -> argparse.ArgumentParser:
     sp.add_argument("--name")
     sp.add_argument("--city")
 
+    sp = sub.add_parser("draft-batch")
+    sp.add_argument("--limit", type=int, default=5)
+
+    sp = sub.add_parser("set-draft")
+    sp.add_argument("domain")
+    sp.add_argument("--file", required=True, type=Path, dest="draft_file")
+
     sp = sub.add_parser("research-batch")
     sp.add_argument("--limit", type=int)
 
@@ -832,6 +951,14 @@ def main(argv: Optional[list[str]] = None) -> int:
                             note=args.note, recheck_in=args.recheck_in, name=args.name,
                             city=args.city)
             print(json.dumps({"domain": normalize_domain(args.domain), "status": status}))
+
+        elif args.command == "draft-batch":
+            print(json.dumps(draft_batch(conn, args.limit)))
+
+        elif args.command == "set-draft":
+            text = args.draft_file.read_text(encoding="utf-8")
+            d = set_draft(conn, args.domain, text)
+            print(json.dumps({"domain": d, "drafted_at": today()}))
 
         elif args.command == "research-batch":
             print(json.dumps(research_batch(conn, args.limit)))

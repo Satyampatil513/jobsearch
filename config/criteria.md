@@ -285,6 +285,21 @@ In `outreach_angle`, 3-4 lines:
    maps to what they build. Be concrete.
 4. Channel and why (founder email > LinkedIn DM > careers form).
 
+## Drafting the message
+One draft per outreach target, stored with `db.py set-draft`. The pipeline never sends it;
+Satyam does.
+- Written as Satyam, first person, plain and specific. Only facts in the row or the
+  candidate profile; never invent facts, emails or names.
+- Channel: if `outreach_contact` holds a real email, write an **email** (subject line +
+  body, <=150 words). Otherwise a **LinkedIn DM** (<=90 words, no subject).
+- Open with the specific signal from `outreach_angle`.
+- One concrete line on the matching project (Rankit / CLAI / Samsung SELinux pipeline) and
+  why it maps to what they build.
+- One clear ask: the role, or a 15-minute call.
+- No flattery, no "I hope this finds you well", no buzzwords, no em-dash-heavy
+  AI-sounding style.
+- Vary structure and openings across a batch so it doesn't read like a template.
+
 ## Verification rules
 - Every enriched field needs a source URL. Cross-check funding and headcount across two
   sources.

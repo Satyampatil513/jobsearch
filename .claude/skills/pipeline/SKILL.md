@@ -25,6 +25,13 @@ The run has three stages. **Discover** builds a complete list of Bangalore start
 **triage** quickly checks 10 of them a day against his skills and chooses or skips each one,
 and **research** fully researches and scores every chosen company.
 
+### 0. Sync from Notion (always first)
+
+0. `python scripts/notion_sync.py pull`. Brings back the Status he set in Notion, so
+   companies he marked Contacted/Replied/Interview/Closed drop out of the outreach queue.
+   If it prints `{"skipped": ...}`, Notion isn't configured; carry on. Never let a Notion
+   problem stop the run (a non-zero exit here is worth one line in the report, nothing more).
+
 ### A. Discover (only when the queue is low)
 
 1. `python scripts/db.py queue`. If `untriaged_bangalore` is **20 or more**, skip to
@@ -101,14 +108,22 @@ and **research** fully researches and scores every chosen company.
      overlooked even when it scores well.
    - Write a JSON file per company and call `record`, or call `reject` with a reason
      and TTL.
-7. `python scripts/db.py export --tier A,B --out exports/tier-ab.csv`
-8. `python scripts/db.py report --out README.md` — human-readable ranked-candidates table,
+7. **Draft messages.** `python scripts/db.py draft-batch --limit 5` returns the top outreach
+   targets that have no draft yet. For each, write one message following `config/criteria.md`
+   → **Drafting the message**, save it to a temp file, and store it with
+   `python scripts/db.py set-draft <domain> --file <path>`. Use only facts in the row or the
+   candidate profile. Drafts are never sent; he sends them.
+8. `python scripts/db.py export --tier A,B --out exports/tier-ab.csv`
+9. `python scripts/db.py report --out README.md` — human-readable ranked-candidates table,
    rejection-reason breakdown, and source-rotation status. This is the primary way anyone
    (including you, next run) sees results without querying the db directly.
-9. `python scripts/db.py stats` and report: list scanned and where its cursor now is, new
+10. `python scripts/notion_sync.py push` — mirrors outreach targets and drafts into Notion
+    (creates pages, updates in place, never touches his Status). Skips silently if not
+    configured. If it exits non-zero, note the `failed` count in the report and continue.
+11. `python scripts/db.py stats` and report: list scanned and where its cursor now is, new
    discovered, triaged (chosen / skipped / rejected), enriched, new Tier A companies by
    name, outreach flags raised.
-10. `git add -A && git commit -m "pipeline run <date>"`, then `git push`. In a cloud
+12. `git add -A && git commit -m "pipeline run <date>"`, then `git push`. In a cloud
     Routine session the checkout is often a **detached HEAD**, not `master` — plain
     `git push` fails with "You are not currently on a branch" in that case. Check
     `git status`/`git branch` first, and if detached, push explicitly with
@@ -118,6 +133,8 @@ and **research** fully researches and scores every chosen company.
     commit exists locally, the push failed, and why (paste the actual git error). This
     matters more than anything else in the report, because unpushed work vanishes when
     this session ends and every subsequent run re-researches it from scratch.
+    `NOTION_TOKEN` is a secret in the cloud environment: never print it, echo it, write it
+    to a file, or commit it. Check `git diff --cached` for it before committing if in doubt.
 
 ## Report format
 Keep the summary under 15 lines. Lead with the **new outreach targets** — name, who to
