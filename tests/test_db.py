@@ -326,3 +326,133 @@ def test_init_is_idempotent(tmp_path):
     row = c.execute("SELECT * FROM companies WHERE domain = 'x.com'").fetchone()
     assert row is not None
     c.close()
+
+
+# ---------------------------------------------------------------------------
+# Bangalore list + triage framework
+# ---------------------------------------------------------------------------
+
+def _write_sources(path, rows):
+    import yaml
+    path.write_text(yaml.safe_dump({"sources": rows}), encoding="utf-8")
+
+
+def test_city_is_normalized_on_enqueue(conn):
+    db.enqueue(conn, "a.ai", city="Bengaluru")
+    assert conn.execute("SELECT city FROM companies").fetchone()["city"] == "bangalore"
+
+
+def test_triage_batch_puts_bangalore_first_and_limits(conn):
+    db.enqueue(conn, "remote.ai")
+    db.enqueue(conn, "blr1.ai", city="bangalore")
+    db.enqueue(conn, "blr2.ai", city="Bengaluru")
+    batch = [r["domain"] for r in db.triage_batch(conn, limit=2)]
+    assert batch == ["blr1.ai", "blr2.ai"]
+
+
+def test_triage_choose_and_skip(conn):
+    db.enqueue(conn, "good.ai", city="bangalore")
+    db.enqueue(conn, "meh.ai", city="bangalore")
+    assert db.triage(conn, "good.ai", choose=True, match=72, note="FastAPI + RAG") == "shortlisted"
+    assert db.triage(conn, "meh.ai", choose=False, match=30, note="Java-only infra") == "skipped"
+
+    good = conn.execute("SELECT * FROM companies WHERE domain='good.ai'").fetchone()
+    meh = conn.execute("SELECT * FROM companies WHERE domain='meh.ai'").fetchone()
+    assert good["skill_match"] == 72 and good["recheck_after"] is None
+    assert meh["reject_reason"] == "Java-only infra"
+    assert meh["recheck_after"] == (date.today() + timedelta(days=180)).isoformat()
+
+    assert [r["domain"] for r in db.research_batch(conn)] == ["good.ai"]
+    assert db.triage_batch(conn) == []  # both triaged, skip not yet due
+
+
+def test_triage_requires_note_and_valid_match(conn):
+    db.enqueue(conn, "x.ai")
+    with pytest.raises(ValueError):
+        db.triage(conn, "x.ai", choose=True, match=150, note="ok")
+    with pytest.raises(ValueError):
+        db.triage(conn, "x.ai", choose=True, match=60, note="  ")
+
+
+def test_skipped_company_returns_to_triage_after_recheck(conn):
+    db.enqueue(conn, "later.ai")
+    db.triage(conn, "later.ai", choose=False, match=40, note="thin overlap", recheck_in="0d")
+    assert [r["domain"] for r in db.triage_batch(conn)] == ["later.ai"]
+
+
+def test_research_batch_orders_by_skill_match(conn):
+    for d, m in [("a.ai", 55), ("b.ai", 90), ("c.ai", 70)]:
+        db.enqueue(conn, d)
+        db.triage(conn, d, choose=True, match=m, note="fit")
+    assert [r["domain"] for r in db.research_batch(conn)] == ["b.ai", "c.ai", "a.ai"]
+    db.record(conn, "b.ai", {"name": "B", "score": 70, "tier": "B"})
+    assert [r["domain"] for r in db.research_batch(conn)] == ["c.ai", "a.ai"]
+
+
+def test_queue_status_counts(conn):
+    db.enqueue(conn, "blr.ai", city="bangalore")
+    db.enqueue(conn, "eu.ai", city="berlin")
+    db.enqueue(conn, "s.ai")
+    db.triage(conn, "s.ai", choose=True, match=60, note="fit")
+    assert db.queue_status(conn) == {
+        "untriaged_bangalore": 1, "untriaged_other": 1, "shortlisted": 1}
+
+
+def test_sources_removed_from_yaml_are_retired(conn, tmp_path):
+    src = tmp_path / "sources.yaml"
+    _write_sources(src, [{"id": "list:a", "pool": "list", "label": "A"},
+                         {"id": "old:space", "pool": "other", "label": "S"}])
+    db.sync_sources(conn, src)
+    _write_sources(src, [{"id": "list:a", "pool": "list", "label": "A"}])
+    result = db.sync_sources(conn, src)
+    assert result["retired"] == ["old:space"]
+    picked = db.get_stale_sources(conn, n=5, touch=False)
+    assert [s["source"] for s in picked] == ["list:a"]
+
+
+def test_stale_source_filters_by_pool(conn, tmp_path):
+    src = tmp_path / "sources.yaml"
+    _write_sources(src, [{"id": "list:a", "pool": "list"}, {"id": "theme:b", "pool": "other"}])
+    db.sync_sources(conn, src)
+    assert [s["source"] for s in db.get_stale_sources(conn, pool="other", touch=False)] == ["theme:b"]
+
+
+def test_every_days_holds_back_pool_scanned_recently(conn, tmp_path):
+    src = tmp_path / "sources.yaml"
+    _write_sources(src, [{"id": "theme:a", "pool": "other"}, {"id": "theme:b", "pool": "other"}])
+    db.sync_sources(conn, src)
+    first = db.get_stale_sources(conn, pool="other", every_days=7)
+    assert len(first) == 1
+    assert db.get_stale_sources(conn, pool="other", every_days=7) == []
+
+
+def test_invalid_pool_is_rejected(conn, tmp_path):
+    src = tmp_path / "sources.yaml"
+    _write_sources(src, [{"id": "x", "pool": "bogus"}])
+    with pytest.raises(ValueError):
+        db.sync_sources(conn, src)
+
+
+def test_set_cursor(conn, tmp_path):
+    src = tmp_path / "sources.yaml"
+    _write_sources(src, [{"id": "list:a", "pool": "list"}])
+    db.sync_sources(conn, src)
+    db.set_cursor(conn, "list:a", "page 4 of 31")
+    assert db.get_stale_sources(conn, touch=False)[0]["cursor"] == "page 4 of 31"
+    with pytest.raises(ValueError):
+        db.set_cursor(conn, "nope", "x")
+
+
+def test_old_db_without_new_columns_is_migrated(tmp_path):
+    import sqlite3
+    p = tmp_path / "old.db"
+    c = sqlite3.connect(p)
+    c.execute("CREATE TABLE companies (domain TEXT PRIMARY KEY, name TEXT, status TEXT)")
+    c.execute("CREATE TABLE search_log (source TEXT PRIMARY KEY, label TEXT, "
+              "last_run_at TEXT, runs INTEGER DEFAULT 0, found_new INTEGER DEFAULT 0)")
+    c.execute("INSERT INTO search_log (source) VALUES ('legacy')")
+    c.commit(); c.close()
+    assert db.main(["--db", str(p), "queue"]) == 0
+    c = db.get_connection(p)
+    row = c.execute("SELECT pool, active FROM search_log").fetchone()
+    assert (row["pool"], row["active"]) == ("other", 1)

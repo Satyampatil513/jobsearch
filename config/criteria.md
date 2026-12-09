@@ -188,6 +188,35 @@ Match on the actual company, not a fuzzy name resemblance. **Manufex (manufex.co
 DIFFERENT company from Manufact (YC S25)** and is a live candidate. When a name is merely
 similar, check the domain before excluding.
 
+## Triage — skill match: choose or skip
+
+Every company gets a quick check (a few minutes: homepage, careers page, one funding
+search) before any deep research. Triage decides only whether a company is worth the
+expensive research. The gates and exclusions above are unchanged.
+
+1. **An obvious hard-filter failure → `reject`, as before.** Hardware, services, web3,
+   already contacted, dead. Do not give these a skill-match number.
+2. **Skill match, 0-100:**
+   - **40: stack overlap.** Python backend, FastAPI, PostgreSQL, async systems, LLM APIs,
+     RAG, agents and tool calling, LangGraph, MCP, Neo4j. Full marks if the core product
+     is built on this. Low if the engineering is mostly Java/Go microservices,
+     mobile, data warehousing or classical ML with no LLM work.
+   - **30: product overlap with shipped work.** Edtech/exam prep (Rankit), devtools/CLI
+     and agent memory/RAG infra (CLAI), workflow automation (Samsung SELinux pipeline),
+     agent infra/eval. Generic AI-first B2B SaaS scores mid.
+   - **30: fit for ~1 YOE.** Team size 5-40, founding/early or new-grad roles, a founder
+     who hires on shipped work. Low if every role asks for 4+ years or the company is
+     past 200 people.
+3. **Choose** (`triage --choose`) if the match is **50 or more** and nothing visible
+   already fails Gate 3 or 4. **Skip** (`triage --skip`) otherwise, with a one-line
+   reason. Skipping is "not a fit for his skills right now", not a rejection; it is
+   rechecked after 180 days by default.
+4. Write the reasoning in `--note`. Name the specific overlap, e.g. "FastAPI + LangGraph
+   agents for K-12 tutoring, maps to Rankit". "Good fit" is not a reason.
+
+Chosen companies then get the full four-gate research and the scoring below. A chosen
+company can still be rejected at Gate 3 or 4; triage is a first look, not a guarantee.
+
 ## Scoring — base 100
 Only score companies that passed all four gates. Weighted for cold outreach: "can I reach
 someone who might say yes to a 1-YOE generalist, at a company that can pay me" beats "is
