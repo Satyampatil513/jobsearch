@@ -1,10 +1,28 @@
 # Job search pipeline — results
 
-_Last updated 2026-12-09._
+_Last updated 2026-12-10._
 
-**988** companies seen total — **489** enriched, **456** rejected, **43** still queued.
+**992** companies seen total — **503** enriched, **457** rejected, **32** still queued.
 
 ## Outreach queue — email these
+
+### Session: 2026-12-10
+
+| Session | Score | Company | Who to contact | Angle |
+|---|---|---|---|---|
+| 2026-12-10 | 81.0 | CodeKarma (codekarma.ai) | Ananth Vanchi, Founder - no verified email or LinkedIn URL found despite search; recommend searching LinkedIn for 'Ananth Vanchi CodeKarma' | Open with the Prosus/Accel-led pre-seed and the in-talks follow-on round as proof of investor confidence. Ask about a Founding/Backend Engin… |
+| 2026-12-10 | 79.0 | Bhindi.io (bhindi.io) | Sowmay Jain, Founder & CEO - no verified email or LinkedIn URL found despite search; recommend searching LinkedIn/X directly for 'Sowmay Jai… | Open with the Cyber Fund pre-seed and the 'background agents that work while you're offline' pitch. Ask about a Founding/Backend Engineer ro… |
+| 2026-12-10 | 77.0 | Scalekit (scalekit.com) | Satya Devarakonda, Co-founder - no verified email found; company lists a general careers@scalekit.com and founders@scalekit.com (per a third… | Open with the Together Fund/Z47-led seed and the MCP-server-authentication angle. Ask specifically about the Developer Experience / Backend … |
+| 2026-12-10 | 76.0 | MeshDefend (meshdefend.ai) | Tejas Pandit or Ravi Chitloor, Co-founders - no verified email or LinkedIn URL found despite search; recommend searching LinkedIn for 'Tejas… | Open with the Kalaari Capital-led pre-seed and the 'AI-native OS for data infrastructure' angle (Agent Mesh). Ask about a Founding/Backend E… |
+| 2026-12-10 | 73.0 | Companion Labs (companionlabs.ai) | Akshay Jhanwar, Co-founder (BITS Pilani) - no verified email or LinkedIn URL found; recommend searching LinkedIn for 'Akshay Jhanwar Compani… | Open with the Peak XV Surge-led seed and the vernacular AI-entertainment angle. Ask about a Founding/Backend Engineer role given the very ea… |
+| 2026-12-10 | 71.0 | Nava (formerly Kluisz.ai) (kluisz.ai) | Abhinav Sinha, Co-founder (ex-OYO Global COO/CPO) - no verified email or LinkedIn found; recommend searching LinkedIn for 'Abhinav Sinha Nav… | Open with the Greenoaks-led $22M Series A and the Kluisz->Nava rebrand toward an AI-native neocloud. Ask about a Backend/Infra Engineer role… |
+| 2026-12-10 | 70.0 | Live2.ai (live2.ai) | J Venkat (co-founder) or Yash Arora (Head of Engineering per one directory) - no verified email or LinkedIn URL found; recommend searching L… | Open with the Rs130 Cr pre-Series B (Oct 2026, IvyCap) and the agentic social-commerce angle. Ask about a Backend/Full-stack AI Engineer rol… |
+| 2026-12-10 | 69.0 | Matters.AI (matters.ai) | Keshava Murthy, Co-founder - no verified email or LinkedIn found; recommend searching LinkedIn directly | Open with the Nov 2026 pre-Series A (Tanglin Venture Partners) and the rapid three-rounds-in-a-year momentum. Ask about a Backend/AI Enginee… |
+| 2026-12-10 | 68.0 | LatentForce (latentforce.ai) | Aravind Jayendran, Founder & CEO - no verified email found; LinkedIn not confirmed, recommend searching 'Aravind Jayendran LatentForce' | Open with the Dec 2025 $1.7M seed (Ideaspring/Yali) and the IISc-incubated agentic code-migration angle. Ask about a Founding/Backend Engine… |
+| 2026-12-10 | 67.0 | Hunar.AI (hunar.ai) | Shantanu Bhattacharyya, Co-founder & CTO (ex-Chief Data Scientist at Locus) - no verified email or LinkedIn found; recommend searching Linke… | Open with the Oct 2026 Series A (Blume Ventures) and the WhatsApp/voice-AI-for-frontline-hiring angle. Ask about a Backend/AI Engineer role.… |
+| 2026-12-10 | 58.0 | Soket AI Labs (soket.ai) | Abhishek Upperwal, Founder & CEO - no verified email or LinkedIn found; recommend searching LinkedIn directly | Open with the IndiaAI Mission-backed EKA-1 launch and sovereign-AI mission. Ask specifically about backend/infra engineering roles supportin… |
+| 2026-12-10 | 56.0 | iTuring.ai (ituring.ai) | Suman Singh (listed as CEO in one aggregator) - no verified email or LinkedIn found; recommend searching LinkedIn directly | Open with the July 2025 Series A and US expansion push. Ask about a Backend/AI Engineer role on the zero-code BFSI platform. Lead with Ranki… |
+| 2026-12-10 | 54.0 | Ctruh (ctruh.com) | Vinay Agastya, Founder & CEO - no verified email or LinkedIn found; recommend searching LinkedIn directly | Open with the IPV/Avinya-led seed round and the generative-AI-to-3D angle (VersaAI). Ask about a Backend/AI Engineer role. Lead with CLAI (b… |
 
 ### Session: 2026-12-09
 
@@ -572,6 +590,25 @@ _Last updated 2026-12-09._
 | 2026-08-17 | 47.0 | Steps AI (stepsai.co) | Reshmanth Jonnalagadda, Co-Founder. LinkedIn: https://ca.linkedin.com/in/reshmanth-jonnalagadda. No public email found - do not invent one. | 1. Open with: Steps AI ('AI Agents That Sell, Support, and Act') is a bootstrapped, 29-person agentic-AI product company with an open Softwa… |
 
 ## Ranked candidates
+
+### Session: 2026-12-10
+
+| Session | Tier | Score | Company | Domain | Location | Funding | Last round | Headcount | Sector | Risk flags | Careers |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-10 | A | 81.0 | CodeKarma | codekarma.ai | Bengaluru | $2.5M disclosed pre-seed; a $5-6M follow-on from the same investors was reported 'in talks' as of Sept 2026, not confirmed closed | $2.5M pre-seed led by Prosus, Accel and Xeed Ventures, with SenseAI Ventures and Stargazer Ventures participating, announced Aug 2025 | unknown | AI-native infrastructure and devtools | none found - searched for layoffs/down-round/shutdown, none found | unknown |
+| 2026-12-10 | B | 79.0 | Bhindi.io | bhindi.io | Reported as both Bengaluru (ops/dev team, per Ventureintelligence/IPO Platform) and Singapore (HQ, per AI Market Watch/Neuronfeed/Crunchbase… | $4M | $4M pre-seed led by Cyber Fund, reported mid-2025, ~$28M valuation | ~8-11 (estimates conflict across aggregators: Inc42 ~8, others 1-50 range) | AI-native infrastructure and devtools | none found - searched specifically for layoffs/shutdown/founder departure, none found | unknown |
+| 2026-12-10 | B | 77.0 | Scalekit | scalekit.com | San Francisco, USA, with an India office (city unspecified per company's own About page) | $5.5M | $5.5M seed co-led by Together Fund and Z47, reported Sept 2025 | unknown | AI-native infrastructure and devtools | none found - searched for layoffs/down-round/shutdown, none found | [link](https://www.scalekit.com/about (no dedicated careers page found; listed contact is careers@scalekit.com)) |
+| 2026-12-10 | B | 76.0 | MeshDefend | meshdefend.ai | Bengaluru | $2.3M | $2.3M pre-seed led by Kalaari Capital, with Kettleborough VC participating, reported Nov 2025 - company's first external funding | ~12 (including founders, per one source) | AI-native infrastructure and devtools | none found - searched for layoffs/down-round/shutdown, none found; round is just over a year old, not stale | unknown |
+| 2026-12-10 | B | 73.0 | Companion Labs | companionlabs.ai | Bengaluru | $2.5M | $2.5M seed led by Peak XV's Surge, reported Feb/March 2026 | unknown, likely very small (2025 founding, just-announced seed) | AI-first SaaS / B2B (consumer) | none found - searched for layoffs/shutdown/founder departure, none found | unknown |
+| 2026-12-10 | B | 71.0 | Nava (formerly Kluisz.ai) | kluisz.ai | Bengaluru (founded), company states it is moving its regional HQ to Singapore as part of Asia expansion | ~$31.6M total ($9.6M seed as Kluisz.ai + $22M Series A as Nava) | $22M Series A led by Greenoaks, with RTP Global and Unicorn India Ventures participating, reported within the last few months of 2026 | unknown | AI-native infrastructure and devtools | none found - searched for layoffs/down-round/shutdown; rebrand+HQ move to Singapore is a strategic shift, not a distress signal, but noted s… | unknown |
+| 2026-12-10 | B | 70.0 | Live2.ai | live2.ai | Bengaluru | Rs130 Cr (~$14-15M) disclosed in this round; total-to-date not disclosed by company | Rs130 Cr pre-Series B, led by IvyCap Ventures, reported late Oct 2026 | ~16 (third-party estimate, unverified) to low double digits | AI-first SaaS / B2B | none found - searched for layoffs/down-round/shutdown, none found | unknown |
+| 2026-12-10 | B | 69.0 | Matters.AI | matters.ai | Bengaluru | ~Rs175 Cr (~$18M) across pre-seed, seed and pre-Series A rounds | Rs115 Cr (~$12M) pre-Series A led by Tanglin Venture Partners, reported Nov 2026 | unknown | AI-first SaaS / B2B (data security & governance) | none found - searched for layoffs/down-round/shutdown, none found; fast repeated fundraising is a positive momentum signal, not a risk | unknown |
+| 2026-12-10 | B | 68.0 | LatentForce | latentforce.ai | Bengaluru | $1.7M | $1.7M seed, Dec 19 2025, co-led by Ideaspring Capital and Yali Capital | ~22-26 (per Caplight, mid-2026, growing 18% QoQ) | AI-native infrastructure and devtools | none found - searched for layoffs/down-round/shutdown, none found | unknown |
+| 2026-12-10 | B | 67.0 | Hunar.AI | hunar.ai | Bengaluru (per Inc42) / Gurugram and Bengaluru (per company press release - dual HQ) | ~Rs65 Cr / ~$7M total per one source; figures conflict across aggregators ($1.78M-$7M range) | Rs40 Cr (~$4.3M) Series A led by Blume Ventures, reported Oct 2026 | unknown | Applied AI vertical (HR-tech / recruiting) | none found - searched for layoffs/down-round/shutdown, none found | unknown |
+| 2026-12-10 | C | 58.0 | Soket AI Labs | soket.ai | Registered address in Gurugram (per CB Insights) but recent job postings are Bengaluru-based (per Built In) - unresolved | ~$27M disclosed (mostly IndiaAI Mission compute/grant; ~$6M private cash); company was previously described by one source as bootstrapped wi… | ~$27M seed, IndiaAI Mission-led (compute-heavy), with Bajaj Finance/Finserv Intelligence, Pennant Technologies, Finvolve, India Accelerator … | conflicting figures across sources: ~10-30 currently, with stated plans to grow to 50-60 within a year | AI-native infrastructure (foundation models) | none found re layoffs/shutdown; noting as a funding-structure risk that most of the $27M headline is GPU/storage compute credit and governme… | unknown |
+| 2026-12-10 | C | 56.0 | iTuring.ai | ituring.ai | Bengaluru | $5M disclosed in Series A; aggregator totals conflict ($5M-$6.77M across sources, unverified) | $5M Series A led by Dallas Venture Capital and Mela Ventures, reported July 2025 | unknown | AI-first fintech (BFSI) | No explicit layoff/shutdown signal found, but company was founded in 2018 and only raised its first disclosed Series A in 2025 - a notably s… | unknown |
+| 2026-12-10 | C | 54.0 | Ctruh | ctruh.com | Bengaluru (HSR Layout) | $4.5M total (incl. $2.5M seed round) | $2.5M seed co-led by Inflection Point Ventures and Avinya Ventures | unknown | AI-first SaaS / B2B (deep-tech: 3D/XR + generative AI) | none found - searched for layoffs/down-round/shutdown, none found | unknown |
+| 2026-12-10 | C | 52.0 | Kapture CX | kapturecx.com | Bengaluru | ~$18M across Series A (2023, $4M), Series A extension (Dec 2023, $4M) and pre-Series B (June 2026, $10M) | $10M pre-Series B led by Bajaj Finserv Ventures, reported June/July 2026 | 350+ (unverified, from a low-reliability draft profile) - well above the 5-40 target range | AI-first SaaS / B2B (customer experience) | none found - searched for layoffs/down-round/founder departure, none found | unknown |
 
 ### Session: 2026-12-09
 
@@ -1680,6 +1717,7 @@ _Last updated 2026-12-09._
 | cannot support target comp - only raised ~$500K pre-seed (Rs 4.2 Cr, Nov 2025), no revenue evidence | 1 |
 | cannot support target comp - only funding on record is a non-equity NUMA assistance program, no VC funding or verifiable revenue evidence fo… | 1 |
 | cannot support target comp - only 0K total raised (InsurTech NY, BrokerTech Ventures), far below the ~M bar and no revenue evidence found (G… | 1 |
+| cannot support target comp - only .6M pre-seed (Jul 2024) found despite search for a newer round; round is now ~29 months old (stale funding… | 1 |
 | cannot support target comp - only .1M raised across 6 small rounds since 2018, no confirmed recent round found despite 8 years of operation,… | 1 |
 | cannot support target comp - only $1.25M raised (Feb 2024, ~2.5yr old); Series A reportedly in talks since mid-2025 but no confirmed close f… | 1 |
 | cannot support target comp - nonprofit legal-tech; total funding ~$525K ($25K Fast Forward grant + YC F26 $500K SAFE), well below the $2M+ b… | 1 |
@@ -1771,7 +1809,7 @@ _Last updated 2026-12-09._
 | board:remoteok-ai | Remote OK — AI startups | 2026-12-07 | 4 | 71 |
 | board:wellfound-remote-ai | Wellfound — remote AI startups | 2026-12-07 | 4 | 77 |
 | geo:bangalore-ai | Bangalore AI startups hiring engineers | 2026-12-08 | 4 | 40 |
-| geo:bangalore-ai-devtools | Bangalore AI devtools and infrastructure startups | 2026-09-24 | 3 | 21 |
+| geo:bangalore-ai-devtools | Bangalore AI devtools and infrastructure startups | 2026-12-10 | 4 | 25 |
 | geo:bangalore-ai-seed | Bangalore AI startups, seed to Series A, funded in last 12 months | 2026-09-25 | 3 | 22 |
 | geo:europe-non-yc-early | Europe (esp. Luxembourg) AI startups, non-YC-backed, funded by other reputable VCs, early stage | 2026-09-29 | 3 | 27 |
 | geo:india-ai-devtools | India-based AI devtools and infrastructure startups | 2026-12-08 | 4 | 27 |
