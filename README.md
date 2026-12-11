@@ -2,7 +2,7 @@
 
 _Last updated 2026-12-11._
 
-**1012** companies seen total — **520** enriched, **471** rejected, **21** still queued.
+**1019** companies seen total — **526** enriched, **480** rejected, **13** still queued.
 
 ## Outreach queue — email these
 
@@ -10,8 +10,12 @@ _Last updated 2026-12-11._
 
 | Session | Score | Company | Who to contact | Angle |
 |---|---|---|---|---|
+| 2026-12-11 | 90.0 | Refold AI (refold.ai) | Jugal Anchalia, Co-founder & CEO - no email independently verified; company LinkedIn is linkedin.com/company/refoldai, reach via that or the… | Open with the Aug 2025 stealth-exit seed raise and the 30+ paying-customer traction (doubled in two months). Ask specifically about the Foun… |
+| 2026-12-11 | 88.0 | Superleap (superleap.ai) | Subham Kumar Boundia, Co-founder & CEO - no email or LinkedIn URL independently verified in this search; reachable via superleap.com/careers… | Open with the Aug 2026 Peak XV Surge-led raise and the 50+ enterprise customer traction. Ask about a founding/backend engineering role on th… |
+| 2026-12-11 | 86.0 | Isomorph (isomorph.ai) | Saketh BSV, Co-founder & CEO - no email or LinkedIn URL independently verified in this search; company site is isomorph.ai | Open with the Dec 2026 RTP Global seed round, landing just three months after founding - genuinely hot news to reference. Ask directly about… |
 | 2026-12-11 | 84.0 | Pipeshift (pipeshift.ai) | Arko Chattopadhyay, CEO/co-founder — LinkedIn/X only (no public email found; find_contacts.py returned no results for pipeshift.ai) | Open with Pipeshift's YC S24 + SenseAI Ventures seed and its 'inference for real-time agents' positioning, noting the strong overlap with bu… |
 | 2026-12-11 | 82.0 | August AI (meetaugust.ai) | Anuruddh Mishra, Founder & CEO — no direct email found via public GitHub search (find_contacts.py returned no hits); no confirmed LinkedIn U… | Open with the $12M funding round (Accel + Peak XV Partners + Claypond Capital) announced 16 Nov 2026, just weeks old, and note August's grow… |
+| 2026-12-11 | 72.0 | Myelin Foundry (myelinfoundry.com) | Gopichand Katragadda, co-founder (ex-Group CTO, Tata Sons) - no email or LinkedIn URL independently verified in this search; company site is… | Open with the Feb 2026 ASM Technologies strategic investment as a recent, verifiable signal. Ask about backend/ML engineering roles building… |
 | 2026-12-11 | 67.0 | Figr (figr.design) | Moksh Garg, CEO/co-founder — LinkedIn only (no public email found; find_contacts.py returned no results for figr.design) | Open with Figr's growth story (Kalaari's April 2026 update: 80% international user base, Google for Startups AI First cohort) and their live… |
 | 2026-12-11 | 36.0 | Shamrock AI (shamrockus.ai) | Anuraag Nallapati, Co-founder & Head of Product & Strategy, Shamrock AI. No verified email or LinkedIn URL found via public search — search … | 1) Open with the $5M seed led by Endiya Partners + Capria Ventures (14 Oct 2026) and their agentic-assurance focus on validating AI-agent de… |
 
@@ -612,14 +616,20 @@ _Last updated 2026-12-11._
 
 | Session | Tier | Score | Company | Domain | Location | Funding | Last round | Headcount | Sector | Risk flags | Careers |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-11 | A | 90.0 | Refold AI | refold.ai | Dual HQ: San Mateo/San Francisco, US and Bengaluru, India - engineering explicitly centered in Bengaluru | $6.5M (one third-party tracker lists $11.7M total across rounds - unconfirmed, treat $6.5M as the reliably sourced figure) | $6.5M seed co-led by Eniac Ventures and Tidal Ventures, announced Aug 13 2025 | ~20 (estimated across multiple third-party trackers; one lists 11-50) | AI-native infrastructure and devtools | Searched explicitly for layoffs/down-round/founder-departure news - none found. | refold.ai |
+| 2026-12-11 | A | 88.0 | Superleap | superleap.ai | Bengaluru, India | ~₹36 Cr (~$4.2M) | ~₹36 Cr pre-Series A led by Peak XV's Surge program, reported Aug 2026 | ~60+ (per company careers page); other third-party trackers give conflicting 21-50 / 51-200 ranges | AI-first SaaS / B2B | Searched explicitly for layoffs/down-round/founder-departure news - none found. | superleap.com/careers |
+| 2026-12-11 | A | 86.0 | Isomorph | isomorph.ai | Dual offices: San Francisco, US and Bengaluru, India (funds earmarked partly for expanding both teams) | $3.5M | $3.5M seed led by RTP Global, with TechU Ventures and angels (incl. Anupam Mittal) participating, reported Dec 4 2026 | unknown - company is ~3 months old | AI-native infrastructure and devtools | Searched explicitly for layoffs/down-round/founder-departure news - none found (company is 3 months old, so this is unsurprising rather than… | isomorph.ai |
 | 2026-12-11 | A | 84.0 | Pipeshift | pipeshift.ai | Bengaluru, India and San Francisco, USA (sources split; most describe it as an Indian/Bengaluru AI startup with a US presence) -> treated as… | $2.5M-$2.66M (one tracker lists $2.66M over 5 rounds, detail on smaller rounds not found) | $2.5M seed, led by Y Combinator and SenseAI Ventures, with Arka Venture Labs, Good News Ventures, Nivesha Ventures, Astir VC, GradCapital, M… | ~10 employees (per one directory listing) -> within 5-25 sweet spot, +5 modifier | AI-native infrastructure / devtools | Approaching stale-funding: last confirmed round is ~23 months old (Jan 2025) with no newer raise found as of Dec 2026 — worth re-verifying r… | unknown |
 | 2026-12-11 | A | 82.0 | August AI | meetaugust.ai | Bengaluru, India | $12M (reported total as of Nov 2026) | $12M led by Accel and Peak XV Partners, with Claypond Capital participating, announced 16 Nov 2026 | unknown (multiple concurrent open roles suggest active growth, but no number confirmed) | Applied AI — healthtech |  | [link](https://coda.io/@august/careers-august) |
+| 2026-12-11 | B | 72.0 | Myelin Foundry | myelinfoundry.com | Varthur, Bengaluru, India | ~$14.6M (CB Insights aggregate across 8 rounds; other sources give lower partial totals, treat as approximate) | ~$5.3M corporate-minority investment from ASM Technologies for a 20% stake (~Rs 240 Cr valuation), reported Feb 2026 | unknown precise count - Dealroom lists team size as under 100 | Applied AI in a vertical | Searched explicitly for layoffs/down-round/founder-departure news - none found. | myelinfoundry.com |
 | 2026-12-11 | B | 67.0 | Figr | figr.design | Bengaluru, India -> no Gate 2 penalty, +6 Bangalore modifier | $2.5M total ($250K pre-seed + $2.25M seed) | $2.25M seed, led by Kalaari Capital with Antler, Golden Sparrow and angels — reported ~Oct 2024. No newer round found as of this research (D… | small (company posts "Founding AI Engineer" and "Lead AI Engineer" roles, consistent with an early-stage team) -> within 5-25 sweet spot, +5… | AI-native software / design tooling | Stale-funding risk: last confirmed round (~$2.25M seed) is ~26 months old as of Dec 2026 with no newer raise found despite active growth sig… | [link](https://careers.antler.co/companies/figr) |
 | 2026-12-11 | C | 47.0 | Dodge AI | dodge.ai | San Francisco, CA, USA (office on Union Street) | $2.65M (one source cites $2.7M) | $2.65M seed, co-led by Accel and Google AI Futures Fund, with Schema Ventures, New Build Ventures, Antler and SAP-ecosystem angels — reporte… | very small, likely <10 (2025-founded, just closed seed) -> within 5-25 sweet spot, +5 modifier | AI-native software / enterprise agents | None found. Actively searched for layoffs, down round, founder departures — nothing found; company is only ~1 year old and just closed a fre… | unknown |
 | 2026-12-11 | C | 45.0 | Keenable | keenable.com | San Francisco, CA (one source says Los Angeles) — not India | $26M | $26M seed, led by Accel with Conviction Partners and angels, announced ~Aug 25, 2026 | ~15 at time of raise, reportedly planning to roughly double | AI-native infrastructure / devtools |  | unknown (company site referenced as keenable.ai, not keenable.com) |
 | 2026-12-11 | C | 40.0 | Sapiom | sapiom.com | San Francisco, CA — not India | $50M (combined seed + Series A) | $35M Series A led by Dragonfly, ~Aug 2026, six months after the Feb 2026 seed | unknown | AI-native infrastructure / devtools |  | unknown |
 | 2026-12-11 | C | 36.0 | Shamrock AI | shamrockus.ai | Shillong, Meghalaya (HQ per Inc42), with offices in Hyderabad, India and San Francisco, US | $5M USD | $5M seed led by Endiya Partners, Capria Ventures participating, announced 14 Oct 2026 (Inc42, Entrepreneur India) | unknown — seed-stage, company states plan to grow team across India (Shillong, Hyderabad) and US (San Francisco), exact count not found | AI-native infrastructure and devtools |  | unknown — not directly confirmed, likely shamrockus.ai/careers |
 | 2026-12-11 | C | 32.0 | Kaizen Labs | kaizenlabs.co | New York, NY, USA | $35M+ (per multiple secondary sources; not independently confirmed on a primary filing) | $21M Series A, led by NEA, participation from Accel, a16z American Dynamism, 776, Carpenter Capital — reported late October 2025 | ~32-43 (sources disagree: BuiltIn lists 40, PitchBook lists 32, one estimate ~43) | AI-native software / govtech | None found. Actively searched for layoffs, down round, founder departures, stalled hiring — TrueUp lists "no known layoffs"; job board shows… | [link](https://api.ashbyhq.com/posting-api/job-board/kaizenlabs) |
+| 2026-12-11 | C | 30.0 | CoreOps.AI | coreops.ai | Noida, Uttar Pradesh (one source) / Gurugram, Haryana (another source) - sources conflict, both onsite-India locations outside Bangalore | $3.5M | $3.5M Pre-Series A, led by Siana Capital Management, reported Dec 2025 | unknown | AI-first SaaS / B2B | Searched for layoffs/down-round/founder-departure news - none found; information on this company is generally thin (no careers page, no head… | coreops.ai |
+| 2026-12-11 | C | 29.0 | UnifyApps | unifyapps.com | Gurugram, India (also offices in Dubai and New York per TechCrunch/company reporting) | $81M (per CB Insights aggregation: $11M seed May 2024 + $20M Series A Nov 2024 + ~$50M later round Oct 2025) | ~$50M, reported Oct 2025 (per CB Insights/third-party trackers; not confirmed via a primary press release) | unknown precise count - estimates range 135-800 across third-party trackers; LinkedIn company page shows 201-500 band | AI-first SaaS / B2B | Searched explicitly for layoffs/down-round/founder-departure news (Dec 2026) - none found. | unifyapps.com |
 | 2026-12-11 | C | 20.0 | Hera | hellohera.com | United States (expanding into California, Florida, Maryland, Pennsylvania, Massachusetts) — not India | $27M (as of Jun 2026 round; unknown prior seed amount) | $27M Series A led by Bain Capital Ventures, with Accel and IA Ventures participating, announced ~Jun 25-29, 2026 | unknown | Applied AI — healthtech / senior care |  | unknown |
 
 ### Session: 2026-12-10
@@ -1486,7 +1496,10 @@ _Last updated 2026-12-11._
 | not an AI-native software company -- builds/operates AI-native law firms; product is legal services (replacing the billable hour), not softw… | 1 |
 | not an AI-native software company -- IP enforcement legal services business (per-campaign pricing, NDA audits, counsel-supervised filings), … | 1 |
 | not an AI-native software company -- AI-native immigration law firm; product sold is legal services, not software (Gate 1) | 1 |
+| not an AI-native software company - unified data/observability compression platform, no AI/ML core to the product | 1 |
+| not an AI-native software company - sleep-tech wearable hardware (formerly InnerGize) | 1 |
 | not an AI-native software company - product is a physical diagnostic clinic protocol (MRI/CT/DEXA/mammography), AI is an internal efficiency… | 1 |
+| not an AI-native software company - last-mile delivery/logistics marketplace with AI-assisted routing as a feature, not an AI-core software … | 1 |
 | not an AI-native software company - domain-specific SLMs for hardware/firmware/embedded C/C++ code (AUTOSAR/MISRA/DO-178C), targets automoti… | 1 |
 | not an AI-native software company - decarbonization-as-a-service combines carbon-measurement dashboards with real-world consulting/green ser… | 1 |
 | not an AI-native software company - core product is physical IoT environmental sensor hardware ('Sensing as a Service', custom sensor device… | 1 |
@@ -1497,6 +1510,7 @@ _Last updated 2026-12-11._
 | not an AI-native software company - GenAI/agentic platform (CraftifAI Orbit) automates embedded firmware/driver generation for IoT/EdgeAI ha… | 1 |
 | not an AI-native software company - Fetch is a consumer shopping/receipt-scanning rewards app (Fetch Rewards); AI is used for internal opera… | 1 |
 | not an AI-native software company - Blackletter is a flat-fee AI-enabled LAW FIRM (legal services provider); customers pay for legal service… | 1 |
+| not an AI-native software company - AI hardware interface/wearable device (smart ring), ex-Ultrahuman hardware team | 1 |
 | not an AI-native software company - AI (question-generation, AI Engine) is a bolted-on feature added to an established 2009 assessment/e-lea… | 1 |
 | not an AI-native software company (wealthtech/RSU tax platform, rule-based lot-selection and tax computation, no AI/ML core found) | 1 |
 | not an AI-native software company (solar design/CAD SaaS, not AI-core product) | 1 |
@@ -1746,6 +1760,8 @@ _Last updated 2026-12-11._
 | cannot support target comp -- funding reports conflict and most reliable trackers (VCBacked, StartupHub) show only ~$500K total raised at pr… | 1 |
 | cannot support target comp -- YC F26 batch, 2 employees, no funding beyond standard YC deal found, no revenue evidence | 1 |
 | cannot support target comp -- .3M pre-seed (most consistent figure across sources), below the M threshold, no revenue evidence | 1 |
+| cannot support target comp - ~Rs 8 Cr (~$0.9M) seed, sub-$1M threshold, no verifiable revenue beyond a self-reported customer count | 1 |
+| cannot support target comp - ~Rs 2.35 Cr (~$250-280K) seed, far below threshold, no revenue evidence found | 1 |
 | cannot support target comp - ~$500K total raised (YC W26, convertible note) per CB Insights/PitchBook, below the ~$2M Gate 3 threshold; no r… | 1 |
 | cannot support target comp - ~$500K pre-seed total (YC-backed, Sep 2025 per VCBacked), below the ~$2M Gate 3 threshold; no revenue evidence … | 1 |
 | cannot support target comp - total raised ~GBP1m (~$1.3M), below $2M threshold, no revenue evidence disclosed | 1 |
@@ -1787,9 +1803,12 @@ _Last updated 2026-12-11._
 | cannot support target comp - funding amount undisclosed (Stellaris Venture Partners, announced June 30 2026), no verified revenue figure fou… | 1 |
 | cannot support target comp - company only days old (YC W26), funding unknown, no revenue evidence | 1 |
 | cannot support target comp - Series A confirmed (Crunchbase) with 8 institutional investors incl. Peak XV, Makers Fund, HF0, Soma Capital, b… | 1 |
+| cannot support target comp - 25K pre-seed only (2024), no revenue evidence found | 1 |
+| cannot support target comp - 00K-1.07M pre-seed only, no revenue evidence found | 1 |
 | cannot support target comp - 00K total raised (YC + angels), below M threshold, no revenue evidence | 1 |
 | cannot support target comp - 00K pre-seed only (Sept 2025, led by Venture Catalysts), well below M threshold, no revenue evidence (entrackr.… | 1 |
 | cannot support target comp - .7M pre-seed (Sept 2026) below M threshold, no revenue evidence found (siliconangle.com 2026/09/23, dealroom.co… | 1 |
+| cannot support target comp - .2-1.35M seed, below the ~$2M threshold, no revenue evidence found | 1 |
 | cannot support target comp - $1.5M total raised (Feb/Jun 2024 seed, 20 investors), below the ~$2M bar and no verified revenue figure despite… | 1 |
 | cannot support target comp - $1.2M pre-seed (Kalaari Capital's CXXO), below the ~$2M bar | 1 |
 | cannot support target comp (total funding ~$950K-$1.4M seed, Aug 2024, below $2M threshold; no revenue evidence found; round also >24mo old) | 1 |
@@ -1867,7 +1886,7 @@ _Last updated 2026-12-11._
 | geo:europe-non-yc-early | Europe (esp. Luxembourg) AI startups, non-YC-backed, funded by other reputable VCs, early stage | 2026-09-29 | 3 | 27 |
 | geo:india-ai-devtools | India-based AI devtools and infrastructure startups | 2026-12-08 | 4 | 27 |
 | geo:india-ai-seed | India AI startups, pre-seed to Series A, funded in last 12 months | 2026-12-09 | 4 | 32 |
-| geo:remote-india-ai | AI startups hiring remote-within-India engineers | 2026-09-25 | 3 | 37 |
+| geo:remote-india-ai | AI startups hiring remote-within-India engineers | 2026-12-11 | 4 | 44 |
 | geo:us-non-yc-early | US AI startups, non-YC-backed, funded by other reputable VCs, early stage | 2026-11-30 | 3 | 21 |
 | investor:accel-seed | Accel seed-stage AI cheques | 2026-12-09 | 4 | 34 |
 | investor:antler-elevation | Antler / Elevation recent AI cheques | 2026-12-10 | 4 | 26 |
