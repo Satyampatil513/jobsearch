@@ -1,10 +1,16 @@
 # Job search pipeline — results
 
-_Last updated 2026-12-11._
+_Last updated 2026-12-12._
 
-**1019** companies seen total — **526** enriched, **480** rejected, **13** still queued.
+**1025** companies seen total — **530** enriched, **491** rejected, **4** still queued.
 
 ## Outreach queue — email these
+
+### Session: 2026-12-12
+
+| Session | Score | Company | Who to contact | Angle |
+|---|---|---|---|---|
+| 2026-12-12 | 82.0 | Pascal AI Labs (pascalai.com) | Vibhav Viswanathan (Co-Founder & CEO) or Mithun Madhusudan (Co-Founder & Chief AI Officer) -- no verified email found via public GitHub mini… | 1. Open with their $3.1M Kalaari-led seed (Sept 2025) and the fact both co-founders share an IIT Kharagpur background -- a fellow-IITian ope… |
 
 ### Session: 2026-12-11
 
@@ -611,6 +617,15 @@ _Last updated 2026-12-11._
 | 2026-08-17 | 47.0 | Steps AI (stepsai.co) | Reshmanth Jonnalagadda, Co-Founder. LinkedIn: https://ca.linkedin.com/in/reshmanth-jonnalagadda. No public email found - do not invent one. | 1. Open with: Steps AI ('AI Agents That Sell, Support, and Act') is a bootstrapped, 29-person agentic-AI product company with an open Softwa… |
 
 ## Ranked candidates
+
+### Session: 2026-12-12
+
+| Session | Tier | Score | Company | Domain | Location | Funding | Last round | Headcount | Sector | Risk flags | Careers |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-12 | A | 82.0 | Pascal AI Labs | pascalai.com | Bengaluru, India (some directories also list NY/London offices -- treated as HQ Bangalore per majority of sources) | $3.1M (as of Sept 2025; no later round found) | $3.1M seed, announced ~Sept 15-18 2025, led by Kalaari Capital with Info Edge Ventures, Norwest Venture Partners, Antler participating | ~20-25 (Tracxn: 20, Inc42: 25 -- sources vary slightly) | AI-first fintech | None found. Searched explicitly for layoffs/down-round/founder-departure news -- no negative signals located as of Dec 2026. | unknown |
+| 2026-12-12 | C | 50.0 | Elm AI | elm-ai.com | New York, United States | ~$2-2.25M confirmed (CB Insights $2.16M, PitchBook $2.25M); VCBacked claims $3.8M total including an unconfirmed Sept 2026 round -- treated … | ~$2M oversubscribed seed, announced ~April 15 2025, led by Beta Boom Fund and Working Capital Fund, with Boro Capital Partners and Gorges Ve… | unknown -- small, early-stage; Himalayas lists employees based in United States only | AI-native infrastructure / supply-chain software | None found via general search -- not deeply investigated for layoffs/down-round specifically given the company scored into weak Tier C on lo… | unknown -- check elm-ai.com directly |
+| 2026-12-12 | C | 37.0 | GobbleCube | gobblecube.ai | Gurugram, India | \$20M+ across 3 rounds (CB Insights' \$5.4M figure predates the April 2026 Series A and is stale) | \$15M Series A, announced ~April 15 2026, led by Susquehanna Venture Capital with existing investors InfoEdge Ventures and Kae Capital parti… | unknown -- not found in search; a G2 discussion claims '200+ brands, \$2M+ ARR' but that figure is unverified/unsourced beyond the discussio… | AI-first SaaS / B2B | None found. Searched explicitly for layoffs/founder departure/negative news -- no results returned. | unknown |
+| 2026-12-12 | C | 31.0 | Bluecopa | bluecopa.com | Hyderabad, India | ~\$7.2M-\$11.4M across 3 rounds (figures conflict between Briter \$7.2M and CB Insights \$11.4M) | \$7.5M Series A, reported ~Nov 19 2025 (CB Insights date), led by Analog Partners (Singapore) with existing investors Blume Ventures and Dal… | unknown -- not found in search | AI-first fintech / AI-native SaaS | None found. Searched explicitly for layoffs/founder departure/negative news -- no results returned. | unknown |
 
 ### Session: 2026-12-11
 
@@ -1393,6 +1408,7 @@ _Last updated 2026-12-11._
 
 | Reason | Count |
 |---|---|
+| no verifiable public information found (no funding, product, LinkedIn, or news signal located across multiple searches) | 3 |
 | wrong domain: this candidate's real site is marble-imaging.de (Bremen Earth-observation startup); re-enqueuing under the correct domain | 1 |
 | wrong domain — actual company website is shamrockus.ai, not shamrock.ai; re-enqueued under correct domain | 1 |
 | wrong domain - actual company (Niteshift, ex-Datadog founders) is already tracked correctly under niteshift.dev (status=enriched, Tier C, sc… | 1 |
@@ -1524,12 +1540,15 @@ _Last updated 2026-12-11._
 | not an AI-native software company (landslide monitoring hardware/IoT sensors) | 1 |
 | not an AI-native software company (fintech spend-investment app, no genuine AI/ML core found) | 1 |
 | not an AI-native software company (fabless semiconductor / AI chip hardware, HrdWyr builds AISoC edge chips — engineering hires are chip/sem… | 1 |
+| not an AI-native software company (fabless edge-AI semiconductor/chip hardware startup -- Gate 1 permanent exclusion) | 1 |
 | not an AI-native software company (core product is bank-native asset-backed credit/card infrastructure for banks; agentic AI is an internal … | 1 |
 | not an AI-native software company (core product is a SEBI-registered stock broking/trading platform -- Series B, ex-Swiggy-CTO-founded; AI i… | 1 |
 | not an AI-native software company (biotech: gene-editing enzyme design with wet-lab validation, product is enzymes not software) | 1 |
 | not an AI-native software company (beverage-alcohol retail location-analytics) and dormant since ~2013 (12+ years) — Gate 1 permanent exclus… | 1 |
 | not an AI-native software company (bedside hardware sleep device) | 1 |
+| not an AI-native software company (US insurance quote-bind API/SaaS infra platform; AI is a stated secondary enhancement, not the core produ… | 1 |
 | not an AI-native software company (Kubernetes policy/governance platform; AI copilot is a bolted-on feature, not the core product) | 1 |
+| not an AI-native software company (India EOR/HR-services platform, not AI-core) | 1 |
 | not AI-native — reference/citation management SaaS tool for researchers, no meaningful AI/ML core | 1 |
 | not AI-native — grab-bag of small SaaS utilities (AI calculators, SEO tools, email deliverability tools, business calculators) using LLM API… | 1 |
 | not AI-native — content/audience-engagement analytics platform (behavioral data, publishing tech); AI/GPU-inference mentioned only as a mino… | 1 |
@@ -1752,6 +1771,7 @@ _Last updated 2026-12-11._
 | cannot support target comp — -1.2M pre-seed (Apr 2024), no revenue evidence found, ~4 employees (Prague) | 1 |
 | cannot support target comp — $1.6M total raised over 5 rounds, well under $2M bar, no revenue evidence | 1 |
 | cannot support target comp — $1.3M pre-seed (May 2025) and ~$330K est. ARR, both well under the $2M/revenue bar | 1 |
+| cannot support target comp / stale funding (most recent substantive round ~2021-22 ($825K seed), ~$1.2M total across 7 rounds per CB Insight… | 1 |
 | cannot support target comp -- total verifiable equity funding is ~EUR1.5M / ~$1.6M seed (Dec 2022, led by Elaia with Bessemer participating)… | 1 |
 | cannot support target comp -- only 00K YC funding (Sep 2025), no revenue evidence | 1 |
 | cannot support target comp -- only 00K YC accelerator funding disclosed (Jan 2026), no revenue evidence | 1 |
@@ -1812,11 +1832,13 @@ _Last updated 2026-12-11._
 | cannot support target comp - $1.5M total raised (Feb/Jun 2024 seed, 20 investors), below the ~$2M bar and no verified revenue figure despite… | 1 |
 | cannot support target comp - $1.2M pre-seed (Kalaari Capital's CXXO), below the ~$2M bar | 1 |
 | cannot support target comp (total funding ~$950K-$1.4M seed, Aug 2024, below $2M threshold; no revenue evidence found; round also >24mo old) | 1 |
+| cannot support target comp (seed round led by Texas AI Ventures, amount undisclosed; no revenue evidence found) | 1 |
 | cannot support target comp (pre-seed ~M combined with GPU credits/perks, not verifiable cash funding near M; Mumbai/SF, not Bangalore) | 1 |
 | cannot support target comp (no-code AI workflow agents, Gurugram/Bengaluru, 1-10 employees; seed round via Inflection Point Ventures' IdeaSc… | 1 |
 | cannot support target comp (identity likely 'Outpost Innovations', SF gen-AI pre-seed with ~$1M total funding per VCBacked; a separate same-… | 1 |
 | cannot support target comp (identity ambiguous between a recruitment-AI co in Utrecht ~$500K funded, and a doc-intelligence co; either way f… | 1 |
 | cannot support target comp (funding/revenue unverifiable — no funding round, investor, or revenue evidence found in any source despite multi… | 1 |
+| cannot support target comp (funding unknown/unverifiable; only a single Weekday/arc.dev job listing found for a Founding Engineer role, no r… | 1 |
 | cannot support target comp (funding amount unverifiable — named backers AICONIC Ventures and Pruven Capital but no confirmed dollar figure; … | 1 |
 | cannot support target comp (funding amount undisclosed/unverifiable — only known investor is Upsparks Capital, no dollar figure found; ~5-pe… | 1 |
 | cannot support target comp (founded 2020, Fremont CA; no funding round found in any tracker; product description itself is inconsistent acro… | 1 |
@@ -1824,12 +1846,14 @@ _Last updated 2026-12-11._
 | cannot support target comp (agentic-AI research co, Sunnyvale, 1-10 employees; no funding round, investor, or amount found anywhere) | 1 |
 | cannot support target comp (YC P26 batch, founded 2026, 3-person team; only funding found is the standard YC batch investment (~$500K) -- no… | 1 |
 | cannot support target comp (Sei AI, YC-backed mortgage-lending voice AI agents; CB Insights shows ~$500K total raised, under $2M threshold) | 1 |
+| cannot support target comp (Rs 3.25 Cr / ~$351K pre-seed, Dec 2026, MGS Ventures; no revenue evidence; sub-$1M tiny pre-seed per Gate 3) | 1 |
 | cannot support target comp (M seed, May 2026 — below the ~M threshold, no revenue evidence found) | 1 |
 | cannot support target comp (Bengaluru aviation-AI copilot, founded 2025, 0 employees listed, no funding found) | 1 |
 | cannot support target comp (AI-powered digital-asset/brand-name marketplace, Bangalore, 1-10 employees; no funding announcement found anywhe… | 1 |
 | cannot support target comp (AI reconciliation 'coworkers' for finance ops, Techstars-backed only — accelerator cheque, not a real seed; no f… | 1 |
 | cannot support target comp (AI growth-marketing platform, 1-10 employees, founded 2024, no funding round found in any tracker) | 1 |
 | cannot support target comp (00K total funding, ~5 employees — tiny pre-seed with nothing else going for it per Gate 3; also US-based, no con… | 1 |
+| cannot support target comp ($1M pre-seed May 2026 led by Campus Fund; revenue claim unquantified/unsourced, ~10 employees) | 1 |
 | cannot support target comp | 1 |
 | biotech diagnostics — product is a physical/molecular diagnostic test (Ataraxis Breast cancer prognostic assay), fails Gate 1 hardware/devic… | 1 |
 | beyond target stage/size (Series C, $270M+ raised, $1.32B unicorn valuation, ~250-300 employees) | 1 |
@@ -1890,7 +1914,7 @@ _Last updated 2026-12-11._
 | geo:us-non-yc-early | US AI startups, non-YC-backed, funded by other reputable VCs, early stage | 2026-11-30 | 3 | 21 |
 | investor:accel-seed | Accel seed-stage AI cheques | 2026-12-09 | 4 | 34 |
 | investor:antler-elevation | Antler / Elevation recent AI cheques | 2026-12-10 | 4 | 26 |
-| investor:blume-india-quotient | Blume / India Quotient / Kae recent AI cheques | 2026-09-26 | 3 | 21 |
+| investor:blume-india-quotient | Blume / India Quotient / Kae recent AI cheques | 2026-12-12 | 4 | 27 |
 | investor:peak-xv-surge | Peak XV Surge AI cohort | 2026-09-26 | 3 | 24 |
 | network:iit-mandi-founders | IIT Mandi alumni-founded startups (warm intro — highest reply rate) | 2026-09-27 | 3 | 13 |
 | recency:india-funding-90d | Indian AI startups that raised in the last 90 days | 2026-09-27 | 3 | 20 |
