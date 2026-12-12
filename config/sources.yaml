@@ -1,86 +1,144 @@
-# Source rotation for discovery. `stale-source` picks the least-recently-scanned one
-# each run, so every source gets fair coverage over time — adding a row is all it takes
-# to put a new angle into the rotation.
+# Discovery sources, in two pools.
 #
-# Deliberately NO YC-batch sources: YC alumni surface through generic theme/vertical/
-# investor searches anyway, and dedicated yc:* sources would skew the rotation toward one
-# accelerator's directory. YC-backed is a +5 scoring modifier instead (config/criteria.md).
+#   pool: list   — exhaustive Bangalore startup directories. The goal is the WHOLE list
+#                  of Bangalore startups, walked page by page over many runs. Each scan
+#                  resumes from the source's saved cursor (`db.py set-cursor`), so a long
+#                  directory is covered completely instead of re-reading page 1 forever.
+#                  A list is only scanned when the untriaged Bangalore queue runs low.
+#   pool: other  — the older topic/vertical/investor/board rotation, for non-Bangalore
+#                  companies (remote-India, Europe/US). Scanned at most once a week.
 #
-# Geography: Bangalore or remote-within-India only (criteria.md Gate 2). Onsite roles
-# elsewhere in India — Delhi-NCR, Mumbai, Hyderabad, Pune — are rejections, so scope
-# geo searches to Bangalore or explicitly remote rather than "India" generally.
+# `stale-source` only picks sources listed here. Deleting a row retires the source (its
+# history stays in the db, it just stops being scanned) — no db surgery needed.
 #
-# There is deliberately NO space/deep-tech source. Gate 1 requires an AI-native software
-# product, and space hardware (launch vehicles, satellites, components) fails it. Space
-# *software* — geospatial/satellite-data AI — should surface via the AI sources on merit.
+# Deliberately NO YC-batch sources and NO space/deep-tech source: see config/criteria.md
+# (YC is a +5 modifier; space hardware fails Gate 1).
 
 sources:
-  # --- Bangalore and remote-India first: highest conversion, no remote-evidence gate ---
+  # ===================== pool: list — Bangalore, whole-list =====================
+  # Directories / databases
+  - id: list:yc-bangalore
+    pool: list
+    label: Y Combinator company directory filtered to Bengaluru (all batches, active companies)
+  - id: list:wellfound-bangalore
+    pool: list
+    label: Wellfound startups located in Bangalore (location directory pages)
+  - id: list:tracxn-bangalore-ai
+    pool: list
+    label: Tracxn public lists of Bangalore AI / GenAI / SaaS startups
+  - id: list:karnataka-elevate
+    pool: list
+    label: Karnataka Startup Cell — Elevate grant winners and listed Bangalore startups
+
+  # Funding news, walked issue by issue (cursor = last issue date read)
+  - id: list:inc42-funding-galore
+    pool: list
+    label: Inc42 weekly "Funding Galore" roundups — Bangalore companies only
+  - id: list:entrackr-funding
+    pool: list
+    label: Entrackr weekly funding reports — Bangalore companies only
+  - id: list:yourstory-bangalore-funding
+    pool: list
+    label: YourStory funding news — Bangalore startups
+
+  # Investor portfolios (Bangalore-heavy), walked A-Z (cursor = last letter/page read)
+  - id: list:peak-xv-portfolio
+    pool: list
+    label: Peak XV / Surge portfolio — Bangalore companies
+  - id: list:accel-india-portfolio
+    pool: list
+    label: Accel India portfolio — Bangalore companies
+  - id: list:blume-portfolio
+    pool: list
+    label: Blume Ventures portfolio — Bangalore companies
+  - id: list:elevation-antler-portfolio
+    pool: list
+    label: Elevation / Antler India portfolios — Bangalore companies
+  - id: list:kalaari-stellaris-portfolio
+    pool: list
+    label: Kalaari / Stellaris / 3one4 portfolios — Bangalore companies
+
+  # Earlier Bangalore searches, kept as list sources
   - id: geo:bangalore-ai
+    pool: list
     label: Bangalore AI startups hiring engineers
   - id: geo:bangalore-ai-seed
+    pool: list
     label: Bangalore AI startups, seed to Series A, funded in last 12 months
-  - id: geo:remote-india-ai
-    label: AI startups hiring remote-within-India engineers
   - id: geo:bangalore-ai-devtools
+    pool: list
     label: Bangalore AI devtools and infrastructure startups
-  - id: recency:india-funding-90d
-    label: Indian AI startups that raised in the last 90 days (Bangalore/remote only)
 
-  # --- Alma mater / warm-intro network ---
+  # ===================== pool: other — weekly, non-Bangalore =====================
+  - id: geo:remote-india-ai
+    pool: other
+    label: AI startups hiring remote-within-India engineers
+  - id: recency:india-funding-90d
+    pool: other
+    label: Indian AI startups that raised in the last 90 days (remote-friendly)
   - id: network:iit-mandi-founders
+    pool: other
     label: IIT Mandi alumni-founded startups (warm intro — highest reply rate)
   - id: theme:iit-founders-global
+    pool: other
     label: IIT-founder-led AI startups in US and Europe
-
-  # --- Themes matching his shipped work ---
   - id: theme:agent-infra
+    pool: other
     label: Agent infrastructure and orchestration
   - id: theme:llm-eval
+    pool: other
     label: LLM eval and observability
   - id: theme:memory-context
+    pool: other
     label: Memory and context systems
   - id: theme:devtools-cli
+    pool: other
     label: AI devtools, CLI and developer-workflow startups (maps to CLAI)
   - id: theme:rag-docs
+    pool: other
     label: Document and RAG products
   - id: theme:voice-ai
+    pool: other
     label: Voice AI
-
-  # --- Verticals, edtech first (Rankit gives a real story) ---
   - id: vertical:edtech-ai
+    pool: other
     label: Applied AI — edtech and exam prep (strongest domain overlap)
   - id: vertical:healthtech-ai
+    pool: other
     label: Applied AI — healthtech
   - id: vertical:legal-ai
+    pool: other
     label: Applied AI — legal and compliance
   - id: vertical:sales-support-ai
+    pool: other
     label: Applied AI — sales and support
   - id: vertical:fintech-ai
+    pool: other
     label: AI-first fintech
-
-  # --- Investor portfolios ---
   - id: investor:peak-xv-surge
+    pool: other
     label: Peak XV Surge AI cohort
   - id: investor:accel-seed
+    pool: other
     label: Accel seed-stage AI cheques
   - id: investor:antler-elevation
+    pool: other
     label: Antler / Elevation recent AI cheques
   - id: investor:blume-india-quotient
+    pool: other
     label: Blume / India Quotient / Kae recent AI cheques
-
-  # --- Job boards (US-heavy; lower conversion, keep but don't over-weight) ---
   - id: board:wellfound-remote-ai
-    label: Wellfound — remote AI startups
+    pool: other
+    label: Wellfound — remote AI startups (low conversion so far)
   - id: board:remoteok-ai
-    label: Remote OK — AI startups
-
-  # --- Recency ---
+    pool: other
+    label: Remote OK — AI startups (low conversion so far)
   - id: recency:seed-90d
+    pool: other
     label: Seed rounds announced in the last 90 days
-
-  # --- Europe/US expansion: non-YC-backed, remote-open-to-India only (Gate 2 still applies) ---
   - id: geo:europe-non-yc-early
+    pool: other
     label: Europe (esp. Luxembourg) AI startups, non-YC-backed, funded by other reputable VCs, early stage
   - id: geo:us-non-yc-early
+    pool: other
     label: US AI startups, non-YC-backed, funded by other reputable VCs, early stage
