@@ -2,7 +2,7 @@
 
 _Last updated 2026-12-12._
 
-**1025** companies seen total — **530** enriched, **491** rejected, **4** still queued.
+**1028** companies seen total — **534** enriched, **494** rejected, **0** still queued.
 
 ## Outreach queue — email these
 
@@ -11,6 +11,8 @@ _Last updated 2026-12-12._
 | Session | Score | Company | Who to contact | Angle |
 |---|---|---|---|---|
 | 2026-12-12 | 82.0 | Pascal AI Labs (pascalai.com) | Vibhav Viswanathan (Co-Founder & CEO) or Mithun Madhusudan (Co-Founder & Chief AI Officer) -- no verified email found via public GitHub mini… | 1. Open with their $3.1M Kalaari-led seed (Sept 2025) and the fact both co-founders share an IIT Kharagpur background -- a fellow-IITian ope… |
+| 2026-12-12 | 78.0 | SuperLiving (superliving.in) | Manavdeep Singh Grover, Co-founder & CEO (name confirmed via BioSpectrum India / Entrepreneur India coverage) — no email or LinkedIn URL fou… | 1) Open with the $7M Series A (Lightspeed, announced June 2026) and their push to scale AI capabilities into Tier II/III India — seen via En… |
+| 2026-12-12 | 70.0 | Kello (kello.ai) | unknown — no founder name, LinkedIn, or email could be identified despite searching PitchBook, Peak XV's portfolio page (peakxv.com/companie… | 1) Open with the $3.71M seed from Peak XV's Surge (a cohort Satyam would recognize from this same source scan). 2) Ask about a Founding/Back… |
 
 ### Session: 2026-12-11
 
@@ -623,6 +625,10 @@ _Last updated 2026-12-12._
 | Session | Tier | Score | Company | Domain | Location | Funding | Last round | Headcount | Sector | Risk flags | Careers |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-12-12 | A | 82.0 | Pascal AI Labs | pascalai.com | Bengaluru, India (some directories also list NY/London offices -- treated as HQ Bangalore per majority of sources) | $3.1M (as of Sept 2025; no later round found) | $3.1M seed, announced ~Sept 15-18 2025, led by Kalaari Capital with Info Edge Ventures, Norwest Venture Partners, Antler participating | ~20-25 (Tracxn: 20, Inc42: 25 -- sources vary slightly) | AI-first fintech | None found. Searched explicitly for layoffs/down-round/founder-departure news -- no negative signals located as of Dec 2026. | unknown |
+| 2026-12-12 | B | 78.0 | SuperLiving | superliving.in | Bengaluru (HSR Layout), India — confirmed by CB Insights profile | $9M total ($2M seed + $7M Series A) | $7M Series A, led by Lightspeed, announced June 2026 (existing investors Kae Capital, All In Capital also participated) | unknown — not disclosed in press coverage | Applied AI vertical | None found. Searched explicitly for layoffs, down round, founder departure, shutdown signals — no negative coverage found as of Dec 2026. Bo… | unknown |
+| 2026-12-12 | B | 70.0 | Kello | kello.ai | Bengaluru, India (confirmed via PitchBook) | $3.71M | $3.71M seed, reported 2026 (exact date unconfirmed) — Day Zero Ventures, Peak XV Partners, QED Innovation Labs | unknown — likely small given 2025 founding and seed stage, but no confirmed figure found | AI-native infrastructure and devtools | None found. Searched explicitly for layoffs, shutdown, founder departure — no negative coverage found. Company is very recently founded (202… | unknown |
+| 2026-12-12 | C | 60.0 | Mythik | mythik.com | unknown — sources conflict: Inc42 implies Bengaluru-style India coverage, Dealroom lists Mumbai, India. Not confirmed either way. | $20M+ total ($15M in 2025, $5M more in May 2026 at $50M+ valuation) | $5M round, May 2026, Blume Founder's Fund + angels (Dream11's Harsh Jain, ex-McKinsey's Rajat Gupta, Bharti Mittal Family Office) | ~107 (Inc42 estimate), reportedly grew ~44.6% in the trailing 90 days | Applied AI vertical | None found. Searched explicitly for layoffs, shutdown, founder departure — no negative coverage found. Headcount reportedly growing, not shr… | unknown |
+| 2026-12-12 | C | 58.0 | Dashverse | dashverse.ai | San Francisco, California, US (legal HQ, Dashverse Corp) — with an Indian subsidiary, Dashverse India Private Limited, confirming real India… | $18M total ($5M seed + $13M Series A) | $13M Series A, announced August 2025, led by Peak XV Partners with returning investors Z47 and Stellaris Venture Partners | 487 (Inc42) to 563 (Tracxn, as of Oct 2026) — figures and dates don't fully reconcile but both indicate a large (500-ish person) team, not a… | Applied AI vertical | No layoffs or founder departures found. One minor, unconfirmed data point: Inc42 notes an executive named Amogh Vaishampayan 'recently exite… | unknown |
 | 2026-12-12 | C | 50.0 | Elm AI | elm-ai.com | New York, United States | ~$2-2.25M confirmed (CB Insights $2.16M, PitchBook $2.25M); VCBacked claims $3.8M total including an unconfirmed Sept 2026 round -- treated … | ~$2M oversubscribed seed, announced ~April 15 2025, led by Beta Boom Fund and Working Capital Fund, with Boro Capital Partners and Gorges Ve… | unknown -- small, early-stage; Himalayas lists employees based in United States only | AI-native infrastructure / supply-chain software | None found via general search -- not deeply investigated for layoffs/down-round specifically given the company scored into weak Tier C on lo… | unknown -- check elm-ai.com directly |
 | 2026-12-12 | C | 37.0 | GobbleCube | gobblecube.ai | Gurugram, India | \$20M+ across 3 rounds (CB Insights' \$5.4M figure predates the April 2026 Series A and is stale) | \$15M Series A, announced ~April 15 2026, led by Susquehanna Venture Capital with existing investors InfoEdge Ventures and Kae Capital parti… | unknown -- not found in search; a G2 discussion claims '200+ brands, \$2M+ ARR' but that figure is unverified/unsourced beyond the discussio… | AI-first SaaS / B2B | None found. Searched explicitly for layoffs/founder departure/negative news -- no results returned. | unknown |
 | 2026-12-12 | C | 31.0 | Bluecopa | bluecopa.com | Hyderabad, India | ~\$7.2M-\$11.4M across 3 rounds (figures conflict between Briter \$7.2M and CB Insights \$11.4M) | \$7.5M Series A, reported ~Nov 19 2025 (CB Insights date), led by Analog Partners (Singapore) with existing investors Blume Ventures and Dal… | unknown -- not found in search | AI-first fintech / AI-native SaaS | None found. Searched explicitly for layoffs/founder departure/negative news -- no results returned. | unknown |
@@ -1497,6 +1503,7 @@ _Last updated 2026-12-12._
 | not an AI-native software company: AI-native venture studio that builds and operates its own D2C consumer nutrition/wellness brands (physica… | 1 |
 | not an AI-native software company — procurement/supplier-relationship-management SaaS with AI as an added feature, not the core product; als… | 1 |
 | not an AI-native software company — physical neurotech wearable headphone device (hardware), AI is a feature not the product | 1 |
+| not an AI-native software company — identity verification/KYC/fraud-detection SaaS at Series F scale (600 employees, $256M valuation); core … | 1 |
 | not an AI-native software company — e-signature/eStamp/document infrastructure platform, no meaningful AI/ML core | 1 |
 | not an AI-native software company — durable execution / distributed-systems workflow runtime (Flink-creator team); CEO states it was 'never … | 1 |
 | not an AI-native software company — core product is an online dispute resolution (mediation/arbitration/negotiation) workflow platform; AI-n… | 1 |
@@ -1748,6 +1755,7 @@ _Last updated 2026-12-12._
 | cannot support target comp — total funding $292K across 3 rounds (last round Nov 2020), 29 employees, no revenue evidence | 1 |
 | cannot support target comp — stealth, no disclosed funding round found; claims 'paying enterprise customers' but no verifiable revenue figur… | 1 |
 | cannot support target comp — only ~$500-600K seed (YC W25, Dec 2024) confirmed via Crunchbase/Tracxn/PitchBook; a $6.5M figure from EduGrowt… | 1 |
+| cannot support target comp — only ~$125K YC S26 batch funding found (standard YC check size), 2-person team, no additional disclosed round o… | 1 |
 | cannot support target comp — only $500K pre-seed (May 2024, YC), no follow-on round despite 27 months elapsed (also a stale-funding risk und… | 1 |
 | cannot support target comp — only $500K YC seed confirmed (Jan 2026), below the $2M bar, no revenue evidence found | 1 |
 | cannot support target comp — only $500K YC seed check, no disclosed revenue figure despite user traction claims | 1 |
@@ -1767,6 +1775,7 @@ _Last updated 2026-12-12._
 | cannot support target comp — Lytmus AI raised only ₹5cr (~$550K) pre-seed (Jun 2026, Boundless Ventures), no revenue evidence (17K users, mo… | 1 |
 | cannot support target comp — Bloomy is YC S26 batch, founded 2026, only the standard YC check (~$125-500K) found, no other disclosed round; … | 1 |
 | cannot support target comp — 17+ named angel/fund investors but no disclosed funding amount found anywhere, and no revenue evidence; undiscl… | 1 |
+| cannot support target comp — .5M seed (India Quotient, General Catalyst), below the ~M Gate 3 bar, no revenue evidence disclosed | 1 |
 | cannot support target comp — .5M seed (Aug 2026) from family offices/angels, under the ~$2M bar; no verifiable revenue evidence found | 1 |
 | cannot support target comp — -1.2M pre-seed (Apr 2024), no revenue evidence found, ~4 employees (Prague) | 1 |
 | cannot support target comp — $1.6M total raised over 5 rounds, well under $2M bar, no revenue evidence | 1 |
@@ -1915,7 +1924,7 @@ _Last updated 2026-12-12._
 | investor:accel-seed | Accel seed-stage AI cheques | 2026-12-09 | 4 | 34 |
 | investor:antler-elevation | Antler / Elevation recent AI cheques | 2026-12-10 | 4 | 26 |
 | investor:blume-india-quotient | Blume / India Quotient / Kae recent AI cheques | 2026-12-12 | 4 | 27 |
-| investor:peak-xv-surge | Peak XV Surge AI cohort | 2026-09-26 | 3 | 24 |
+| investor:peak-xv-surge | Peak XV Surge AI cohort | 2026-12-12 | 4 | 27 |
 | network:iit-mandi-founders | IIT Mandi alumni-founded startups (warm intro — highest reply rate) | 2026-09-27 | 3 | 13 |
 | recency:india-funding-90d | Indian AI startups that raised in the last 90 days | 2026-09-27 | 3 | 20 |
 | recency:seed-90d | Seed rounds announced in the last 90 days | 2026-09-28 | 3 | 18 |
