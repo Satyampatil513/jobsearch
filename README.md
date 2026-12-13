@@ -1,6 +1,6 @@
 # Job search pipeline — results
 
-_Last updated 2026-12-12._
+_Last updated 2026-12-13._
 
 **1028** companies seen total — **534** enriched, **494** rejected, **0** still queued.
 
@@ -1925,7 +1925,7 @@ _Last updated 2026-12-12._
 | investor:antler-elevation | Antler / Elevation recent AI cheques | 2026-12-10 | 4 | 26 |
 | investor:blume-india-quotient | Blume / India Quotient / Kae recent AI cheques | 2026-12-12 | 4 | 27 |
 | investor:peak-xv-surge | Peak XV Surge AI cohort | 2026-12-12 | 4 | 27 |
-| network:iit-mandi-founders | IIT Mandi alumni-founded startups (warm intro — highest reply rate) | 2026-09-27 | 3 | 13 |
+| network:iit-mandi-founders | IIT Mandi alumni-founded startups (warm intro — highest reply rate) | 2026-12-13 | 4 | 13 |
 | recency:india-funding-90d | Indian AI startups that raised in the last 90 days | 2026-09-27 | 3 | 20 |
 | recency:seed-90d | Seed rounds announced in the last 90 days | 2026-09-28 | 3 | 18 |
 | theme:agent-infra | Agent infrastructure and orchestration | 2026-09-28 | 3 | 43 |
