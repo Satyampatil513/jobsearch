@@ -2,9 +2,17 @@
 
 _Last updated 2026-12-13._
 
-**1028** companies seen total — **534** enriched, **494** rejected, **0** still queued.
+**1034** companies seen total — **537** enriched, **497** rejected, **0** still queued.
 
 ## Outreach queue — email these
+
+### Session: 2026-12-13
+
+| Session | Score | Company | Who to contact | Angle |
+|---|---|---|---|---|
+| 2026-12-13 | 82.0 | Parallel Loop (parallelloop.ai) | Prateek Jogani, co-founder - no email found; reach via LinkedIn (search 'Prateek Jogani Parallel Loop') | 1) Open with the 14 Oct 2026 $6.6M seed led by 3one4 Capital and the fact 85-90% of the team sits in Bengaluru. 2) Ask specifically about a … |
+| 2026-12-13 | 72.0 | ThirdAI Automation (thirdaiautomation.com) | Vivek Vishwakarma (CEO) or Dr. Sainyam Galhotra (CTO) - no email found; reach via LinkedIn (search exact names + 'ThirdAI Automation') | 1) Open with the Endiya Partners/Capria Ventures-backed $3M seed for its causal-AI fab root-cause-analysis platform. 2) Note they've hired L… |
+| 2026-12-13 | 70.0 | Companion Labs (companionlabs.co) | Akshay Jhanwar or Ajit Pol, co-founders - no email found; reach via LinkedIn (search 'Akshay Jhanwar Companion Labs' / 'Ajit Pol Companion L… | 1) Open with the ~Feb 2026 $2.5M Peak XV Surge seed for an India-native AI entertainment product. 2) Ask about a founding/early backend engi… |
 
 ### Session: 2026-12-12
 
@@ -619,6 +627,14 @@ _Last updated 2026-12-13._
 | 2026-08-17 | 47.0 | Steps AI (stepsai.co) | Reshmanth Jonnalagadda, Co-Founder. LinkedIn: https://ca.linkedin.com/in/reshmanth-jonnalagadda. No public email found - do not invent one. | 1. Open with: Steps AI ('AI Agents That Sell, Support, and Act') is a bootstrapped, 29-person agentic-AI product company with an open Softwa… |
 
 ## Ranked candidates
+
+### Session: 2026-12-13
+
+| Session | Tier | Score | Company | Domain | Location | Funding | Last round | Headcount | Sector | Risk flags | Careers |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-13 | A | 82.0 | Parallel Loop | parallelloop.ai | Nominally outside India (sources disagree: Singapore / Palo Alto / US), but has a formal Bengaluru entity | $6.6M | $6.6M seed led by 3one4 Capital, formally announced 14 Oct 2026 | unknown exact count | AI-native infrastructure | none found - searched for layoffs/down round/founder exit, nothing surfaced. Company is only ~2 months old since the funding announcement, s… | unknown |
+| 2026-12-13 | B | 72.0 | ThirdAI Automation | thirdaiautomation.com | Conflicting: a LinkedIn-mirror listing shows San Francisco; confirmed live Bengaluru hiring (see remote_evidence) | $3M (per Entrackr/CIOL coverage). A separate $6M/2021-founding/Houston-HQ figure found on CB Insights/BuiltIn almost certainly belongs to a … | $3M seed co-led by Endiya Partners and Capria Ventures; exact month/date not confirmed across any source found - treat last_round date as ap… | unknown | AI-native infrastructure / applied AI vertical | none found - searched specifically for layoffs/down round/founder exit; nothing surfaced. Caution flag (not a rejection signal): total-fundi… | unknown |
+| 2026-12-13 | B | 70.0 | Companion Labs | companionlabs.co | Bengaluru, India | $2.5M | $2.5M seed led by Peak XV Surge, announced ~Feb 2026 | ~2-10 (third-party directory estimate, unverified) | Applied AI | none found - searched for layoffs, down round, founder departure; nothing surfaced as of Dec 2026. Company is very early (funded ~10 months)… | unknown - company website domain unconfirmed; third-party listings disagree (some show companionlabs.co, ZoomInfo shows cmpntech.com), neith… |
 
 ### Session: 2026-12-12
 
@@ -1533,6 +1549,7 @@ _Last updated 2026-12-13._
 | not an AI-native software company - GenAI/agentic platform (CraftifAI Orbit) automates embedded firmware/driver generation for IoT/EdgeAI ha… | 1 |
 | not an AI-native software company - Fetch is a consumer shopping/receipt-scanning rewards app (Fetch Rewards); AI is used for internal opera… | 1 |
 | not an AI-native software company - Blackletter is a flat-fee AI-enabled LAW FIRM (legal services provider); customers pay for legal service… | 1 |
+| not an AI-native software company - AI-native wearable device (hardware), permanent per Gate 1 | 1 |
 | not an AI-native software company - AI hardware interface/wearable device (smart ring), ex-Ultrahuman hardware team | 1 |
 | not an AI-native software company - AI (question-generation, AI Engine) is a bolted-on feature added to an established 2009 assessment/e-lea… | 1 |
 | not an AI-native software company (wealthtech/RSU tax platform, rule-based lot-selection and tax computation, no AI/ML core found) | 1 |
@@ -1798,6 +1815,7 @@ _Last updated 2026-12-13._
 | cannot support target comp - total funding ~$500K (YC S22 seed + Khosla/Page One Ventures), no verified revenue figure despite named custome… | 1 |
 | cannot support target comp - total funding only ~$110-190K seed (2023), far below the ~$2M Gate 3 threshold; no verifiable revenue evidence … | 1 |
 | cannot support target comp - total funding only ~$1.05-1.32M (EUR1M pre-seed, Feb 2025) across all rounds per CB Insights/tech.eu, below the… | 1 |
+| cannot support target comp - total disclosed funding ~$0.7-1.4M across small pre-seed/seed rounds, well under $2M; revenue figures are self-… | 1 |
 | cannot support target comp - solo founder, no funding beyond YC standard deal found, no revenue evidence (3.8k GitHub stars is traction, not… | 1 |
 | cannot support target comp - seed round amount undisclosed everywhere, prior angel money only ~$200K, no revenue evidence | 1 |
 | cannot support target comp - raising a M pre-seed round (below $2M threshold), no closed round confirmed; revenue limited to private-beta wi… | 1 |
@@ -1837,6 +1855,7 @@ _Last updated 2026-12-13._
 | cannot support target comp - 00K total raised (YC + angels), below M threshold, no revenue evidence | 1 |
 | cannot support target comp - 00K pre-seed only (Sept 2025, led by Venture Catalysts), well below M threshold, no revenue evidence (entrackr.… | 1 |
 | cannot support target comp - .7M pre-seed (Sept 2026) below M threshold, no revenue evidence found (siliconangle.com 2026/09/23, dealroom.co… | 1 |
+| cannot support target comp - .62M seed (Oct 2024, now 2+ years old, no newer round found); below the ~M Gate 3 threshold and no verifiable r… | 1 |
 | cannot support target comp - .2-1.35M seed, below the ~$2M threshold, no revenue evidence found | 1 |
 | cannot support target comp - $1.5M total raised (Feb/Jun 2024 seed, 20 investors), below the ~$2M bar and no verified revenue figure despite… | 1 |
 | cannot support target comp - $1.2M pre-seed (Kalaari Capital's CXXO), below the ~$2M bar | 1 |
@@ -1926,7 +1945,7 @@ _Last updated 2026-12-13._
 | investor:blume-india-quotient | Blume / India Quotient / Kae recent AI cheques | 2026-12-12 | 4 | 27 |
 | investor:peak-xv-surge | Peak XV Surge AI cohort | 2026-12-12 | 4 | 27 |
 | network:iit-mandi-founders | IIT Mandi alumni-founded startups (warm intro — highest reply rate) | 2026-12-13 | 4 | 13 |
-| recency:india-funding-90d | Indian AI startups that raised in the last 90 days | 2026-09-27 | 3 | 20 |
+| recency:india-funding-90d | Indian AI startups that raised in the last 90 days | 2026-12-13 | 4 | 26 |
 | recency:seed-90d | Seed rounds announced in the last 90 days | 2026-09-28 | 3 | 18 |
 | theme:agent-infra | Agent infrastructure and orchestration | 2026-09-28 | 3 | 43 |
 | theme:devtools-cli | AI devtools, CLI and developer-workflow startups (maps to CLAI) | 2026-09-29 | 3 | 19 |
