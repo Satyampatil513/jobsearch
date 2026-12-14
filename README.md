@@ -1,10 +1,20 @@
 # Job search pipeline — results
 
-_Last updated 2026-12-13._
+_Last updated 2026-12-14._
 
-**1034** companies seen total — **537** enriched, **497** rejected, **0** still queued.
+**1041** companies seen total — **543** enriched, **498** rejected, **0** still queued.
 
 ## Outreach queue — email these
+
+### Session: 2026-12-14
+
+| Session | Score | Company | Who to contact | Angle |
+|---|---|---|---|---|
+| 2026-12-14 | 82.0 | InsForge (insforge.dev) | Hang Huang, Co-founder & CTO -- no email found via public GitHub search (find_contacts.py returned no hits for insforge.dev or org 'insforge… | 1) Open with the ~$8M seed (late Sept 2026) and the blog post about getting into YC after 6 tries -- a genuinely good story to reference. 2)… |
+| 2026-12-14 | 80.0 | Gojiberry AI (gojiberry.ai) | Romàn Czerny, Co-founder & CEO -- no email found via public GitHub search (find_contacts.py returned no hits for gojiberry.ai); reach via Li… | 1) Open with the $4M YC-backed seed (9 Dec 2026) and the $5M ARR / 4,000+ customers in 12 months stat -- a genuinely strong, very recent tra… |
+| 2026-12-14 | 76.0 | TrustedRouter (trustedrouter.com) | Joseph Perla, CEO -- no email found via public GitHub search (find_contacts.py returned no hits for trustedrouter.com); reach via LinkedIn (… | 1) Open with the $6M Sierra Ventures-led seed (16 Oct 2026), framed in press as an 'OpenRouter challenger' story just as OpenRouter itself a… |
+| 2026-12-14 | 73.0 | Trupeer AI (trupeer.ai) | Shivali Goyal or Pritish Gupta, co-founders -- no email found via public GitHub search (find_contacts.py returned no hits for trupeer.ai); r… | 1) Open with Trupeer's Salesforce AI Pitchfield win (brought in Salesforce Ventures alongside RTP Global's $3M seed) as a credibility signal… |
+| 2026-12-14 | 68.0 | Astral (astralhomeschool.com) | Shivam Sharma or Fhad Sheikh, co-founders -- no email found via public GitHub search (find_contacts.py returned no hits for astralhomeschool… | 1) Open with the 9 Nov 2026 MapleVC-led raise and the 50-state expansion of the AI math tutor. 2) Ask about a founding/backend AI engineerin… |
 
 ### Session: 2026-12-13
 
@@ -627,6 +637,17 @@ _Last updated 2026-12-13._
 | 2026-08-17 | 47.0 | Steps AI (stepsai.co) | Reshmanth Jonnalagadda, Co-Founder. LinkedIn: https://ca.linkedin.com/in/reshmanth-jonnalagadda. No public email found - do not invent one. | 1. Open with: Steps AI ('AI Agents That Sell, Support, and Act') is a bootstrapped, 29-person agentic-AI product company with an open Softwa… |
 
 ## Ranked candidates
+
+### Session: 2026-12-14
+
+| Session | Tier | Score | Company | Domain | Location | Funding | Last round | Headcount | Sector | Risk flags | Careers |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-14 | A | 82.0 | InsForge | insforge.dev | San Francisco, US (team relocated from Seattle for YC's batch per Hang Huang's own blog post 'Getting into YC, after 6 tries') | ~$8M+ (an $8M seed reported late Sept 2026, following an earlier pre-seed reported variously as $970.6K-$3.5M; investor names and valuation … | $8M seed, announced late September 2026 (Hang Huang's own post places the team joining YC's batch starting 3/30/2026; the $8M raise was repo… | 6 (YC company profile lists Team Size: 6) | AI-native infrastructure and devtools | Searched explicitly for layoffs/shutdown/founder-departure signals -- none found. Funding figures across sources are inconsistent (pre-seed … | unknown |
+| 2026-12-14 | A | 80.0 | Gojiberry AI | gojiberry.ai | Paris, France (legal entity SUPERFRUITS SAS); one older directory lists Tel Aviv, Israel -- likely outdated/conflicting, Paris is the more r… | ~$4M+ (cumulative; one older tracker cites $2M total prior to this round) | $4M seed announced 9 Dec 2026, with Y Combinator, Rebel Fund, Amino Capital, TRAC, and MA7 Ventures participating. Squarely within the 90-da… | 7 per YC's own listing (other third-party trackers show 7-16, inconsistent -- treating YC's own figure as most reliable) | AI-first SaaS / B2B | Searched explicitly for layoffs/shutdown/down-round signals -- none found. Headcount and HQ location have some inconsistency across third-pa… | [link](https://www.ycombinator.com/companies/gojiberry-ai/jobs) |
+| 2026-12-14 | B | 76.0 | TrustedRouter | trustedrouter.com | Conflicting signals: one directory lists a Miami, FL registered address (operating entity Lore Hex Corp, DE C-corp); market data separately … | ~$7.25M total ($1.25M seed Aug 2026 + $6M seed Oct 2026) | $6M seed led by Sierra Ventures, reported by Semafor on 16 Oct 2026 -- within the 90-day recency window. | unknown -- no figure found in search | AI-native infrastructure and devtools | Searched explicitly for layoffs/shutdown/down-round signals -- none found. Location and headcount could not be independently verified beyond… | unknown |
+| 2026-12-14 | B | 73.0 | Trupeer AI | trupeer.ai | Bengaluru, India | $3M | $3M seed, led by RTP Global with Salesforce Ventures participating, announced 15 Jul 2025 (source: rtp.vc/trupeerai-raises-3m-seed-round, en… | ~13 people as of Oct 2025 (YourStory), with plans to add 10-15 more by end of 2025; no more recent figure found | AI-first SaaS / B2B | Searched explicitly for layoffs/shutdown/down-round signals -- none found. Last disclosed round (Jul 2025) is ~17 months old with no newer r… | [link](https://www.trupeer.ai/careers) |
+| 2026-12-14 | B | 68.0 | Astral | astralhomeschool.com | San Francisco, US | $5.5M-$6M (sources disagree: Dealroom and the company's own framing say $5.5M total across pre-seed + this round; TradedVC and AI Funding tr… | Announced 9 Nov 2026, led by MapleVC, bringing total raised to $5.5M (company's own figure) -- within the 90-day recency window. | unknown -- a possibly-unrelated job posting (ixdf.org, 'AI Learning Designer (Math)', San Francisco) describes a ~50-person company with a s… | Applied AI in a vertical | Searched explicitly for layoffs/shutdown/founder-departure signals -- none found for this company. Important disambiguation: a similarly-nam… | unknown |
+| 2026-12-14 | C | 58.0 | Perry AI | useperry.com | London, UK | $2.2M (reported as £1.7M in one sterling-denominated source, consistent with the dollar figure) | $2.2M seed led by Haatch, announced 18 Nov 2026 (one source shows 1 Nov, treating 18 Nov as the more consistently repeated date) -- within t… | unknown -- no figure found; company is early-stage and actively hiring across multiple roles (Principal Engineer, Product Designer, Founding… | AI-first SaaS / B2B | Searched explicitly for layoffs/shutdown/down-round signals -- none found (company is only weeks old publicly). | unknown (roles found via builtin.com and jackandjill.ai listings, not a confirmed company careers page) |
 
 ### Session: 2026-12-13
 
@@ -1798,6 +1819,7 @@ _Last updated 2026-12-13._
 | cannot support target comp — $1.6M total raised over 5 rounds, well under $2M bar, no revenue evidence | 1 |
 | cannot support target comp — $1.3M pre-seed (May 2025) and ~$330K est. ARR, both well under the $2M/revenue bar | 1 |
 | cannot support target comp / stale funding (most recent substantive round ~2021-22 ($825K seed), ~$1.2M total across 7 rounds per CB Insight… | 1 |
+| cannot support target comp -- ~.8-1.85M seed (Rs 15.5 Cr, led by Utsav Somani, Jul 2025), under the ~$2M Gate 3 threshold, with no revenue e… | 1 |
 | cannot support target comp -- total verifiable equity funding is ~EUR1.5M / ~$1.6M seed (Dec 2022, led by Elaia with Bessemer participating)… | 1 |
 | cannot support target comp -- only 00K YC funding (Sep 2025), no revenue evidence | 1 |
 | cannot support target comp -- only 00K YC accelerator funding disclosed (Jan 2026), no revenue evidence | 1 |
@@ -1946,7 +1968,7 @@ _Last updated 2026-12-13._
 | investor:peak-xv-surge | Peak XV Surge AI cohort | 2026-12-12 | 4 | 27 |
 | network:iit-mandi-founders | IIT Mandi alumni-founded startups (warm intro — highest reply rate) | 2026-12-13 | 4 | 13 |
 | recency:india-funding-90d | Indian AI startups that raised in the last 90 days | 2026-12-13 | 4 | 26 |
-| recency:seed-90d | Seed rounds announced in the last 90 days | 2026-09-28 | 3 | 18 |
+| recency:seed-90d | Seed rounds announced in the last 90 days | 2026-12-14 | 4 | 25 |
 | theme:agent-infra | Agent infrastructure and orchestration | 2026-09-28 | 3 | 43 |
 | theme:devtools-cli | AI devtools, CLI and developer-workflow startups (maps to CLAI) | 2026-09-29 | 3 | 19 |
 | theme:iit-founders-global | IIT-founder-led AI startups in US and Europe | 2026-09-30 | 3 | 18 |
