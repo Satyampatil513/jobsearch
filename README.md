@@ -2,7 +2,7 @@
 
 _Last updated 2026-12-14._
 
-**1041** companies seen total — **543** enriched, **498** rejected, **0** still queued.
+**1051** companies seen total — **548** enriched, **503** rejected, **0** still queued.
 
 ## Outreach queue — email these
 
@@ -15,6 +15,10 @@ _Last updated 2026-12-14._
 | 2026-12-14 | 76.0 | TrustedRouter (trustedrouter.com) | Joseph Perla, CEO -- no email found via public GitHub search (find_contacts.py returned no hits for trustedrouter.com); reach via LinkedIn (… | 1) Open with the $6M Sierra Ventures-led seed (16 Oct 2026), framed in press as an 'OpenRouter challenger' story just as OpenRouter itself a… |
 | 2026-12-14 | 73.0 | Trupeer AI (trupeer.ai) | Shivali Goyal or Pritish Gupta, co-founders -- no email found via public GitHub search (find_contacts.py returned no hits for trupeer.ai); r… | 1) Open with Trupeer's Salesforce AI Pitchfield win (brought in Salesforce Ventures alongside RTP Global's $3M seed) as a credibility signal… |
 | 2026-12-14 | 68.0 | Astral (astralhomeschool.com) | Shivam Sharma or Fhad Sheikh, co-founders -- no email found via public GitHub search (find_contacts.py returned no hits for astralhomeschool… | 1) Open with the 9 Nov 2026 MapleVC-led raise and the 50-state expansion of the AI math tutor. 2) Ask about a founding/backend AI engineerin… |
+| 2026-12-14 | 37.0 | Respan (formerly Keywords AI) (keywordsai.co) | unknown — specific founder/eng-lead names not found in available sources; check the YC profile at ycombinator.com/companies/respan or the cu… | 1. Open with the $5M seed (Gradient Ventures + YC, March 2026) and the proactive-observability + auto-eval-agent pitch. 2. Ask about a found… |
+| 2026-12-14 | 34.0 | SuperPlane (superplane.com) | Darko Fabijan (CEO) or Marko Anastasov (CPO), co-founders — no confirmed email or LinkedIn URL found in available sources; search LinkedIn d… | 1. Open with the $2.6M pre-seed (June 2026, Credo Ventures) and that they're second-time founders coming off Semaphore CI — a credible devto… |
+| 2026-12-14 | 34.0 | ChatSee.AI (chatsee.ai) | Sekhar Sarukkai, founder — no confirmed email or LinkedIn URL found in available sources; search LinkedIn directly by name before writing. | 1. Open with the $6.5M seed (True Ventures, June 2026) and the 'failure intelligence layer' positioning against generic observability tools.… |
+| 2026-12-14 | 32.0 | Voker (voker.ai) | Tyler Postle, co-founder/CEO — no email or LinkedIn URL confirmed in available sources, but he has a public scheduling page at cal.com/tyler… | 1. Open with the $2.2M YC S24 pre-seed (May 2026) and the HN/Product Hunt launch for agent analytics. 2. Ask directly about a founding engin… |
 
 ### Session: 2026-12-13
 
@@ -648,6 +652,11 @@ _Last updated 2026-12-14._
 | 2026-12-14 | B | 73.0 | Trupeer AI | trupeer.ai | Bengaluru, India | $3M | $3M seed, led by RTP Global with Salesforce Ventures participating, announced 15 Jul 2025 (source: rtp.vc/trupeerai-raises-3m-seed-round, en… | ~13 people as of Oct 2025 (YourStory), with plans to add 10-15 more by end of 2025; no more recent figure found | AI-first SaaS / B2B | Searched explicitly for layoffs/shutdown/down-round signals -- none found. Last disclosed round (Jul 2025) is ~17 months old with no newer r… | [link](https://www.trupeer.ai/careers) |
 | 2026-12-14 | B | 68.0 | Astral | astralhomeschool.com | San Francisco, US | $5.5M-$6M (sources disagree: Dealroom and the company's own framing say $5.5M total across pre-seed + this round; TradedVC and AI Funding tr… | Announced 9 Nov 2026, led by MapleVC, bringing total raised to $5.5M (company's own figure) -- within the 90-day recency window. | unknown -- a possibly-unrelated job posting (ixdf.org, 'AI Learning Designer (Math)', San Francisco) describes a ~50-person company with a s… | Applied AI in a vertical | Searched explicitly for layoffs/shutdown/founder-departure signals -- none found for this company. Important disambiguation: a similarly-nam… | unknown |
 | 2026-12-14 | C | 58.0 | Perry AI | useperry.com | London, UK | $2.2M (reported as £1.7M in one sterling-denominated source, consistent with the dollar figure) | $2.2M seed led by Haatch, announced 18 Nov 2026 (one source shows 1 Nov, treating 18 Nov as the more consistently repeated date) -- within t… | unknown -- no figure found; company is early-stage and actively hiring across multiple roles (Principal Engineer, Product Designer, Founding… | AI-first SaaS / B2B | Searched explicitly for layoffs/shutdown/down-round signals -- none found (company is only weeks old publicly). | unknown (roles found via builtin.com and jackandjill.ai listings, not a confirmed company careers page) |
+| 2026-12-14 | C | 37.0 | Respan (formerly Keywords AI) | keywordsai.co | disputed across sources — Alameda CA (CB Insights), San Francisco (TheSaaSNews, StartupHub), or Mountain View (Parsers.vc) | $5M (one source lists $5.5M total) | $5M seed led by Gradient Ventures, with Y Combinator, Hat-Trick Capital, XIAOXIAO FUND, Antigravity Capital, Alpen Capital participating; an… | unknown | AI-native infrastructure and devtools | Searched for layoffs/shutdown/down round/departures — none found. Note: mid-rebrand companies can have unsettled domains/contact info; verif… | unknown |
+| 2026-12-14 | C | 34.0 | SuperPlane | superplane.com | Serbia (TheRecursive); some directories (Dealroom, CB Insights, Caplight) list San Francisco instead | $2.6M (reported as EUR2.28M by some outlets) | $2.6M pre-seed led by Credo Ventures and First Momentum Ventures, announced 2026-06-24 | unknown | AI-native infrastructure and devtools | Searched for layoffs/shutdown/departures — none found. | unknown |
+| 2026-12-14 | C | 34.0 | ChatSee.AI | chatsee.ai | disputed — San Francisco (press release) vs Cupertino (one directory) | $6.5M (one source: $8M total per StartupHub) | $6.5M seed led by True Ventures, with First Rays Venture Partners and Seven Hills Ventures; announced 2026-06-12 (PitchBook separately lists… | 11-50 (directory estimate, undated; company says new capital will expand engineering) | AI-native infrastructure and devtools | Searched for layoffs/shutdown/down round/departures — none found. Note: founding year and total-funding figures conflict across sources (see… | unknown |
+| 2026-12-14 | C | 32.0 | Canyon Code | canyoncode.ai | Saratoga or Sunnyvale, CA (sources disagree) | $5M | $5M pre-seed, led by Cota Capital (Newbuild VC, Blackhorn Ventures also in), announced 2026-05-26 | unknown | AI-native infrastructure and devtools | Searched for layoffs/down-round/shutdown/departures — none found. Discrepancies across sources on founding year (2023 vs 2025) and HQ city (… | unknown |
+| 2026-12-14 | C | 32.0 | Voker | voker.ai | San Francisco (Caplight); Newsfile press release datelines Los Angeles — disputed | $2.2M (one directory, startups.fm, lists a conflicting $500K — treated as unreliable) | $2.2M pre-seed from Y Combinator and FundersClub, announced 2026-05-19 | unknown, appears to be the two founders based on HN launch post | AI-native infrastructure and devtools | Searched for layoffs/shutdown/down round/departures — none found. | unknown |
 
 ### Session: 2026-12-13
 
@@ -1453,6 +1462,7 @@ _Last updated 2026-12-14._
 |---|---|
 | no verifiable public information found (no funding, product, LinkedIn, or news signal located across multiple searches) | 3 |
 | wrong domain: this candidate's real site is marble-imaging.de (Bremen Earth-observation startup); re-enqueuing under the correct domain | 1 |
+| wrong domain — company's real site/primary source (seed announcement blog) is at interloom.com, which is already a known/recorded company in… | 1 |
 | wrong domain — actual company website is shamrockus.ai, not shamrock.ai; re-enqueued under correct domain | 1 |
 | wrong domain - actual company (Niteshift, ex-Datadog founders) is already tracked correctly under niteshift.dev (status=enriched, Tier C, sc… | 1 |
 | web3/crypto-only (DeFi lending protocol on Ethereum), not an AI-native software company — hard exclusion | 1 |
@@ -1545,6 +1555,7 @@ _Last updated 2026-12-14._
 | not an AI-native software company — durable execution / distributed-systems workflow runtime (Flink-creator team); CEO states it was 'never … | 1 |
 | not an AI-native software company — core product is an online dispute resolution (mediation/arbitration/negotiation) workflow platform; AI-n… | 1 |
 | not an AI-native software company — core product is an embedded/serverless analytical database engine (Rust, Parquet-on-object-storage); mar… | 1 |
+| not an AI-native software company — core product is a regulated national-trust-bank charter / compliance infrastructure for AI agent payment… | 1 |
 | not an AI-native software company — core product is a purpose-built AI-networking switching ASIC (semiconductor/networking hardware); founde… | 1 |
 | not an AI-native software company — core product is a debt collection/recovery SaaS platform (predictive dialing, litigation workflows); AI/… | 1 |
 | not an AI-native software company — core product is SystemAge, a biological-age diagnostic test/assay (biotech diagnostics physical test), n… | 1 |
@@ -1722,6 +1733,7 @@ _Last updated 2026-12-14._
 | dead - acquired and absorbed by ServiceNow, confirmed by company blog and press (deal ~$60-80M, announced/closed March 2026), folded into Se… | 1 |
 | dead - acquired and absorbed by ClickHouse, January 2026 per Langfuse's own press page and CB Insights. Fails Gate 4. Source: https://langfu… | 1 |
 | dead - acquired and absorbed by Cisco, deal closed 2026-05-22 (Cisco's own acquisition page), folded into Splunk Observability Cloud. Fails … | 1 |
+| cannot verify this is the company's real domain — extensive search (multiple queries) found only third-party aggregator/academic references … | 1 |
 | cannot verify funding or AI-native status - almost no independent coverage found; cannot confirm ability to support target comp | 1 |
 | cannot verify current funding - only disclosed round (~$3M seed, dated 2022, investors YC/Dubai Future District Fund/Goodwater/Rebel Fund) p… | 1 |
 | cannot verify as an independent company: all evidence found describes K-Dense as Biostate AI's 'K-Dense Beta' research-agent product line, n… | 1 |
@@ -1792,6 +1804,7 @@ _Last updated 2026-12-14._
 | cannot support target comp — total funding $583K across 3 rounds since 2016, no revenue evidence found | 1 |
 | cannot support target comp — total funding $292K across 3 rounds (last round Nov 2020), 29 employees, no revenue evidence | 1 |
 | cannot support target comp — stealth, no disclosed funding round found; claims 'paying enterprise customers' but no verifiable revenue figur… | 1 |
+| cannot support target comp — reported seed funding is ~$125K-$500K (sources conflict, Dealroom says $125K seed, VCBacked says $500K total), … | 1 |
 | cannot support target comp — only ~$500-600K seed (YC W25, Dec 2024) confirmed via Crunchbase/Tracxn/PitchBook; a $6.5M figure from EduGrowt… | 1 |
 | cannot support target comp — only ~$125K YC S26 batch funding found (standard YC check size), 2-person team, no additional disclosed round o… | 1 |
 | cannot support target comp — only $500K pre-seed (May 2024, YC), no follow-on round despite 27 months elapsed (also a stale-funding risk und… | 1 |
@@ -1919,6 +1932,7 @@ _Last updated 2026-12-14._
 | acquired and absorbed by Nurix AI (announced July 2026) - dead as independent company | 1 |
 | acquired and absorbed by Energy Aspects (May 2026) - dead as independent company | 1 |
 | acquired and absorbed by Coralogix, Dec 2024 - no longer an independent company | 1 |
+| acquired and absorbed by Baseten (announced 2026-09-10) — dead per the hard-exclusion rule (acquired and absorbed) | 1 |
 | acquired and absorbed -- Harvey acquired Guardrails AI, announced Sept 9, 2026 (harvey.ai/blog/guardrails-ai-joins-harvey); co-founders Shre… | 1 |
 | acquired and absorbed (Palo Alto Networks completed acquisition May 29, 2026, integrated into Prisma AIRS; no longer an independent startup) | 1 |
 | Series C, 75M raised, 634 employees — far past Series B / 200-person cap, large slow-growing devtools company at this stage | 1 |
@@ -1969,7 +1983,7 @@ _Last updated 2026-12-14._
 | network:iit-mandi-founders | IIT Mandi alumni-founded startups (warm intro — highest reply rate) | 2026-12-13 | 4 | 13 |
 | recency:india-funding-90d | Indian AI startups that raised in the last 90 days | 2026-12-13 | 4 | 26 |
 | recency:seed-90d | Seed rounds announced in the last 90 days | 2026-12-14 | 4 | 25 |
-| theme:agent-infra | Agent infrastructure and orchestration | 2026-09-28 | 3 | 43 |
+| theme:agent-infra | Agent infrastructure and orchestration | 2026-12-14 | 4 | 53 |
 | theme:devtools-cli | AI devtools, CLI and developer-workflow startups (maps to CLAI) | 2026-09-29 | 3 | 19 |
 | theme:iit-founders-global | IIT-founder-led AI startups in US and Europe | 2026-09-30 | 3 | 18 |
 | theme:llm-eval | LLM eval and observability | 2026-11-30 | 3 | 44 |
