@@ -1,10 +1,20 @@
 # Job search pipeline — results
 
-_Last updated 2026-12-14._
+_Last updated 2026-12-15._
 
-**1051** companies seen total — **547** enriched, **504** rejected, **0** still queued.
+**1065** companies seen total — **558** enriched, **507** rejected, **0** still queued.
 
 ## Outreach queue — email these
+
+### Session: 2026-12-15
+
+| Session | Score | Company | Who to contact | Angle |
+|---|---|---|---|---|
+| 2026-12-15 | 65.0 | Cygrid (cygrid.io) | Dmitry Kharchenko (Founder/CEO) - no public email found; LinkedIn search 'Dmitry Kharchenko Cygrid' or 'bonify'. Apply directly to the Found… | Open with the October 2026 stealth-exit/EUR2.66M news and the specific 'Founding Backend Engineer (Go)' posting. Ask about the backend/agent… |
+| 2026-12-15 | 52.0 | Remanence (remanencelabs.ai) | Pierre-Louis Cedoz (CEO) - no public email found; LinkedIn/X search 'Pierre-Louis Cedoz Remanence' or 'H Company' | Open with the Nov 2026 $30M seed (EQT Ventures + FirstMark) - fresh enough to be a timely congrats note. Ask specifically about early backen… |
+| 2026-12-15 | 38.0 | Handhold (handhold.io) | Uku Tammet (CTO) - LinkedIn: https://ee.linkedin.com/in/uku-tammet ; no public email found | Open with the April 2026 EUR3M seed news and Tammet's own 'hiring a product engineer' post. Ask specifically about that product-engineer ope… |
+| 2026-12-15 | 36.0 | Ravical (ravical.com) | Joris Van Der Gucht (CEO/co-founder) - no public email found; LinkedIn search 'Joris Van Der Gucht Ravical'. Direct application via open job… | Open with the Silverfin-to-Visma story and the live 'Senior AI Engineer' / 'Accountancy AI Engineer' Ghent postings as evidence this is a re… |
+| 2026-12-15 | 34.0 | Agent F (agent-f.ai) | Felix Schlager (CEO) or Paul Ohlhaut (CTO) - no public email found; search LinkedIn for both names + 'Agent F' | Open with the $4M pre-seed news (Nov 2026) and Alpha Edison backing. Ask about a founding/early backend-engineer role on the agent platform.… |
 
 ### Session: 2026-12-14
 
@@ -640,6 +650,22 @@ _Last updated 2026-12-14._
 | 2026-08-17 | 47.0 | Steps AI (stepsai.co) | Reshmanth Jonnalagadda, Co-Founder. LinkedIn: https://ca.linkedin.com/in/reshmanth-jonnalagadda. No public email found - do not invent one. | 1. Open with: Steps AI ('AI Agents That Sell, Support, and Act') is a bootstrapped, 29-person agentic-AI product company with an open Softwa… |
 
 ## Ranked candidates
+
+### Session: 2026-12-15
+
+| Session | Tier | Score | Company | Domain | Location | Funding | Last round | Headcount | Sector | Risk flags | Careers |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-15 | B | 65.0 | Cygrid | cygrid.io | Berlin, Germany | EUR2.66M pre-seed | EUR2.66M pre-seed, led by Atlantic, came out of stealth 2026-10 (source: dealroom.co, cybersectools.com) | conflicting: Built In lists 20, RocketReach 7, Clutch 10-15 - small team either way | AI-native infrastructure and devtools | none found - no layoffs, founder departure or negative signals surfaced; data noted as hosted in Germany | [link](https://join.com/companies/cygridio) |
+| 2026-12-15 | C | 52.0 | Remanence | remanencelabs.ai | Paris, France | $30M seed (some French press report EUR25.5M - likely a currency/rounding discrepancy on the same round) | $30M seed, led by EQT Ventures and FirstMark, announced 2026-11-17 (source: sifted.eu, techfundingnews.com, actuia.com) | unknown - company is brand new (founded/funded 2026); likely very small pre-scale-up team | AI-native infrastructure and devtools | none found specific to Remanence - no layoffs, down round or negative signals. Context note only: the founders left H Company amid that comp… | unknown |
+| 2026-12-15 | C | 42.0 | Callosum | callosum.com | London, UK | $100M seed (Aug 2026) + $10.25M pre-seed (Feb 2026) = ~$110M total | $100M seed, announced 2026-08-20, led by Atomico with Plural, DCVC and the UK Sovereign AI Fund (source: tech.eu, 2026-08-20) | ~20-46 (sources conflict: PitchBook 16, Dealroom 22, Tracxn ~46 as of Oct 2026) | AI-native infrastructure and devtools | none found - no layoffs, founder departures or negative signals surfaced. Note: Dealroom reports a drop in website traffic, but no stated co… | unknown |
+| 2026-12-15 | C | 38.0 | Handhold | handhold.io | Tallinn, Estonia | EUR3M seed (sources disagree: some give $3.0M, others $3.3-3.5M) | EUR3M seed, led by Entourage Capital with Inovia Capital and e2vc, announced 2026-04-08 (source: tech.eu) | 1-10 per LinkedIn listing (possibly out of date given the seed round) | Applied AI in a vertical | none found - no layoffs, founder departure or negative signals surfaced | unknown |
+| 2026-12-15 | C | 36.0 | Ravical | ravical.com | Ghent, Belgium | $17M seed (2026) + EUR7.3M pre-seed (May 2025) | $17M seed, led by MMC Ventures, date not precisely pinned beyond 2026 (source: thenextweb.com/news/ravical-17m-seed-ai-accounting) | unknown exact count; offices in Ghent and London, 100+ accounting firms as customers | Applied AI in a vertical | none found - no layoffs, down round or founder-departure signals surfaced | [link](https://ravical.com/careers) |
+| 2026-12-15 | C | 34.0 | Agent F | agent-f.ai | Berlin, Germany | $4M pre-seed | $4M pre-seed, led by Alpha Edison (LA), announced 2026-11-10 (source: tech.eu) | ~10 people, international team (source: tech.eu funding coverage) | AI-native infrastructure and devtools | none found - CB Insights lists a conflicting Tallinn HQ and a single-investor cap table that doesn't match the Berlin/Alpha-Edison press cov… | unknown |
+| 2026-12-15 | C | 28.0 | Helical | helical.ai | Registered in Luxembourg; team coverage describes it as also London-based | $10M seed (April 2026) + EUR2.2M earlier seed | $10M seed, led by redalpine with Gradient, BoxGroup and Frst, announced 2026-04-14 (source: tech.eu, siliconangle.com) | unknown | Applied AI in a vertical | none found - no layoffs, founder departure or negative signals surfaced | unknown |
+| 2026-12-15 | C | 26.0 | Tendos | tendos.ai | Munich, Germany | EUR12M seed | EUR12M seed, led by Insight Partners, dated 2026-10-29 (source: munich-startup.de) | unknown - Dealroom headcount data is paywalled | Applied AI in a vertical | none found, but note: no negative-signal search turned up anything specific to Tendos beyond generic 2026 tech-layoff coverage unrelated to … | unknown |
+| 2026-12-15 | C | 23.0 | Kopa.ai | kopa.ai | Vilnius, Lithuania | EUR2M seed | EUR2M seed, co-led by XTX Ventures and Practica Capital, announced 2026-05-28 (source: tech.eu) | ~14 per StartupHub (third-party estimate, may be outdated) | AI-first SaaS / B2B | none found beyond the founder-identity conflict noted above, which is a data-quality flag rather than a health signal | unknown |
+| 2026-12-15 | C | 9.0 | Fundvis | fundvis.org | Luxembourg (Lhoft - Luxembourg House of Financial Technology) | EUR2.12M pre-seed (sources disagree on USD conversion: CB Insights $1.31M, others ~$2.5M) | EUR2.12M pre-seed, dated December 2025 (source: startupluxembourg.com, paperjam.lu) | unknown | AI-first fintech | Founded 2022 but still at pre-seed stage as of the December 2025 raise - three years to clear pre-seed may indicate slow traction (source: p… | unknown |
+| 2026-12-15 | C | 8.0 | Tadaweb | tadaweb.com | Luxembourg, with offices in Paris, London and Ottawa | $20M raised June 2025 (most recent disclosed round); total lifetime funding unknown | $20M, June 2025, to enhance its Small Data Operating System for OSINT analysis (source: unconfirmed aggregate press, round is ~18 months old… | ~96-120 (Revelio Labs tracker: ~96 as of March 2026, up from 78 in 2025; a Luxembourg press source separately says 120) | AI-native infrastructure and devtools | Active job postings fell ~111% YoY to 4 in 2026 per Revelio Labs (reveliolabs.com/companies/tadaweb/employees); Revelio rates employee senti… | unknown |
 
 ### Session: 2026-12-14
 
@@ -1603,6 +1629,7 @@ _Last updated 2026-12-14._
 | not an AI-native software company (US insurance quote-bind API/SaaS infra platform; AI is a stated secondary enhancement, not the core produ… | 1 |
 | not an AI-native software company (Kubernetes policy/governance platform; AI copilot is a bolted-on feature, not the core product) | 1 |
 | not an AI-native software company (India EOR/HR-services platform, not AI-core) | 1 |
+| not AI-native: billing/payments infra (Stripe-style merchant-of-record) marketed to AI-native customers via an MCP/agent API, but no AI/ML c… | 1 |
 | not AI-native — reference/citation management SaaS tool for researchers, no meaningful AI/ML core | 1 |
 | not AI-native — grab-bag of small SaaS utilities (AI calculators, SEO tools, email deliverability tools, business calculators) using LLM API… | 1 |
 | not AI-native — content/audience-engagement analytics platform (behavioral data, publishing tech); AI/GPU-inference mentioned only as a mino… | 1 |
@@ -1905,11 +1932,13 @@ _Last updated 2026-12-14._
 | cannot support target comp (funding amount undisclosed/unverifiable — only known investor is Upsparks Capital, no dollar figure found; ~5-pe… | 1 |
 | cannot support target comp (founded 2020, Fremont CA; no funding round found in any tracker; product description itself is inconsistent acro… | 1 |
 | cannot support target comp (bootstrapped AI-SaaS-adoption layer, SF, ~3-10 people, no VC funding, ~$330K 2025 revenue — well under the reven… | 1 |
+| cannot support target comp (best-available figure is $790K seed, single unconfirmed source, well below ~$2M Gate 3 threshold) | 1 |
 | cannot support target comp (agentic-AI research co, Sunnyvale, 1-10 employees; no funding round, investor, or amount found anywhere) | 1 |
 | cannot support target comp (YC P26 batch, founded 2026, 3-person team; only funding found is the standard YC batch investment (~$500K) -- no… | 1 |
 | cannot support target comp (Sei AI, YC-backed mortgage-lending voice AI agents; CB Insights shows ~$500K total raised, under $2M threshold) | 1 |
 | cannot support target comp (Rs 3.25 Cr / ~$351K pre-seed, Dec 2026, MGS Ventures; no revenue evidence; sub-$1M tiny pre-seed per Gate 3) | 1 |
 | cannot support target comp (M seed, May 2026 — below the ~M threshold, no revenue evidence found) | 1 |
+| cannot support target comp (EUR1.55-1.6M seed, below ~M Gate 3 threshold) | 1 |
 | cannot support target comp (Bengaluru aviation-AI copilot, founded 2025, 0 employees listed, no funding found) | 1 |
 | cannot support target comp (AI-powered digital-asset/brand-name marketplace, Bangalore, 1-10 employees; no funding announcement found anywhe… | 1 |
 | cannot support target comp (AI reconciliation 'coworkers' for finance ops, Techstars-backed only — accelerator cheque, not a real seed; no f… | 1 |
@@ -1970,7 +1999,7 @@ _Last updated 2026-12-14._
 | geo:bangalore-ai | Bangalore AI startups hiring engineers | 2026-12-08 | 4 | 40 |
 | geo:bangalore-ai-devtools | Bangalore AI devtools and infrastructure startups | 2026-12-10 | 4 | 25 |
 | geo:bangalore-ai-seed | Bangalore AI startups, seed to Series A, funded in last 12 months | 2026-12-11 | 4 | 37 |
-| geo:europe-non-yc-early | Europe (esp. Luxembourg) AI startups, non-YC-backed, funded by other reputable VCs, early stage | 2026-09-29 | 3 | 27 |
+| geo:europe-non-yc-early | Europe (esp. Luxembourg) AI startups, non-YC-backed, funded by other reputable VCs, early stage | 2026-12-15 | 4 | 41 |
 | geo:india-ai-devtools | India-based AI devtools and infrastructure startups | 2026-12-08 | 4 | 27 |
 | geo:india-ai-seed | India AI startups, pre-seed to Series A, funded in last 12 months | 2026-12-09 | 4 | 32 |
 | geo:remote-india-ai | AI startups hiring remote-within-India engineers | 2026-12-11 | 4 | 44 |
