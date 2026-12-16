@@ -2,7 +2,7 @@
 
 _Last updated 2026-12-16._
 
-**1080** companies seen total — **568** enriched, **512** rejected, **0** still queued.
+**1091** companies seen total — **576** enriched, **515** rejected, **0** still queued.
 
 ## Outreach queue — email these
 
@@ -11,6 +11,13 @@ _Last updated 2026-12-16._
 | Session | Score | Company | Who to contact | Angle |
 |---|---|---|---|---|
 | 2026-12-16 | 78.0 | Pramaana Labs (pramaana.ai) | Ranjan Rajagopalan, Co-founder & CEO — no email found (find_contacts.py returned no GitHub presence for pramaana.ai); reach via LinkedIn, se… | 1) Open with the $27M Khosla Ventures-led seed (announced 18 June 2026) and Pramaana's pitch of a mathematical 'truth layer' for AI outputs … |
+| 2026-12-16 | 58.0 | RELAI (relai.ai) | Soheil Feizi, Founder - no verifiable email found (GitHub mining returned nothing for relai.ai); recommend LinkedIn search 'Soheil Feizi REL… | 1. Open with the June 2026 pre-seed and RELAI's Terminal-Bench 2.0 research result on regression-aware continual learning for agents. 2. Ask… |
+| 2026-12-16 | 57.0 | Inco AI (inco.ai) | Lucas Liebenwein (CEO) or Zhijian Liu (Chief Scientist) - no verifiable email found (GitHub mining returned nothing for inco.ai); recommend … | 1. Open with the Dec 8, 2026 $45M seed (TechCrunch) explicitly earmarked for engineering hiring - a rare, fresh, well-timed signal. 2. Ask a… |
+| 2026-12-16 | 53.0 | Vuon (vuon.ai) | Will Bunting or Forest Fang, Co-founders - no verifiable email found (GitHub mining returned nothing for vuon.ai); recommend LinkedIn search… | 1. Open with the Nov 30, 2026 $10M seed led by Nat Friedman and Daniel Gross - a strong, very recent signal. 2. Ask about an early backend e… |
+| 2026-12-16 | 51.0 | Alike (alike.dev) | Addi Haran Diman, Co-founder & CEO - no verifiable email found (GitHub mining returned nothing for alike.dev); recommend LinkedIn search 'Ad… | 1. Open with the Dec 3, 2026 stealth exit and $5.5M raise (a16z Speedrun/Heartcore) for AI-agent-swarm coordination. 2. Ask about an early f… |
+| 2026-12-16 | 50.0 | Simile (simile.ai) | Joon Sung Park, Co-founder & CEO - no verifiable email found (GitHub mining returned nothing for simile.ai); recommend LinkedIn search 'Joon… | 1. Open with the Feb 2026 $100M Series A led by Index Ventures and the subsequent reported growth. 2. Ask about an applied AI/backend engine… |
+| 2026-12-16 | 48.0 | FriskAI (friskai.com) | Neel Palrecha, Founder/CEO - no verifiable email found (GitHub mining returned nothing for friskai.com); recommend LinkedIn search 'Neel Pal… | 1. Open referencing the Aug 2026 MaC Venture Capital-led pre-seed and FriskAI's production-agent-monitoring angle. 2. Ask about an early bac… |
+| 2026-12-16 | 44.0 | SandBase (sandbase.ai) | Yangbing Li, Founder/CEO - no verifiable email found (GitHub contact mining returned no public org/commit matches for sandbase.ai); recommen… | 1. Open with the Dec 11, 2026 seed announcement and the MiniMax-M4-across-1000-sandboxes benchmark result (dealroom.co, PR Newswire). 2. Ask… |
 
 ### Session: 2026-12-15
 
@@ -663,6 +670,14 @@ _Last updated 2026-12-16._
 | Session | Tier | Score | Company | Domain | Location | Funding | Last round | Headcount | Sector | Risk flags | Careers |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-12-16 | B | 78.0 | Pramaana Labs | pramaana.ai | Disputed across sources. Most funding-announcement press (Dealroom, FourWeekMBA, Lucidity Insights, TheNextWeb) says Palo Alto, California. … | $27M seed (total raised) | $27M seed led by Khosla Ventures, announced June 18 2026 (with Accel, BoldCap, Nexus Venture Partners, Premji Invest, Unbound participating) | ~33 employees (Inc42 estimate, +26.92% in last 90 days); one aggregator (StartupHub) lists ~19 — figures disagree | AI-native infrastructure and devtools | None found after actively searching for layoffs, down round, shutdown or founder departures as of Dec 2026. Headcount reportedly growing (+2… | unknown (company site pramaana.ai not reachable from this session's network; not independently verified) |
+| 2026-12-16 | C | 58.0 | RELAI | relai.ai | Bethesda, MD (DMV area) | $6.9M total ($5.4M pre-seed round + $1.5M earlier round) | $5.4M pre-seed, announced 2026-06-10 (SiliconANGLE, exclusive) | 2-10 (third-party trackers disagree in this range; treat as approximate) | AI-native infrastructure and devtools | None found. Checked explicitly for layoffs/shutdown/founder-departure signals - no negative coverage found. Round is ~6 months old as of thi… | unknown |
+| 2026-12-16 | C | 57.0 | Inco AI | inco.ai | Palo Alto, CA | $45M seed | $45M seed, announced 2026-12-08 (TechCrunch) | unknown, ~6 months old at time of raise (Dec 2026), very small | AI-native infrastructure and devtools | None found. Checked explicitly for layoffs/shutdown/founder-departure signals - round is 8 days old as of this check (2026-12-16), extremely… | unknown - one source references an Ashby jobs page but the URL could not be independently opened/confirmed |
+| 2026-12-16 | C | 53.0 | Vuon | vuon.ai | San Francisco, CA | $10M seed | $10M seed, announced 2026-11-30 | unknown, very small (2-founder team, fresh seed) | AI-native infrastructure and devtools | None found. Checked explicitly for layoffs/shutdown/founder-departure signals - round is ~2 weeks old as of this check, no negative coverage… | unknown |
+| 2026-12-16 | C | 51.0 | Alike | alike.dev | San Francisco, CA (team also has London presence per founders' Oxford roots) | $5.5M | $5.5M, reported 2026-11-30 (Business Insider via multiple outlets); emerged from stealth 2026-12-03 | 8 (a16z Speedrun Cohort 006 profile) | AI-native infrastructure and devtools | None found. Checked explicitly for layoffs/shutdown/founder-departure signals - round/stealth-exit is ~2 weeks old as of this check, no nega… | unknown |
+| 2026-12-16 | C | 50.0 | Simile | simile.ai | unknown exact HQ - listed on BuiltIn NYC and BuiltIn LA, suggesting multiple US offices (Stanford-area origin) | $100M Series A (Feb 2026); one source reports a further $200M round at a $2B valuation roughly five months later - treat the Series B figure… | $100M Series A, announced 2026-02-12, led by Index Ventures (confirmed via Fenwick, Latham, Bloomberg, SiliconANGLE); later $200M round repo… | ~50 (TechFundingNews); other estimates range 30-50 depending on source/date | Applied AI in a vertical | None found. Checked explicitly for layoffs/shutdown/founder-departure signals - strong growth trajectory reported, no negative coverage foun… | unknown |
+| 2026-12-16 | C | 48.0 | FriskAI | friskai.com | Los Angeles, CA | $3.6M pre-seed | $3.6M pre-seed, announced 2026-08-11 (SiliconANGLE, MaC Venture Capital) | unknown, very early (pre-seed, ~1 year old) | AI-native infrastructure and devtools | None found. Checked explicitly for layoffs/shutdown/founder-departure signals following the Aug 2026 raise - none found as of this check. | unknown |
+| 2026-12-16 | C | 44.0 | SandBase | sandbase.ai | San Francisco, CA | Seed round, amount undisclosed - reported as 'several million USD' (multiple outlets agree on magnitude, not exact figure) | Seed, announced 2026-12-11 (PR Newswire / Dealroom) | unknown (very early, raised seed Dec 2026) | AI-native infrastructure and devtools | None found. Checked explicitly for layoffs/shutdown/founder-departure signals - round is 5 days old as of this check (2026-12-16), no negati… | unknown |
+| 2026-12-16 | C | 28.0 | Opine | tryopine.com | Raleigh/Durham, NC | $5M total (incl. $3M new funding), plus reported seven-figure ARR | $5M seed (new $3M tranche), announced 2025-12 (dealroom.co dates it Dec 2025 / TheAIInsider header shows Oct 22 2026 - treat the December 20… | 19 (BuiltIn, approximate/may be stale) | AI-first SaaS / B2B | None found. Checked explicitly for layoffs/shutdown/founder-departure signals - none found. Note: the funding round is now ~12 months old wi… | [link](https://tryopine.com/careers) |
 
 ### Session: 2026-12-15
 
@@ -1617,6 +1632,7 @@ _Last updated 2026-12-16._
 | not an AI-native software company - unified data/observability compression platform, no AI/ML core to the product | 1 |
 | not an AI-native software company - sleep-tech wearable hardware (formerly InnerGize) | 1 |
 | not an AI-native software company - product is a physical diagnostic clinic protocol (MRI/CT/DEXA/mammography), AI is an internal efficiency… | 1 |
+| not an AI-native software company - operates as a legal services firm (affiliated law firm 'Athena Circle', fixed-fee legal services with at… | 1 |
 | not an AI-native software company - last-mile delivery/logistics marketplace with AI-assisted routing as a feature, not an AI-core software … | 1 |
 | not an AI-native software company - domain-specific SLMs for hardware/firmware/embedded C/C++ code (AUTOSAR/MISRA/DO-178C), targets automoti… | 1 |
 | not an AI-native software company - decarbonization-as-a-service combines carbon-measurement dashboards with real-world consulting/green ser… | 1 |
@@ -1945,6 +1961,7 @@ _Last updated 2026-12-16._
 | cannot support target comp - .7M pre-seed (Sept 2026) below M threshold, no revenue evidence found (siliconangle.com 2026/09/23, dealroom.co… | 1 |
 | cannot support target comp - .62M seed (Oct 2024, now 2+ years old, no newer round found); below the ~M Gate 3 threshold and no verifiable r… | 1 |
 | cannot support target comp - .2-1.35M seed, below the ~$2M threshold, no revenue evidence found | 1 |
+| cannot support target comp - .1M seed, below M Gate-3 bar, no revenue evidence | 1 |
 | cannot support target comp - $1.5M total raised (Feb/Jun 2024 seed, 20 investors), below the ~$2M bar and no verified revenue figure despite… | 1 |
 | cannot support target comp - $1.2M pre-seed (Kalaari Capital's CXXO), below the ~$2M bar | 1 |
 | cannot support target comp (total funding ~$950K-$1.4M seed, Aug 2024, below $2M threshold; no revenue evidence found; round also >24mo old) | 1 |
@@ -2002,6 +2019,7 @@ _Last updated 2026-12-16._
 | Gate 3 — no verifiable funding amount found; only backing mentioned is University of Chicago (incubator-level), not a confirmed M+ VC raise;… | 1 |
 | Gate 3 — funding amount undisclosed despite strong team pedigree (Stanford/Harvard/IIT Delhi/Penn) and named angel backers; no confirmed dol… | 1 |
 | Gate 3 — cannot support target comp. Founded 2021/YC S22, still only 4 employees per Crunchbase/PitchBook; no confirmed funding round beyond… | 1 |
+| Gate 3 unverifiable - funding/founder data conflated across multiple similarly-named 'Memori' companies, cannot confirm facts specific to my… | 1 |
 | Gate 3 fail: cannot support target comp. Recall (Amsterdam, founded 2022 by Paul Richards) has raised only ~$1.62M total (a $1.5M Calacanis-… | 1 |
 | Gate 3 fail: cannot support target comp. Raised only $500K (YC-standard pre-seed, Jun 2025) per Crunchbase/PitchBook/aVenture — well under t… | 1 |
 | Gate 3 fail: cannot support target comp - total funding only ~$200K (GBP120k seed + ~$46K pre-seed), reported ~$1M revenue with only 9 staff… | 1 |
@@ -2030,7 +2048,7 @@ _Last updated 2026-12-16._
 | geo:india-ai-devtools | India-based AI devtools and infrastructure startups | 2026-12-08 | 4 | 27 |
 | geo:india-ai-seed | India AI startups, pre-seed to Series A, funded in last 12 months | 2026-12-09 | 4 | 32 |
 | geo:remote-india-ai | AI startups hiring remote-within-India engineers | 2026-12-11 | 4 | 44 |
-| geo:us-non-yc-early | US AI startups, non-YC-backed, funded by other reputable VCs, early stage | 2026-11-30 | 3 | 21 |
+| geo:us-non-yc-early | US AI startups, non-YC-backed, funded by other reputable VCs, early stage | 2026-12-16 | 4 | 32 |
 | investor:accel-seed | Accel seed-stage AI cheques | 2026-12-09 | 4 | 34 |
 | investor:antler-elevation | Antler / Elevation recent AI cheques | 2026-12-10 | 4 | 26 |
 | investor:blume-india-quotient | Blume / India Quotient / Kae recent AI cheques | 2026-12-12 | 4 | 27 |
