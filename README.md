@@ -1,10 +1,16 @@
 # Job search pipeline — results
 
-_Last updated 2026-12-15._
+_Last updated 2026-12-16._
 
-**1077** companies seen total — **567** enriched, **510** rejected, **0** still queued.
+**1080** companies seen total — **568** enriched, **512** rejected, **0** still queued.
 
 ## Outreach queue — email these
+
+### Session: 2026-12-16
+
+| Session | Score | Company | Who to contact | Angle |
+|---|---|---|---|---|
+| 2026-12-16 | 78.0 | Pramaana Labs (pramaana.ai) | Ranjan Rajagopalan, Co-founder & CEO — no email found (find_contacts.py returned no GitHub presence for pramaana.ai); reach via LinkedIn, se… | 1) Open with the $27M Khosla Ventures-led seed (announced 18 June 2026) and Pramaana's pitch of a mathematical 'truth layer' for AI outputs … |
 
 ### Session: 2026-12-15
 
@@ -651,6 +657,12 @@ _Last updated 2026-12-15._
 | 2026-08-17 | 47.0 | Steps AI (stepsai.co) | Reshmanth Jonnalagadda, Co-Founder. LinkedIn: https://ca.linkedin.com/in/reshmanth-jonnalagadda. No public email found - do not invent one. | 1. Open with: Steps AI ('AI Agents That Sell, Support, and Act') is a bootstrapped, 29-person agentic-AI product company with an open Softwa… |
 
 ## Ranked candidates
+
+### Session: 2026-12-16
+
+| Session | Tier | Score | Company | Domain | Location | Funding | Last round | Headcount | Sector | Risk flags | Careers |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-16 | B | 78.0 | Pramaana Labs | pramaana.ai | Disputed across sources. Most funding-announcement press (Dealroom, FourWeekMBA, Lucidity Insights, TheNextWeb) says Palo Alto, California. … | $27M seed (total raised) | $27M seed led by Khosla Ventures, announced June 18 2026 (with Accel, BoldCap, Nexus Venture Partners, Premji Invest, Unbound participating) | ~33 employees (Inc42 estimate, +26.92% in last 90 days); one aggregator (StartupHub) lists ~19 — figures disagree | AI-native infrastructure and devtools | None found after actively searching for layoffs, down round, shutdown or founder departures as of Dec 2026. Headcount reportedly growing (+2… | unknown (company site pramaana.ai not reachable from this session's network; not independently verified) |
 
 ### Session: 2026-12-15
 
@@ -1587,6 +1599,7 @@ _Last updated 2026-12-15._
 | not an AI-native software company — identity verification/KYC/fraud-detection SaaS at Series F scale (600 employees, $256M valuation); core … | 1 |
 | not an AI-native software company — e-signature/eStamp/document infrastructure platform, no meaningful AI/ML core | 1 |
 | not an AI-native software company — durable execution / distributed-systems workflow runtime (Flink-creator team); CEO states it was 'never … | 1 |
+| not an AI-native software company — custom LLM consulting/services for enterprises, not a software product (Gate 1 services exclusion) | 1 |
 | not an AI-native software company — core product is an online dispute resolution (mediation/arbitration/negotiation) workflow platform; AI-n… | 1 |
 | not an AI-native software company — core product is an embedded/serverless analytical database engine (Rust, Parquet-on-object-storage); mar… | 1 |
 | not an AI-native software company — core product is a regulated national-trust-bank charter / compliance infrastructure for AI agent payment… | 1 |
@@ -1832,6 +1845,7 @@ _Last updated 2026-12-15._
 | cannot support target comp: $500K pre-seed (July 2026, Venture Catalysts angel network), no revenue evidence found | 1 |
 | cannot support target comp — ~€1M total funding (mostly grants: Invitalia, GCM Group, Padda Health, 28Digital), no verifiable revenue figure… | 1 |
 | cannot support target comp — ~£1.2M is Innovate UK/university grants rather than VC funding or revenue, company founded 2019 with no funding… | 1 |
+| cannot support target comp — ~$500k YC accelerator funding only, pre-launch with no revenue (Gate 3) | 1 |
 | cannot support target comp — unfunded per Tracxn, no revenue evidence found | 1 |
 | cannot support target comp — unfunded per Tracxn, NYC-based, no revenue evidence found | 1 |
 | cannot support target comp — unfunded per Tracxn, Bengaluru-based, no revenue evidence found | 1 |
@@ -2026,7 +2040,7 @@ _Last updated 2026-12-15._
 | recency:seed-90d | Seed rounds announced in the last 90 days | 2026-12-14 | 4 | 25 |
 | theme:agent-infra | Agent infrastructure and orchestration | 2026-12-14 | 4 | 53 |
 | theme:devtools-cli | AI devtools, CLI and developer-workflow startups (maps to CLAI) | 2026-12-15 | 4 | 31 |
-| theme:iit-founders-global | IIT-founder-led AI startups in US and Europe | 2026-09-30 | 3 | 18 |
+| theme:iit-founders-global | IIT-founder-led AI startups in US and Europe | 2026-12-16 | 4 | 21 |
 | theme:llm-eval | LLM eval and observability | 2026-11-30 | 3 | 44 |
 | theme:memory-context | Memory and context systems | 2026-12-01 | 3 | 33 |
 | theme:rag-docs | Document and RAG products | 2026-12-01 | 3 | 33 |
