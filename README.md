@@ -1,10 +1,16 @@
 # Job search pipeline — results
 
-_Last updated 2026-12-16._
+_Last updated 2026-12-17._
 
-**1091** companies seen total — **576** enriched, **515** rejected, **0** still queued.
+**1104** companies seen total — **581** enriched, **523** rejected, **0** still queued.
 
 ## Outreach queue — email these
+
+### Session: 2026-12-17
+
+| Session | Score | Company | Who to contact | Angle |
+|---|---|---|---|---|
+| 2026-12-17 | 87.0 | Narrative (trynarrative.com) | Suchit Dubey, Founder & CEO -- no public email found; best route is applying directly via the YC job links above or his YC founder profile (… | 1) Open with the live 'Founding Engineer (Backend + AI)' posting explicitly open to Bengaluru/Remote(IN), and the parallel listing that asks… |
 
 ### Session: 2026-12-16
 
@@ -664,6 +670,16 @@ _Last updated 2026-12-16._
 | 2026-08-17 | 47.0 | Steps AI (stepsai.co) | Reshmanth Jonnalagadda, Co-Founder. LinkedIn: https://ca.linkedin.com/in/reshmanth-jonnalagadda. No public email found - do not invent one. | 1. Open with: Steps AI ('AI Agents That Sell, Support, and Act') is a bootstrapped, 29-person agentic-AI product company with an open Softwa… |
 
 ## Ranked candidates
+
+### Session: 2026-12-17
+
+| Session | Tier | Score | Company | Domain | Location | Funding | Last round | Headcount | Sector | Risk flags | Careers |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-17 | A | 87.0 | Narrative | trynarrative.com | San Francisco, with an explicit Bengaluru/Remote-India hiring track | Contested: YC's own $500K seed check is confirmed; secondary aggregators separately report $4.5M (Standout.work) and $10M total (StartupHub.… | Seed -- YC W23 standard deal ($500K) confirmed; any larger/later round is unverified (see total_funding) | Small team, roughly 4-5 people (CEO + CTO + 2 named founding engineers per the YC posting), consistent with a founder-reads-own-inbox setup | AI-native infrastructure and devtools | Funding figures are inconsistent across aggregators ($500K / $4.5M / $10M) with no primary source confirming the larger numbers -- verify di… | [link](https://www.ycombinator.com/companies/narrative/jobs) |
+| 2026-12-17 | C | 45.0 | Sazabi | sazabi.com | San Francisco | $8M-$8.5M (sources vary: Dealroom/TheSaasNews $8M, PitchBook $8.5M) | Seed, $8M, closed June 25, 2026 -- J2 Ventures, Village Global, Y Combinator, Orange Collective | ~10 (unverified, reconstructed estimate from a non-primary source); job aggregator reports active hiring across engineering, sales, and secu… | AI-native infrastructure and devtools | None found. Funding is recent (~6 months old, not stale). No layoffs, down-round, or founder-exit signals found. Source: https://thesaasnews… | sazabi.com (specific careers page not confirmed) |
+| 2026-12-17 | C | 38.0 | Vals AI | vals.ai | San Francisco | Reported as $40M Series A led by a16z (TechCrunch, Sept 19 2026; a16z's own investment announcement). A separate CB Insights figure of $5M t… | Series A, $40M, announced ~Sept 19, 2026, led by a16z | Estimates range 12-50 depending on source/date; a16z job board lists 11-50 employees; Dealroom reports ~27 with 107.7% YoY team growth -- cl… | AI-native infrastructure and devtools | None found beyond the funding-figure discrepancy noted above (conflicting $40M vs $5M total across sources -- verify directly before relying… | [link](https://jobs.a16z.com/jobs/vals-ai) |
+| 2026-12-17 | C | 30.0 | Crux Labs | crux-labs.ai | New York City | $6M+ (oversubscribed seed, announced Oct 29, 2026) | Seed, $6M+, Oct 29, 2026 -- co-led by Benchstrength and Misneach, with Analog Ventures and Pareto Holdings | unknown -- just exited stealth, team size not disclosed in any source found | AI-native infrastructure and devtools | None beyond standard early-stage risk: pre-revenue/just-exited-stealth, team size and roadmap undisclosed. No layoffs, down-round, or founde… | unknown |
+| 2026-12-17 | C | 24.0 | Flip AI | flip.ai | San Francisco (with a historically-reported Bangalore, India engineering presence -- unconfirmed as current) | $6.5M seed, announced Nov 2023 -- no newer round found as of this run (Dec 2026) | Seed, $6.5M, Nov 2023, led by Factory, with Morgan Stanley Next Level Fund and GTM Capital participating | unknown current figure; a Nov 2023 TechCrunch article reported ~20 employees split between San Francisco and Bangalore, India -- likely outd… | AI-native infrastructure and devtools | Stale-funding risk: last and only round was $6.5M seed in Nov 2023, now ~3 years old with no newer round found despite continued product/awa… | unknown |
 
 ### Session: 2026-12-16
 
@@ -1557,6 +1573,7 @@ _Last updated 2026-12-16._
 | recruiting/staffing marketplace connecting freelance developers to companies, not an AI-native software product; also functions as a recruit… | 1 |
 | recruiting-as-a-service agency, not a product company; services/agency hard exclusion | 1 |
 | pure security/infosec product (autonomous AI pentesting agents) — hard exclusion | 1 |
+| pure security/infosec product (automated red-teaming for AI agents); core eng hiring is security research, not a fit for candidate's non-sec… | 1 |
 | pure security/infosec focus - now marketed as 'Exploit-Based Agentic Security Platform', hard exclusion | 1 |
 | pure security/infosec - AI-augmented cybersecurity control plane (risk quantification, cyber agents); hard exclusion per criteria.md regardl… | 1 |
 | not-a-company: domain mismatch - librari.io is an unrelated personal book-cataloging hobby app (Show HN, July 2025, news.ycombinator.com/ite… | 1 |
@@ -1764,6 +1781,7 @@ _Last updated 2026-12-16._
 | domain mismatch/unverifiable - no evidence of any company at besideai.com; the real 'Beside' AI receptionist startup ($32M raised Nov 2025) … | 1 |
 | domain mismatch/unverifiable - no evidence of a company at voxtalk.ai; the real Dublin-based Vox Talk AI (alarm/CCTV voice AI, EUR1.35M rais… | 1 |
 | domain mismatch/unverifiable - no evidence of a company at phonic.ai; the real Phonic voice-AI platform ($4M seed, Lux Capital) operates at … | 1 |
+| digital product engineering / IT services consultancy (client work across startups to Fortune 500), not an AI-native product company — servi… | 1 |
 | declining/negative signals - last funding round was in 2019 (7 years stale), headcount has fallen to ~2 employees, no recent traction signal… | 1 |
 | declining / negative signals: funding stale (Series B $50M was March 2022, ~4.5yr old, no round since), confirmed layoffs per co-founder blo… | 1 |
 | declining / negative signals: co-founder/CEO Jared Zoneraich departed PromptLayer in 2026 to become builder-in-residence at Cognition (per a… | 1 |
@@ -1821,7 +1839,9 @@ _Last updated 2026-12-16._
 | cannot support target comp: pre-seed only, Rs 2.5 Cr (~$290K) raised July 2026 led by AJVC (per entrackr.com/snippets/alchemic-raises-rs-25-… | 1 |
 | cannot support target comp: pre-seed $793K (Rs 7.5 Cr, June 23 2026) is below the $2M bar; company also claims via an unverified LinkedIn po… | 1 |
 | cannot support target comp: only ~25-235K raised (pre-seed), well under $2M threshold. Latka's cited $1.2M revenue is an unverified 'estimat… | 1 |
+| cannot support target comp: only ~$500K convertible note (Apr 2024), no revenue evidence; also unclear product pivot (semantic search analyt… | 1 |
 | cannot support target comp: only ~$380K (EUR 350K) seed raised (Jan 2025), no revenue evidence found | 1 |
+| cannot support target comp: only ~$20K accelerator/incubator funding (Plug and Play, Oct 2024), no seed round found | 1 |
 | cannot support target comp: only disclosed funding is standard YC S26 deal; no seed/revenue found. Note: distinct from unrelated older compa… | 1 |
 | cannot support target comp: only disclosed funding is standard YC S26 deal; no seed/revenue found. Note: distinct from unrelated 'Almanac He… | 1 |
 | cannot support target comp: only disclosed funding is standard YC S26 deal; no additional seed round or revenue evidence found despite searc… | 1 |
@@ -1835,6 +1855,10 @@ _Last updated 2026-12-16._
 | cannot support target comp: only $500K raised (YC F24 + angels), 3-person team, no revenue evidence found -- strong founder pedigree (Oxford… | 1 |
 | cannot support target comp: only $500K pre-seed (Sep 29 2025), 2-person team, no revenue evidence found despite strong YC/Garry Tan backing | 1 |
 | cannot support target comp: only $500K YC standard deal disclosed as of Sept 2026, no additional raise found | 1 |
+| cannot support target comp: only $500K YC seed (S23), 2-person team, no funding/hiring signal in 12+ months | 1 |
+| cannot support target comp: only $500K YC pre-seed (W26), no additional funding found | 1 |
+| cannot support target comp: only $500K YC pre-seed (Jan 2026), 2-person team | 1 |
+| cannot support target comp: only $500K YC pre-seed (Dec 2025), 2-person team | 1 |
 | cannot support target comp: only $1M pre-seed (Sep 2026, YC F26 + Entrepreneur First), below $2M gate-3 threshold, company 3 months old with… | 1 |
 | cannot support target comp: only $1.6M total raised, last round in 2022 (stale, ~4yr old); reported revenue (~$1M) is not clearly enough to … | 1 |
 | cannot support target comp: no verifiable funding found (Crunchbase lists an unspecified 'Angel round', Tracxn and other searches say unfund… | 1 |
@@ -2059,7 +2083,7 @@ _Last updated 2026-12-16._
 | theme:agent-infra | Agent infrastructure and orchestration | 2026-12-14 | 4 | 53 |
 | theme:devtools-cli | AI devtools, CLI and developer-workflow startups (maps to CLAI) | 2026-12-15 | 4 | 31 |
 | theme:iit-founders-global | IIT-founder-led AI startups in US and Europe | 2026-12-16 | 4 | 21 |
-| theme:llm-eval | LLM eval and observability | 2026-11-30 | 3 | 44 |
+| theme:llm-eval | LLM eval and observability | 2026-12-17 | 4 | 57 |
 | theme:memory-context | Memory and context systems | 2026-12-01 | 3 | 33 |
 | theme:rag-docs | Document and RAG products | 2026-12-01 | 3 | 33 |
 | theme:voice-ai | Voice AI | 2026-12-02 | 3 | 33 |
