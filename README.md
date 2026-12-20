@@ -1,10 +1,16 @@
 # Job search pipeline — results
 
-_Last updated 2026-12-17._
+_Last updated 2026-12-20._
 
-**1104** companies seen total — **581** enriched, **523** rejected, **0** still queued.
+**1106** companies seen total — **582** enriched, **524** rejected, **0** still queued.
 
 ## Outreach queue — email these
+
+### Session: 2026-12-20
+
+| Session | Score | Company | Who to contact | Angle |
+|---|---|---|---|---|
+| 2026-12-20 | 37.0 | Uvi (uvi.io) | Gilad Salinger, Co-founder & CEO - no verifiable email found (find_contacts.py returned no public GitHub presence for uvi.io); no confirmed … | 1. Open with the Oct 2026 $7.5M seed and the eight-fold agent-cost-reduction claim, naming monday.com/Lemonade/Melio as customers. 2. Ask ab… |
 
 ### Session: 2026-12-17
 
@@ -670,6 +676,12 @@ _Last updated 2026-12-17._
 | 2026-08-17 | 47.0 | Steps AI (stepsai.co) | Reshmanth Jonnalagadda, Co-Founder. LinkedIn: https://ca.linkedin.com/in/reshmanth-jonnalagadda. No public email found - do not invent one. | 1. Open with: Steps AI ('AI Agents That Sell, Support, and Act') is a bootstrapped, 29-person agentic-AI product company with an open Softwa… |
 
 ## Ranked candidates
+
+### Session: 2026-12-20
+
+| Session | Tier | Score | Company | Domain | Location | Funding | Last round | Headcount | Sector | Risk flags | Careers |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-20 | C | 37.0 | Uvi | uvi.io | Tel Aviv, Israel | $7.5M seed (one tracker lists $8M total disclosed) | $7.5M seed, announced ~2026-10-12 to 2026-10-14, investors CT Innovations, Cardumen, Mana VC, 91 Ventures | unknown exact count; FundedIQ (third-party database) places it in the 11-50 band, not independently confirmed by the company | AI-native infrastructure and devtools | None found. Searched explicitly for layoffs/down-round/founder-departure/shutdown signals after the October 2026 raise - no negative coverag… | unknown - no careers page surfaced in search |
 
 ### Session: 2026-12-17
 
@@ -1965,6 +1977,7 @@ _Last updated 2026-12-17._
 | cannot support target comp - no verifiable funding found (M+ bar not met); one source describes it as bootstrapped, no revenue evidence | 1 |
 | cannot support target comp - no verifiable funding amount found (Wellfound lists 'recently funded' with $0 valuation and no disclosed round … | 1 |
 | cannot support target comp - no seed round found beyond YC standard deal, 2-person founding team, no revenue evidence | 1 |
+| cannot support target comp - no funding, revenue or headcount evidence found despite multiple searches (GitHub mining, funding-tracker searc… | 1 |
 | cannot support target comp - no funding or revenue evidence found (early pilot stage, no investors/team info surfaced) | 1 |
 | cannot support target comp - no funding or revenue evidence found (Stanford CodeX TechIndex listing, funding field blank) | 1 |
 | cannot support target comp - no funding evidence found; hiring for CTO role suggests pre-funding/idea stage | 1 |
@@ -2084,7 +2097,7 @@ _Last updated 2026-12-17._
 | theme:devtools-cli | AI devtools, CLI and developer-workflow startups (maps to CLAI) | 2026-12-15 | 4 | 31 |
 | theme:iit-founders-global | IIT-founder-led AI startups in US and Europe | 2026-12-16 | 4 | 21 |
 | theme:llm-eval | LLM eval and observability | 2026-12-17 | 4 | 57 |
-| theme:memory-context | Memory and context systems | 2026-12-01 | 3 | 33 |
+| theme:memory-context | Memory and context systems | 2026-12-20 | 4 | 35 |
 | theme:rag-docs | Document and RAG products | 2026-12-01 | 3 | 33 |
 | theme:voice-ai | Voice AI | 2026-12-02 | 3 | 33 |
 | vertical:edtech-ai | Applied AI — edtech | 2026-12-02 | 3 | 40 |
