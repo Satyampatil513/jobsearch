@@ -2,7 +2,7 @@
 
 _Last updated 2026-12-20._
 
-**1106** companies seen total — **582** enriched, **524** rejected, **0** still queued.
+**1111** companies seen total — **586** enriched, **525** rejected, **0** still queued.
 
 ## Outreach queue — email these
 
@@ -10,6 +10,8 @@ _Last updated 2026-12-20._
 
 | Session | Score | Company | Who to contact | Angle |
 |---|---|---|---|---|
+| 2026-12-20 | 60.0 | Mentiora (mentiora.ai) | Alexander Taboriskiy, Founder/CEO (ex-Google DeepMind). No public email or verified LinkedIn URL found via search - reach via company career… | 1) Open with the EUR12M seed (OneTarget-led, announced 2026-12-15, tech.eu) and that Holland & Barrett is already a live enterprise customer… |
+| 2026-12-20 | 43.0 | Anyformat (anyformat.ai) | Juan Huguet Garcia, Founder/CEO, or Diego Perez Sastre, Founder/CTO. No public email found; no verified individual LinkedIn URL located - co… | 1) Open with the EUR3.3M Kibo Ventures-led seed (Nov 2025) and the >EUR1M ARR target for 2026 - real traction at a 14-person team small enou… |
 | 2026-12-20 | 37.0 | Uvi (uvi.io) | Gilad Salinger, Co-founder & CEO - no verifiable email found (find_contacts.py returned no public GitHub presence for uvi.io); no confirmed … | 1. Open with the Oct 2026 $7.5M seed and the eight-fold agent-cost-reduction claim, naming monday.com/Lemonade/Melio as customers. 2. Ask ab… |
 
 ### Session: 2026-12-17
@@ -681,7 +683,11 @@ _Last updated 2026-12-20._
 
 | Session | Tier | Score | Company | Domain | Location | Funding | Last round | Headcount | Sector | Risk flags | Careers |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-20 | C | 60.0 | Mentiora | mentiora.ai | Zurich, Switzerland | EUR 12M (~$13M) | EUR12M seed led by OneTarget, announced 2026-12-15 (tech.eu) | unknown - company declined to disclose team size | AI infrastructure | None found - funding is days old (Dec 15 2026), no layoffs/down-round/founder-exit signals surfaced in search for 'Mentiora' | mentiora.ai (careers); mirrored at https://website-908.pages.dev/jobs/software-engineer/ |
+| 2026-12-20 | C | 43.0 | Anyformat | anyformat.ai | Madrid, Spain | EUR3.3M seed (~$3.6M); PitchBook separately lists $4.36M total raised across rounds | EUR3.3M seed led by Kibo Ventures, with 4Founders Capital, Abac Nest Ventures and Decelera Ventures participating - announced 2025-11-27 | 14 (PitchBook snapshot, 2025-2026) | AI-native document intelligence | None found via search specific to Anyformat (no layoffs/down-round/founder-exit signals) | [link](https://anyformat.notion.site/careers-at-anyformat) |
 | 2026-12-20 | C | 37.0 | Uvi | uvi.io | Tel Aviv, Israel | $7.5M seed (one tracker lists $8M total disclosed) | $7.5M seed, announced ~2026-10-12 to 2026-10-14, investors CT Innovations, Cardumen, Mana VC, 91 Ventures | unknown exact count; FundedIQ (third-party database) places it in the 11-50 band, not independently confirmed by the company | AI-native infrastructure and devtools | None found. Searched explicitly for layoffs/down-round/founder-departure/shutdown signals after the October 2026 raise - no negative coverag… | unknown - no careers page surfaced in search |
+| 2026-12-20 | C | 33.0 | GitLaw | gitlaw.ai | San Francisco, USA | $3M | $3M pre-seed led by Jackson Square Ventures, announced 2025-11-03/05 (tech.eu, bebeez.eu) | ~4-10 (Built In says 10, StartupHub says ~4 - sources disagree) | AI-first legal/compliance | None found via search for layoffs/down-round/founder-exit. Round is 13 months old - worth a recheck before it crosses the 24-month stale-fun… | [link](https://git.law/meet-gitlaw ; https://builtin.com/company/gitlaw) |
+| 2026-12-20 | C | 28.0 | Vectara | vectara.com | Palo Alto, CA, USA (per Crunchbase location for Awadallah) | $53.5M (aggregator figure, across 2 rounds) | $25M Series A led by FPV Ventures and Race Capital, announced July 2024 | ~50-200 depending on source (simplify.jobs: 51-200; TrueUp: ~50-55 as of Mar 2026) - above the 5-40 sweet spot | AI infrastructure | Stale-funding risk: last raise (Series A, $25M) was ~29 months ago (Jul 2024) with no newer round found as of Dec 2026 - runway should be tr… | [link](https://wellfound.com/company/vectara) |
 
 ### Session: 2026-12-17
 
@@ -1999,6 +2005,7 @@ _Last updated 2026-12-20._
 | cannot support target comp - .62M seed (Oct 2024, now 2+ years old, no newer round found); below the ~M Gate 3 threshold and no verifiable r… | 1 |
 | cannot support target comp - .2-1.35M seed, below the ~$2M threshold, no revenue evidence found | 1 |
 | cannot support target comp - .1M seed, below M Gate-3 bar, no revenue evidence | 1 |
+| cannot support target comp - $1.75-1.8M pre-seed, below the ~$2M funding threshold, no revenue evidence found | 1 |
 | cannot support target comp - $1.5M total raised (Feb/Jun 2024 seed, 20 investors), below the ~$2M bar and no verified revenue figure despite… | 1 |
 | cannot support target comp - $1.2M pre-seed (Kalaari Capital's CXXO), below the ~$2M bar | 1 |
 | cannot support target comp (total funding ~$950K-$1.4M seed, Aug 2024, below $2M threshold; no revenue evidence found; round also >24mo old) | 1 |
@@ -2098,7 +2105,7 @@ _Last updated 2026-12-20._
 | theme:iit-founders-global | IIT-founder-led AI startups in US and Europe | 2026-12-16 | 4 | 21 |
 | theme:llm-eval | LLM eval and observability | 2026-12-17 | 4 | 57 |
 | theme:memory-context | Memory and context systems | 2026-12-20 | 4 | 35 |
-| theme:rag-docs | Document and RAG products | 2026-12-01 | 3 | 33 |
+| theme:rag-docs | Document and RAG products | 2026-12-20 | 4 | 38 |
 | theme:voice-ai | Voice AI | 2026-12-02 | 3 | 33 |
 | vertical:edtech-ai | Applied AI — edtech | 2026-12-02 | 3 | 40 |
 | vertical:fintech-ai | AI-first fintech | 2026-12-03 | 3 | 33 |
