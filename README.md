@@ -2,7 +2,7 @@
 
 _Last updated 2026-12-21._
 
-**1117** companies seen total — **590** enriched, **527** rejected, **0** still queued.
+**1126** companies seen total — **596** enriched, **530** rejected, **0** still queued.
 
 ## Outreach queue — email these
 
@@ -692,9 +692,15 @@ _Last updated 2026-12-21._
 | Session | Tier | Score | Company | Domain | Location | Funding | Last round | Headcount | Sector | Risk flags | Careers |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-12-21 | C | 57.0 | ShortLoop | shortloop.dev | San Francisco, CA (YC/CB Insights registered address) with engineering and operations team based in Bengaluru, India | $2.7M seed (unverified beyond one aggregator listing, Y Combinator + Stellaris Venture Partners) | $2.73M seed, closed ~July 2023 (seedtable/YC) - no newer round found as of this run (Dec 2026), so this is >3 years old and should be treate… | 8 (YC profile), other aggregators list 10-13 | Applied AI in a vertical | Stale funding: last and only known round is ~July 2023 (>3 years old), with no newer raise found despite active searching - treat runway/com… | [link](https://www.ycombinator.com/companies/shortloop/jobs) |
+| 2026-12-21 | C | 44.0 | Ed.ai | ed.ai | Lyon, France | ‘5M seed (Sept 2026) + ‘1.7M pre-seed (date unconfirmed, per Ring Capital/AFI Ventures/CentraleSupélec Venture) — total ~‘6.7M | ‘5M seed led by Bpifrance (Digital Venture), announced Sept 2026, with XAnge/La Poste Ventures and 50 Partners participating. Source: https:… | unknown — funding round explicitly intended to 'double headcount', no current verified figure | Applied AI — edtech | None found. Funding is recent (~3 months old as of this run) — no stale-funding concern. No layoffs, down round, or founder departure signal… | unknown |
+| 2026-12-21 | C | 43.0 | Prepia | prepia.com | Belgrade, Serbia | Conflicting reports: ‘1.5M / $1.7M seed (June 2025, Inovo.vc-led) plus a further $3.5M round (GapMinder-led, reported Dec 17 2026). Combined… | $3.5M (reported as ‘3.27M by one outlet) led by GapMinder, with Inovo.vc and Silicon Gardens participating, announced Dec 17 2026 — this wee… | unknown | Applied AI — edtech | Funding amount/date reporting conflicts across sources ($1.5M-3.5M, June 2025 vs Dec 2026) — noted as unverified rather than treated as fact… | unknown |
 | 2026-12-21 | C | 42.0 | Simple AI | usesimple.ai | San Francisco, California, USA - Built In listing confirms employees work from physical offices | $14M seed | $14M seed led by First Harmonic, with Y Combinator, Massive Tech Ventures and True Ventures participating, announced 2026-02-10 (businesswir… | ~9-20 depending on source (Built In lists 9 total employees, Inc42 ~20) - treat as small team, qualifies for 5-25 modifier either way | Applied AI in a vertical | None found. Searched explicitly for layoffs/down-round/founder-departure/shutdown signals - no negative coverage found. Funding is fresh (~1… | [link](https://www.ycombinator.com/companies/simple-ai) |
 | 2026-12-21 | C | 42.0 | Phonic | phonic.co | San Francisco, California (per seed-round coverage); one conflicting source lists Foster City - treated as less reliable | ~$31.5M total ($4M seed + $27.5M Series A) | $27.5M Series A led by First Round Capital, with Lux Capital, Felicis, Definition and Essence VC participating, announced via co-founder Moi… | ~23 (Tracxn, dated Oct 31 2026 - treat with some caution given the unusual as-of date) | AI-native infrastructure and devtools | None found. Searched explicitly for layoffs/down-round/founder-departure/shutdown signals - no negative coverage found. Funding is very fres… | unknown - not independently confirmed |
+| 2026-12-21 | C | 41.0 | Medly AI | medlyai.com | London, UK | $8M seed (~£6M), Felix Capital-led, reported Aug/Sep 2026; earlier £1.7M seed reported Feb 2025 (UCL) | $8M seed led by Felix Capital, with Eka Ventures and Ada Ventures returning. UCL announcement dated Sept 2026; TheNextWeb/uktech.news covera… | unknown exact — estimates range 9-23 across directories (Welcome to the Jungle: 1-20; LinkedIn company-size band: 2-10; yespress.io: ~23 ass… | Applied AI — edtech | None found. Funding is recent (~4 months old) — no stale-funding concern. | unknown |
 | 2026-12-21 | C | 35.0 | Gradium | gradium.ai | Paris, France (Rue du Louvre per TipRanks), new San Francisco Bay Area office announced July 2026 | $100M total ($70M original seed + extension to $100M) | $70M seed announced ~2025-12-02 (TechCrunch/dealroom), extended to $100M ~2026-07-16 with NVIDIA joining as investor (parsers.vc/cmswire) | ~22 (Dealroom), core research team in Paris, new SF Bay Area office being opened for US go-to-market/talent - exact current count unconfirme… | AI-native infrastructure and devtools | None found. Searched explicitly for layoffs/down-round/founder-departure/shutdown signals - no negative coverage found. Funding round is fre… | unknown - gradium.ai/about/who-we-are found but no dedicated careers page surfaced |
+| 2026-12-21 | C | 34.0 | Kodree | kodree.com | Kyiv, Ukraine (product reportedly serves users in 185 countries) | $10M non-dilutive user-acquisition financing / credit facility from PvX Partners, announced March 12 2026. No equity round amount disclosed. | $10M user-acquisition financing from PvX Partners (Singapore, backed by General Catalyst), announced March 12 2026. | unknown | AI-native devtools / applied AI edtech | None found. Note: the $10M is a credit facility for marketing spend, not an equity raise — treat Gate 3 pass as moderate-confidence rather t… | unknown |
+| 2026-12-21 | C | 31.0 | Toddle | toddleapp.com | Bengaluru, India | $17M Series A (Jan 2023) + earlier seed from Matrix Partners (amount undisclosed in sources found) + a later shareholder-liquidity round inv… | $17M Series A led by Sequoia Capital India, announced Jan 10 2023 — approximately 4 years old as of this run, no follow-on round found. | unknown exact figure — scale indicators (2,500+ schools, 200k+ educators) suggest a sizeable team, likely well beyond the 5-40 sweet spot | Applied AI — edtech SaaS | Stale-funding risk: last confirmed round is ~4 years old (Jan 2023 Series A) with no newer raise found. No layoffs, down round or founder-de… | unknown |
+| 2026-12-21 | C | 18.0 | Uolo | uolo.com | India (exact HQ city not confirmed in sources found) | ~$32.5M+ total: $3M pre-Series A (date unconfirmed, Blume Ventures-led) + $22.5M Series A (Dec 2022, Winter Capital-led) + $7M pre-Series B … | $7M pre-Series B led by Five Sigma, with Blume Ventures, Morphosis and Alicorn participating, announced Dec 2025 (~1 year old). | ~350 as of the Dec 2022 Series A announcement; likely larger now given scale (2,500+ schools, 1.1M+ paying students) — current exact figure … | Applied AI — K-12 EdTech (India) | None found. Funding is recent (~1 year old) — no stale-funding concern. | unknown |
 
 ### Session: 2026-12-20
 
@@ -1663,6 +1669,7 @@ _Last updated 2026-12-21._
 | not an AI-native software company: AI-native venture studio that builds and operates its own D2C consumer nutrition/wellness brands (physica… | 1 |
 | not an AI-native software company — procurement/supplier-relationship-management SaaS with AI as an added feature, not the core product; als… | 1 |
 | not an AI-native software company — physical neurotech wearable headphone device (hardware), AI is a feature not the product | 1 |
+| not an AI-native software company — live online coding/AI-literacy curriculum delivered by human instructors to kids (6-14), not an AI-core … | 1 |
 | not an AI-native software company — identity verification/KYC/fraud-detection SaaS at Series F scale (600 employees, $256M valuation); core … | 1 |
 | not an AI-native software company — e-signature/eStamp/document infrastructure platform, no meaningful AI/ML core | 1 |
 | not an AI-native software company — durable execution / distributed-systems workflow runtime (Flink-creator team); CEO states it was 'never … | 1 |
@@ -1944,9 +1951,11 @@ _Last updated 2026-12-21._
 | cannot support target comp — no funding round or revenue figure found despite hiring 'Hire #1'; only an unquantified pilot customer | 1 |
 | cannot support target comp — no credible funding announcement found (Tracxn lists it as unfunded/founded 2025); claims of Hillhouse/Lightspe… | 1 |
 | cannot support target comp — last funding round was a $27.5M Series B in Dec 2020 (~5.5 years stale, no runway evidence), no newer round fou… | 1 |
+| cannot support target comp — funding described only as 'raised funding' (Cutshort), no verifiable amount or round found despite search; no r… | 1 |
 | cannot support target comp — disclosed funding only $1.5M seed (Mar 2026, Lumikai) plus an undisclosed earlier pre-seed amount that cannot b… | 1 |
 | cannot support target comp — disclosed funding is .5M seed (Mar 2026) plus an undisclosed pre-seed (Aug 2025), total well under the ~$2M bar… | 1 |
 | cannot support target comp — bootstrapped, no funding raised, 9 employees, no revenue evidence found | 1 |
+| cannot support target comp — YC-backed DSA interview-prep platform; total funding reported as $130K-$1M across CB Insights/Village/Caplight,… | 1 |
 | cannot support target comp — YC standard $500K deal only (no additional disclosed funding), no verified revenue figure despite 400+ paying c… | 1 |
 | cannot support target comp — Show HN launch with no funding or revenue evidence found; appears to be a solo/indie project at this stage | 1 |
 | cannot support target comp — Lytmus AI raised only ₹5cr (~$550K) pre-seed (Jun 2026, Boundless Ventures), no revenue evidence (17K users, mo… | 1 |
@@ -2126,7 +2135,7 @@ _Last updated 2026-12-21._
 | theme:memory-context | Memory and context systems | 2026-12-20 | 4 | 35 |
 | theme:rag-docs | Document and RAG products | 2026-12-20 | 4 | 38 |
 | theme:voice-ai | Voice AI | 2026-12-21 | 4 | 39 |
-| vertical:edtech-ai | Applied AI — edtech | 2026-12-02 | 3 | 40 |
+| vertical:edtech-ai | Applied AI — edtech | 2026-12-21 | 4 | 49 |
 | vertical:fintech-ai | AI-first fintech | 2026-12-03 | 3 | 33 |
 | vertical:healthtech-ai | Applied AI — healthtech | 2026-12-03 | 3 | 49 |
 | vertical:legal-ai | Applied AI — legal and compliance | 2026-12-06 | 3 | 52 |
