@@ -1,10 +1,18 @@
 # Job search pipeline — results
 
-_Last updated 2026-12-20._
+_Last updated 2026-12-21._
 
-**1111** companies seen total — **586** enriched, **525** rejected, **0** still queued.
+**1117** companies seen total — **590** enriched, **527** rejected, **0** still queued.
 
 ## Outreach queue — email these
+
+### Session: 2026-12-21
+
+| Session | Score | Company | Who to contact | Angle |
+|---|---|---|---|---|
+| 2026-12-21 | 57.0 | ShortLoop (shortloop.dev) | Vishnu Vinjam, CEO/Founder - no verifiable email found (find_contacts.py returned no public GitHub presence for shortloop.dev); no confirmed… | 1. Open by referencing the live Bengaluru fullstack/senior engineer postings (not a cold pitch into a black hole - these are real, current r… |
+| 2026-12-21 | 42.0 | Simple AI (usesimple.ai) | Catheryn Li, CEO & Co-founder - no verifiable email found (find_contacts.py returned no public GitHub presence for usesimple.ai); no confirm… | 1. Open with the Feb 2026 $14M seed (First Harmonic/YC) and the 30%-conversion-lift claim for its voice agents. 2. Ask specifically about th… |
+| 2026-12-21 | 42.0 | Phonic (phonic.co) | Moin Nadeem, CEO & Co-founder - no verifiable email found (find_contacts.py returned no public GitHub presence for phonic.co); no confirmed … | 1. Open with the ~Oct 29, 2026 $27.5M Series A and the Phonic-1 model's #1 Artificial Analysis ranking - very recent and specific. 2. Ask ab… |
 
 ### Session: 2026-12-20
 
@@ -678,6 +686,15 @@ _Last updated 2026-12-20._
 | 2026-08-17 | 47.0 | Steps AI (stepsai.co) | Reshmanth Jonnalagadda, Co-Founder. LinkedIn: https://ca.linkedin.com/in/reshmanth-jonnalagadda. No public email found - do not invent one. | 1. Open with: Steps AI ('AI Agents That Sell, Support, and Act') is a bootstrapped, 29-person agentic-AI product company with an open Softwa… |
 
 ## Ranked candidates
+
+### Session: 2026-12-21
+
+| Session | Tier | Score | Company | Domain | Location | Funding | Last round | Headcount | Sector | Risk flags | Careers |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-21 | C | 57.0 | ShortLoop | shortloop.dev | San Francisco, CA (YC/CB Insights registered address) with engineering and operations team based in Bengaluru, India | $2.7M seed (unverified beyond one aggregator listing, Y Combinator + Stellaris Venture Partners) | $2.73M seed, closed ~July 2023 (seedtable/YC) - no newer round found as of this run (Dec 2026), so this is >3 years old and should be treate… | 8 (YC profile), other aggregators list 10-13 | Applied AI in a vertical | Stale funding: last and only known round is ~July 2023 (>3 years old), with no newer raise found despite active searching - treat runway/com… | [link](https://www.ycombinator.com/companies/shortloop/jobs) |
+| 2026-12-21 | C | 42.0 | Simple AI | usesimple.ai | San Francisco, California, USA - Built In listing confirms employees work from physical offices | $14M seed | $14M seed led by First Harmonic, with Y Combinator, Massive Tech Ventures and True Ventures participating, announced 2026-02-10 (businesswir… | ~9-20 depending on source (Built In lists 9 total employees, Inc42 ~20) - treat as small team, qualifies for 5-25 modifier either way | Applied AI in a vertical | None found. Searched explicitly for layoffs/down-round/founder-departure/shutdown signals - no negative coverage found. Funding is fresh (~1… | [link](https://www.ycombinator.com/companies/simple-ai) |
+| 2026-12-21 | C | 42.0 | Phonic | phonic.co | San Francisco, California (per seed-round coverage); one conflicting source lists Foster City - treated as less reliable | ~$31.5M total ($4M seed + $27.5M Series A) | $27.5M Series A led by First Round Capital, with Lux Capital, Felicis, Definition and Essence VC participating, announced via co-founder Moi… | ~23 (Tracxn, dated Oct 31 2026 - treat with some caution given the unusual as-of date) | AI-native infrastructure and devtools | None found. Searched explicitly for layoffs/down-round/founder-departure/shutdown signals - no negative coverage found. Funding is very fres… | unknown - not independently confirmed |
+| 2026-12-21 | C | 35.0 | Gradium | gradium.ai | Paris, France (Rue du Louvre per TipRanks), new San Francisco Bay Area office announced July 2026 | $100M total ($70M original seed + extension to $100M) | $70M seed announced ~2025-12-02 (TechCrunch/dealroom), extended to $100M ~2026-07-16 with NVIDIA joining as investor (parsers.vc/cmswire) | ~22 (Dealroom), core research team in Paris, new SF Bay Area office being opened for US go-to-market/talent - exact current count unconfirme… | AI-native infrastructure and devtools | None found. Searched explicitly for layoffs/down-round/founder-departure/shutdown signals - no negative coverage found. Funding round is fre… | unknown - gradium.ai/about/who-we-are found but no dedicated careers page surfaced |
 
 ### Session: 2026-12-20
 
@@ -1679,6 +1696,7 @@ _Last updated 2026-12-20._
 | not an AI-native software company - GenAI/agentic platform (CraftifAI Orbit) automates embedded firmware/driver generation for IoT/EdgeAI ha… | 1 |
 | not an AI-native software company - Fetch is a consumer shopping/receipt-scanning rewards app (Fetch Rewards); AI is used for internal opera… | 1 |
 | not an AI-native software company - Blackletter is a flat-fee AI-enabled LAW FIRM (legal services provider); customers pay for legal service… | 1 |
+| not an AI-native software company - B2B accessibility services business (audits, code-level fixes, training, advisory contracts), not a voic… | 1 |
 | not an AI-native software company - AI-native wearable device (hardware), permanent per Gate 1 | 1 |
 | not an AI-native software company - AI hardware interface/wearable device (smart ring), ex-Ultrahuman hardware team | 1 |
 | not an AI-native software company - AI (question-generation, AI Engine) is a bolted-on feature added to an established 2009 assessment/e-lea… | 1 |
@@ -2038,6 +2056,7 @@ _Last updated 2026-12-20._
 | beyond target stage/size (Series C, $270M+ raised, $1.32B unicorn valuation, ~250-300 employees) | 1 |
 | beyond target stage/size (8,500+ employees, $10B valuation, in-person emphasis) | 1 |
 | already in pipeline — duplicate domain for the same company as engram.org (Dan Biderman / Sabri Eyuboglu's Engram, $98M raise); recorded und… | 1 |
+| already in pipeline / dead - acquired and absorbed by Meta (announced July 2025 per Bloomberg/TechCrunch), entire team folded into Meta's AI… | 1 |
 | already in pipeline (already-contacted exclusion list) | 1 |
 | acquisition-absorption: Kovr.AI acquired by Fortreum (PE/Gryphon-backed) on 2026-04-13, no longer an independent 5-40p AI-native startup - a… | 1 |
 | acquired by Invoca (May 28, 2025) — acquisition-and-absorbed | 1 |
@@ -2106,7 +2125,7 @@ _Last updated 2026-12-20._
 | theme:llm-eval | LLM eval and observability | 2026-12-17 | 4 | 57 |
 | theme:memory-context | Memory and context systems | 2026-12-20 | 4 | 35 |
 | theme:rag-docs | Document and RAG products | 2026-12-20 | 4 | 38 |
-| theme:voice-ai | Voice AI | 2026-12-02 | 3 | 33 |
+| theme:voice-ai | Voice AI | 2026-12-21 | 4 | 39 |
 | vertical:edtech-ai | Applied AI — edtech | 2026-12-02 | 3 | 40 |
 | vertical:fintech-ai | AI-first fintech | 2026-12-03 | 3 | 33 |
 | vertical:healthtech-ai | Applied AI — healthtech | 2026-12-03 | 3 | 49 |
