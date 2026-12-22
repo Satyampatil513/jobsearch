@@ -2,7 +2,7 @@
 
 _Last updated 2026-12-22._
 
-**1141** companies seen total — **602** enriched, **538** rejected, **1** still queued.
+**1154** companies seen total — **608** enriched, **546** rejected, **0** still queued.
 
 ## Outreach queue — email these
 
@@ -14,6 +14,7 @@ _Last updated 2026-12-22._
 | 2026-12-22 | 87.0 | Kaaj (kaaj.ai) | Utsav Shah, CEO & co-founder — LinkedIn (exact URL unconfirmed; search 'Utsav Shah Kaaj'), or company page linkedin.com/company/kaaj-ai. No … | Open with the $3.8M seed and the founding full-stack engineer role explicitly posted as remote-India-eligible — rare and worth moving fast o… |
 | 2026-12-22 | 70.0 | Spense (spense.ai) | Pawan Kumar, CEO & co-founder — LinkedIn (no confirmed URL found; search 'Pawan Kumar Spense'). No public email found (find_contacts.py on s… | VERIFY THE COMPANY/DOMAIN FIRST before outreach. If confirmed: open with the Arkam Ventures-led seed round and Spense's work with 7 Indian b… |
 | 2026-12-22 | 70.0 | Mysa (mysa.co) | Arpita Kapoor, CEO & co-founder — LinkedIn (no confirmed URL found; search 'Arpita Kapoor Mysa'). No public email found (find_contacts.py on… | Open with the pre-Series A round and Mysa's expansion into UPI-linked expense management / corporate cards. Ask about backend/AI engineering… |
+| 2026-12-22 | 56.0 | Reveal HealthTech (revealhealthtech.com) | Sanchit Mullick, co-founder/CEO — no email or confirmed LinkedIn URL found; LinkedIn DM recommended over a guessed address | Open with the Sept 2025 Leo Capital Series A and the fact that the team has a real Bengaluru presence (rare among this batch's candidates). … |
 
 ### Session: 2026-12-21
 
@@ -704,6 +705,12 @@ _Last updated 2026-12-22._
 | 2026-12-22 | A | 87.0 | Kaaj | kaaj.ai | San Francisco, CA, USA | $3.8M (seed) | $3.8M seed led by Kindred Ventures, with Better Tomorrow Ventures, Karman Ventures, Pythia Ventures — announced Nov 19, 2025 (https://techcr… | ~40 (third-party estimate, not company-disclosed) | AI-first fintech | none found — searched for layoffs/down-round/founder departure, found none | [link](https://hasjob.co/kaaj.ai/nn6hf (third-party board; no direct kaaj.ai/careers found)) |
 | 2026-12-22 | B | 70.0 | Spense | spense.ai | Bengaluru / Karnataka, India | ~$2.8M-4.65M total across two rounds (figures conflict across sources: $1.85M pre-seed + $2.8M seed = $4.65M per Entrepreneur India/IBS Inte… | $2.8M seed led by Arkam Ventures, with Razorpay Ventures, GrowthCap Ventures, Atrium Ventures — reported mid-2026 (https://inc42.com/buzz/sp… | ~39 (Inc42, +14.7% in last 90 days) | AI-first fintech | Domain unverified (see score_rationale) — treat as a data-quality risk, not a negative business signal. No layoffs/down-round/founder-depart… | unknown |
 | 2026-12-22 | B | 70.0 | Mysa | mysa.co | Bengaluru, India | ~$8.57M-9.18M total across rounds (sources vary: PitchBook $8.57M, TheCompanyCheck $9.18M across 5 rounds) | $3.4M pre-Series A co-led by Blume Ventures and Piper Serica, with Ikemori Ventures, Raise Financial Services, QED Innovation Labs, Antler, … | unknown — not disclosed or found in search | AI-first SaaS / B2B | none found — searched for layoffs/down-round/founder-exit signals, found none | unknown |
+| 2026-12-22 | C | 56.0 | Reveal HealthTech | revealhealthtech.com | New York, NY (HQ per SEC Form D) | ~$7.2M (Series A, Sept 2025) — no earlier disclosed round found | $7.2M Series A led by Leo Capital with Sanos Capital participating, announced Sept 2025 | ~85-120 estimated (unverified, per yespress.io) | Applied AI in a vertical | none found; Series A is ~15 months old as of Dec 2026, not yet stale but worth re-verifying after mid-2027 | unknown |
+| 2026-12-22 | C | 50.0 | BioStack Platforms | getbiostack.com | San Francisco, USA | $9.5M-$10M seed (sources vary slightly) | $9.5M seed led by Peak XV, DCVC and Afore Capital, with Emerson Collective, SV Angel and Y Combinator participating; reported Oct 2026 | 11 employees (per YC/press coverage) | AI-native infrastructure and devtools | none found — young (2025), freshly funded, no negative signals surfaced | [link](https://www.ycombinator.com/companies/biostack-platforms/jobs) |
+| 2026-12-22 | C | 43.0 | Cloudphysician | cloudphysician.net | Bengaluru, India | $16M total disclosed (per Dealroom) | $10.5M Series A led by Peak XV Partners, with Elevar Equity and venture-debt firm Panthera Peak participating, reported June 2024 | unknown — Dealroom gives a broad, unverified 100-500 range | Applied AI in a vertical | Series A (June 2024) is ~30 months old as of Dec 2026 with no newer round found — stale-funding risk per Gate 4. Actively searched for layof… | unknown |
+| 2026-12-22 | C | 38.0 | Kivira | kivira.health | New York City, USA | ~$2.0-2.2M total (per Caplight): $200K pre-seed from Antler (May 2025) + $1.8M pre-seed led by Wellstar Health System (reported Jan 2026) | $1.8M pre-seed led by Wellstar Health System (an 11-hospital integrated health system that piloted Kivira before investing), reported Jan 20… | unknown, likely very small (early pre-seed stage) | Applied AI in a vertical | funding figures are inconsistent across sources ($1.8M vs $1.83M vs $2.2M total; one outlet's claim of a later $9M Maveron-led round could n… | unknown |
+| 2026-12-22 | C | 31.0 | Rezolv | getrezolv.com | Mumbai, India | ~$16M total ($3.5M seed Mar 2025 + $12.5M Series A Aug 2026) | $12.5M Series A led by Norwest, with Vertex Ventures SEA & India and existing investor 3one4 Capital, announced Aug 2026 | unknown | AI-first fintech | none found — searched explicitly for layoffs, down-round, founder exits; found none. Series A (Aug 2026) is recent, not stale. | unknown |
+| 2026-12-22 | C | 31.0 | Care.fi | care.fi | Gurugram, India (Delhi-NCR) | $13.04M total across 8 rounds (per CB Insights, including debt tranches) | $8M Series A led by July Ventures with Peak XV Partners and Accion Venture Lab; reporting dates conflict (Feb 2026 vs 31 May 2026). Most rec… | unknown | Applied AI in a vertical | none found beyond inconsistent reporting dates for the same round across sources; no layoffs, down-round or founder-exit signals found | [link](https://www.airtribe.live/jobs/companies/care-fi-9XTRF0EL66O8) |
 | 2026-12-22 | C | 22.0 | LUMIQ | lumiq.com | Multi-office: New Jersey (US), Singapore, Delhi NCR (India) | unknown exact cumulative total; most recent round ~INR 50 Cr (~$6M) | ~INR 50 Cr Pre-Series B / strategic round led by Bajaj Finserv with Info Edge Ventures participating, announced ~Jun 18-19 2026 (https://ffn… | 350+ AI and data specialists (per company press release) across New Jersey, Singapore, and Delhi NCR offices | AI-first fintech | none found — no layoffs/down-round/founder-exit signals in search | unknown |
 | 2026-12-22 | C | 15.0 | Fundamento | fundamento.ai | New Delhi, India (New Friends Colony address per CB Insights) | ~$1.9M disclosed total (single round found; borderline below the $2M comp-support threshold given 5 years since founding) | $1.9M (~INR 16 Cr) led by IIFL Fintech Fund with The Players Fund participating; reported Oct 2025 (per Fundz) / covered as pre-Series A by … | ~48 (third-party estimate, unconfirmed) | AI-first fintech | Only ~$1.9M disclosed total funding 5 years after founding (2020) is a soft funding-adequacy risk, though no explicit layoff/down-round/foun… | unknown direct URL — roles found via foundit.in, iimjobs.com, getmereferred.com, cutshort.io |
 
@@ -1653,6 +1660,7 @@ _Last updated 2026-12-22._
 | not an AI-native software company: quick-commerce logistics/delivery marketplace for building materials, AI is a routing/inventory feature b… | 1 |
 | not an AI-native software company: product is physical semiconductor/materials discovered via internal AI R&D tooling, not an AI software pr… | 1 |
 | not an AI-native software company: product is a physical thermal-sensing screening device (Thermalytix), not software — Gate 1 hardware/devi… | 1 |
+| not an AI-native software company: physical outpatient gastro/liver clinic chain, product is clinical care delivery not software | 1 |
 | not an AI-native software company: physical neurotech wearable headset (tDCS device), hardware core product | 1 |
 | not an AI-native software company: payments infrastructure / Merchant-of-Record platform; AI/ML used only for fraud detection as a feature, … | 1 |
 | not an AI-native software company: multi-dimensional indexing/query optimization for data lakehouses (Delta Lake/Iceberg/Hudi) — a database/… | 1 |
@@ -1668,6 +1676,7 @@ _Last updated 2026-12-22._
 | not an AI-native software company: core product is an EEG headset/brain-scan hardware device for cognitive assessment, not a software produc… | 1 |
 | not an AI-native software company: core paid product is human geriatric-care-manager service; AI caregiving monitoring is a Jan 2026 pilot f… | 1 |
 | not an AI-native software company: core offering is an AI-augmented offshore workforce/BPO marketplace (services/outsourcing), not a softwar… | 1 |
+| not an AI-native software company: core engineering spans edge AI models AND clinical hardware deployment (site readiness, edge hardware set… | 1 |
 | not an AI-native software company: core business is a skincare/derma e-pharmacy marketplace + teleconsultation; AI treatment-plan feature is… | 1 |
 | not an AI-native software company: consumer brain-monitoring wearable hardware device (Deepinder Goyal's Temple), Gate 1 permanent | 1 |
 | not an AI-native software company: company's own framing is 'rather than selling software, Radley is the radiology group that reads for you'… | 1 |
@@ -1774,6 +1783,7 @@ _Last updated 2026-12-22._
 | no verifiable company or product found for this domain on re-check; unreachable/unidentifiable domain | 1 |
 | no verifiable company or product found for this domain (reconfirmed on a second research pass — domain appears dead/unused) | 1 |
 | no funding/hiring/product/news signal in 12+ months: last funding .3M seed Oct 2022 (Scale3 Labs), last known product activity a June 2024 l… | 1 |
+| no funding, hiring, product or news signal in 12+ months: last public activity was $1M seed in April 2021, no 2025/2026 coverage found, like… | 1 |
 | marketing/consulting agency (AI-powered digital marketing agency for fintech/AI companies), not an AI-native software product — services har… | 1 |
 | location: hiring is Mumbai-onsite (Backend/Frontend/SDE roles all listed Mumbai), no remote-within-India or remote-international evidence fo… | 1 |
 | location: corporate office in Noida per Gate 2 exclusion list | 1 |
@@ -1928,6 +1938,7 @@ _Last updated 2026-12-22._
 | cannot support target comp: only $1M pre-seed (Sep 2026, YC F26 + Entrepreneur First), below $2M gate-3 threshold, company 3 months old with… | 1 |
 | cannot support target comp: only $1.6M total raised, last round in 2022 (stale, ~4yr old); reported revenue (~$1M) is not clearly enough to … | 1 |
 | cannot support target comp: no verifiable funding found (Crunchbase lists an unspecified 'Angel round', Tracxn and other searches say unfund… | 1 |
+| cannot support target comp: no funding round found in any source despite real traction (National Cancer Grid of India partnership, IIT Bomba… | 1 |
 | cannot support target comp: no funding found (Tracxn/Invstt confirm unfunded), no verifiable revenue evidence despite '1025+ Shopify brands'… | 1 |
 | cannot support target comp: no funding amount found anywhere (Crunchbase/Tracxn/press); Tracxn shows the legal entity Xcelro AI Technologies… | 1 |
 | cannot support target comp: no disclosed funding beyond YC W26 standard deal | 1 |
@@ -1936,6 +1947,8 @@ _Last updated 2026-12-22._
 | cannot support target comp: explicitly reported as unfunded/no funding raised as of Sep 2026 despite repeat founders and 8-person team | 1 |
 | cannot support target comp: confirmed $250K pre-seed from Entrepreneurs First (LinkedIn post by co-founder Shubham Palriwala), well under th… | 1 |
 | cannot support target comp: bootstrapped/unfunded as of research (10 employees per Tracxn); founder Siddharth Panwar reported seeking a $10M… | 1 |
+| cannot support target comp: bootstrapped, self-reported ~$5K MRR, 2 founders + 8 employees, no institutional funding | 1 |
+| cannot support target comp: bootstrapped, no institutional funding found, team described as 400+ support staff not engineering, no revenue e… | 1 |
 | cannot support target comp: SF-based, no funding rounds found beyond possible standard YC deal, well under $2M gate | 1 |
 | cannot support target comp: Raven (YC S22, Bengaluru, AI assistants for manufacturing) has raised only $1.4M total, last round Sept 2022 (~4… | 1 |
 | cannot support target comp: EUR1M pre-seed (~$1.08M), under the $2M funding bar, and no verifiable revenue found beyond marketing copy ('pay… | 1 |
@@ -1946,8 +1959,10 @@ _Last updated 2026-12-22._
 | cannot support target comp: AI pitch-deck/due-diligence tool published under 'Pulse AI Studio' on Product Hunt, no funding or revenue eviden… | 1 |
 | cannot support target comp: AI dev-API stack (Singapore), total raised ~$1.5-2.2M across sources, below the ~$2M threshold with no revenue e… | 1 |
 | cannot support target comp: 31K seed round (Tracxn, round dated 2026-05-06) led by B2V Ventures/MGA Ventures/Mbrd Investment, 3 employees, n… | 1 |
+| cannot support target comp: 00K pre-seed (Oct 2026), no revenue evidence, below M funding bar | 1 |
 | cannot support target comp: 00K pre-seed (Lumikai-led, Sept 2026), sub-$1M threshold per Gate 3, pre-launch with no revenue evidence | 1 |
 | cannot support target comp: .4M seed (Mar 2026), below the ~M funding threshold, no verifiable revenue evidence (30k app downloads is tracti… | 1 |
+| cannot support target comp: .2M pre-seed (Kalaari, Nov 2025), no revenue evidence, below M bar | 1 |
 | cannot support target comp: $500K pre-seed (July 2026, Venture Catalysts angel network), no revenue evidence found | 1 |
 | cannot support target comp — ~€1M total funding (mostly grants: Invitalia, GCM Group, Padda Health, 28Digital), no verifiable revenue figure… | 1 |
 | cannot support target comp — ~£1.2M is Innovate UK/university grants rather than VC funding or revenue, company founded 2019 with no funding… | 1 |
@@ -2165,7 +2180,7 @@ _Last updated 2026-12-22._
 | theme:voice-ai | Voice AI | 2026-12-21 | 4 | 39 |
 | vertical:edtech-ai | Applied AI — edtech | 2026-12-21 | 4 | 49 |
 | vertical:fintech-ai | AI-first fintech | 2026-12-22 | 4 | 48 |
-| vertical:healthtech-ai | Applied AI — healthtech | 2026-12-03 | 3 | 49 |
+| vertical:healthtech-ai | Applied AI — healthtech | 2026-12-22 | 4 | 62 |
 | vertical:legal-ai | Applied AI — legal and compliance | 2026-12-06 | 3 | 52 |
 | vertical:sales-support-ai | Applied AI — sales and support | 2026-12-06 | 3 | 42 |
 | vertical:space-deeptech | Space and deep tech with software/AI core (CanSat + ISRO hook) | 2026-12-08 | 3 | 23 |
