@@ -1,10 +1,19 @@
 # Job search pipeline — results
 
-_Last updated 2026-12-21._
+_Last updated 2026-12-22._
 
-**1126** companies seen total — **596** enriched, **530** rejected, **0** still queued.
+**1141** companies seen total — **602** enriched, **538** rejected, **1** still queued.
 
 ## Outreach queue — email these
+
+### Session: 2026-12-22
+
+| Session | Score | Company | Who to contact | Angle |
+|---|---|---|---|---|
+| 2026-12-22 | 91.0 | Oolka (oolka.ai) | Utkrishta Kumar, Founder & CEO — LinkedIn (exact profile URL unconfirmed via search; look up 'Utkrishta Kumar Oolka' directly). No public em… | Open with the $45M Series B (Bessemer-led, announced Dec 2026) and the hiring push it's funding for AI/engineering talent. Ask about the ML … |
+| 2026-12-22 | 87.0 | Kaaj (kaaj.ai) | Utsav Shah, CEO & co-founder — LinkedIn (exact URL unconfirmed; search 'Utsav Shah Kaaj'), or company page linkedin.com/company/kaaj-ai. No … | Open with the $3.8M seed and the founding full-stack engineer role explicitly posted as remote-India-eligible — rare and worth moving fast o… |
+| 2026-12-22 | 70.0 | Spense (spense.ai) | Pawan Kumar, CEO & co-founder — LinkedIn (no confirmed URL found; search 'Pawan Kumar Spense'). No public email found (find_contacts.py on s… | VERIFY THE COMPANY/DOMAIN FIRST before outreach. If confirmed: open with the Arkam Ventures-led seed round and Spense's work with 7 Indian b… |
+| 2026-12-22 | 70.0 | Mysa (mysa.co) | Arpita Kapoor, CEO & co-founder — LinkedIn (no confirmed URL found; search 'Arpita Kapoor Mysa'). No public email found (find_contacts.py on… | Open with the pre-Series A round and Mysa's expansion into UPI-linked expense management / corporate cards. Ask about backend/AI engineering… |
 
 ### Session: 2026-12-21
 
@@ -686,6 +695,17 @@ _Last updated 2026-12-21._
 | 2026-08-17 | 47.0 | Steps AI (stepsai.co) | Reshmanth Jonnalagadda, Co-Founder. LinkedIn: https://ca.linkedin.com/in/reshmanth-jonnalagadda. No public email found - do not invent one. | 1. Open with: Steps AI ('AI Agents That Sell, Support, and Act') is a bootstrapped, 29-person agentic-AI product company with an open Softwa… |
 
 ## Ranked candidates
+
+### Session: 2026-12-22
+
+| Session | Tier | Score | Company | Domain | Location | Funding | Last round | Headcount | Sector | Risk flags | Careers |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-22 | A | 91.0 | Oolka | oolka.ai | Bengaluru, India | ~$66M total ($7M seed Sep 2025 + $14M Series A Apr 2026 + $45M Series B Dec 2026) | $45M Series B, led by Bessemer Venture Partners with Prosus Ventures and existing investors Accel, Lightspeed, Z47 — announced Dec 2026 (htt… | ~100 (Inc42 reports ~101, +11% in 90d; one other tracker lists ~39 — figures conflict, treat ~100 as more current given recent Series B hiri… | AI-first fintech | none found — actively searched for layoffs/down-round/founder departure, found none; funding is current, not stale (Series B just closed thi… | jobs.clanx.ai/o/ml-engineer-intelligence-bengaluru (third-party recruiter posting; no direct oolka.ai/careers page found) |
+| 2026-12-22 | A | 87.0 | Kaaj | kaaj.ai | San Francisco, CA, USA | $3.8M (seed) | $3.8M seed led by Kindred Ventures, with Better Tomorrow Ventures, Karman Ventures, Pythia Ventures — announced Nov 19, 2025 (https://techcr… | ~40 (third-party estimate, not company-disclosed) | AI-first fintech | none found — searched for layoffs/down-round/founder departure, found none | [link](https://hasjob.co/kaaj.ai/nn6hf (third-party board; no direct kaaj.ai/careers found)) |
+| 2026-12-22 | B | 70.0 | Spense | spense.ai | Bengaluru / Karnataka, India | ~$2.8M-4.65M total across two rounds (figures conflict across sources: $1.85M pre-seed + $2.8M seed = $4.65M per Entrepreneur India/IBS Inte… | $2.8M seed led by Arkam Ventures, with Razorpay Ventures, GrowthCap Ventures, Atrium Ventures — reported mid-2026 (https://inc42.com/buzz/sp… | ~39 (Inc42, +14.7% in last 90 days) | AI-first fintech | Domain unverified (see score_rationale) — treat as a data-quality risk, not a negative business signal. No layoffs/down-round/founder-depart… | unknown |
+| 2026-12-22 | B | 70.0 | Mysa | mysa.co | Bengaluru, India | ~$8.57M-9.18M total across rounds (sources vary: PitchBook $8.57M, TheCompanyCheck $9.18M across 5 rounds) | $3.4M pre-Series A co-led by Blume Ventures and Piper Serica, with Ikemori Ventures, Raise Financial Services, QED Innovation Labs, Antler, … | unknown — not disclosed or found in search | AI-first SaaS / B2B | none found — searched for layoffs/down-round/founder-exit signals, found none | unknown |
+| 2026-12-22 | C | 22.0 | LUMIQ | lumiq.com | Multi-office: New Jersey (US), Singapore, Delhi NCR (India) | unknown exact cumulative total; most recent round ~INR 50 Cr (~$6M) | ~INR 50 Cr Pre-Series B / strategic round led by Bajaj Finserv with Info Edge Ventures participating, announced ~Jun 18-19 2026 (https://ffn… | 350+ AI and data specialists (per company press release) across New Jersey, Singapore, and Delhi NCR offices | AI-first fintech | none found — no layoffs/down-round/founder-exit signals in search | unknown |
+| 2026-12-22 | C | 15.0 | Fundamento | fundamento.ai | New Delhi, India (New Friends Colony address per CB Insights) | ~$1.9M disclosed total (single round found; borderline below the $2M comp-support threshold given 5 years since founding) | $1.9M (~INR 16 Cr) led by IIFL Fintech Fund with The Players Fund participating; reported Oct 2025 (per Fundz) / covered as pre-Series A by … | ~48 (third-party estimate, unconfirmed) | AI-first fintech | Only ~$1.9M disclosed total funding 5 years after founding (2020) is a soft funding-adequacy risk, though no explicit layoff/down-round/foun… | unknown direct URL — roles found via foundit.in, iimjobs.com, getmereferred.com, cutshort.io |
 
 ### Session: 2026-12-21
 
@@ -1582,11 +1602,13 @@ _Last updated 2026-12-21._
 | wrong domain: this candidate's real site is marble-imaging.de (Bremen Earth-observation startup); re-enqueuing under the correct domain | 1 |
 | wrong domain — company's real site/primary source (seed announcement blog) is at interloom.com, which is already a known/recorded company in… | 1 |
 | wrong domain — actual company website is shamrockus.ai, not shamrock.ai; re-enqueued under correct domain | 1 |
+| wrong domain - the Mumbai lend-tech company (ex-Kissht founders, $12.5M Series A led by Norwest) actually operates at getrezolv.com, not rez… | 1 |
 | wrong domain - actual company (Niteshift, ex-Datadog founders) is already tracked correctly under niteshift.dev (status=enriched, Tier C, sc… | 1 |
 | web3/crypto-only (DeFi lending protocol on Ethereum), not an AI-native software company — hard exclusion | 1 |
 | web3/crypto — European crypto neobank/debit card, hard exclusion | 1 |
 | web3-only | 1 |
 | unreachable domain - DNS does not resolve; actual company (Amanda Kahlow's AI sales startup) is at 1mind.com, a different domain not discove… | 1 |
+| unreachable domain (does not resolve) | 1 |
 | too late stage — Series D, $156M raised, ~300-590 headcount, exceeds Series B/200-headcount cap | 1 |
 | too large for target profile: 326 employees as of Jul 2026, well above Series-B/200-person cap; last raise (Series B, Mar 2024) also aging t… | 1 |
 | too large for target company profile: ~700-930 employees, unicorn scale ($1.15B valuation) and $150M+ raised despite still being labeled 'Se… | 1 |
@@ -1694,7 +1716,9 @@ _Last updated 2026-12-21._
 | not an AI-native software company - operates as a legal services firm (affiliated law firm 'Athena Circle', fixed-fee legal services with at… | 1 |
 | not an AI-native software company - last-mile delivery/logistics marketplace with AI-assisted routing as a feature, not an AI-core software … | 1 |
 | not an AI-native software company - domain-specific SLMs for hardware/firmware/embedded C/C++ code (AUTOSAR/MISRA/DO-178C), targets automoti… | 1 |
+| not an AI-native software company - diversified savings/loans/credit-cards/insurance marketplace for merchants; 'AI-led wealth' is a feature… | 1 |
 | not an AI-native software company - decarbonization-as-a-service combines carbon-measurement dashboards with real-world consulting/green ser… | 1 |
+| not an AI-native software company - core service is human relationship managers (1 per ~250 families) doing wealth advisory; 'AI-backed' app… | 1 |
 | not an AI-native software company - core product is physical IoT environmental sensor hardware ('Sensing as a Service', custom sensor device… | 1 |
 | not an AI-native software company - core product is human-delivered physiotherapy/yoga coaching (live sessions with coaches); AI is a bolted… | 1 |
 | not an AI-native software company - core product is GST/invoicing/bookkeeping SaaS; the 'AI Intelligence Layer' is explicitly a future roadm… | 1 |
@@ -1745,7 +1769,6 @@ _Last updated 2026-12-21._
 | not AI-native per Gate 1 - core product is asset-backed credit/banking infrastructure (secured credit cards, lending rails); AI is an automa… | 1 |
 | not AI-native - core business is human 1:1 tutoring marketplace/service; Skye AI tutor is a 2026-added bolt-on product line, not the origina… | 1 |
 | non-AI software — Kubernetes/OpenStack cloud infrastructure platform; AI is a customer workload it hosts, not the core AI/ML product; also a… | 1 |
-| no verifiable product, funding, founder, or company information found via web/Crunchbase/LinkedIn search | 1 |
 | no verifiable product, company, or funding information found in two research passes (prior run 2026-09, this run 2026-12); domain appears un… | 1 |
 | no verifiable company/product information found for this domain; original note describes a solo-founder US email client with no funding evid… | 1 |
 | no verifiable company or product found for this domain on re-check; unreachable/unidentifiable domain | 1 |
@@ -2035,6 +2058,7 @@ _Last updated 2026-12-21._
 | cannot support target comp - $1.75-1.8M pre-seed, below the ~$2M funding threshold, no revenue evidence found | 1 |
 | cannot support target comp - $1.5M total raised (Feb/Jun 2024 seed, 20 investors), below the ~$2M bar and no verified revenue figure despite… | 1 |
 | cannot support target comp - $1.2M pre-seed (Kalaari Capital's CXXO), below the ~$2M bar | 1 |
+| cannot support target comp (~Rs 1.5 Cr / ~$180k pre-seed, no revenue evidence) | 1 |
 | cannot support target comp (total funding ~$950K-$1.4M seed, Aug 2024, below $2M threshold; no revenue evidence found; round also >24mo old) | 1 |
 | cannot support target comp (seed round led by Texas AI Ventures, amount undisclosed; no revenue evidence found) | 1 |
 | cannot support target comp (pre-seed ~M combined with GPU credits/perks, not verifiable cash funding near M; Mumbai/SF, not Bangalore) | 1 |
@@ -2048,6 +2072,7 @@ _Last updated 2026-12-21._
 | cannot support target comp (founded 2020, Fremont CA; no funding round found in any tracker; product description itself is inconsistent acro… | 1 |
 | cannot support target comp (bootstrapped AI-SaaS-adoption layer, SF, ~3-10 people, no VC funding, ~$330K 2025 revenue — well under the reven… | 1 |
 | cannot support target comp (best-available figure is $790K seed, single unconfirmed source, well below ~$2M Gate 3 threshold) | 1 |
+| cannot support target comp (angel round ~$560k, no revenue evidence) | 1 |
 | cannot support target comp (agentic-AI research co, Sunnyvale, 1-10 employees; no funding round, investor, or amount found anywhere) | 1 |
 | cannot support target comp (YC P26 batch, founded 2026, 3-person team; only funding found is the standard YC batch investment (~$500K) -- no… | 1 |
 | cannot support target comp (Sei AI, YC-backed mortgage-lending voice AI agents; CB Insights shows ~$500K total raised, under $2M threshold) | 1 |
@@ -2059,7 +2084,10 @@ _Last updated 2026-12-21._
 | cannot support target comp (AI reconciliation 'coworkers' for finance ops, Techstars-backed only — accelerator cheque, not a real seed; no f… | 1 |
 | cannot support target comp (AI growth-marketing platform, 1-10 employees, founded 2024, no funding round found in any tracker) | 1 |
 | cannot support target comp (00K total funding, ~5 employees — tiny pre-seed with nothing else going for it per Gate 3; also US-based, no con… | 1 |
+| cannot support target comp ($500k angel round, no revenue evidence) | 1 |
 | cannot support target comp ($1M pre-seed May 2026 led by Campus Fund; revenue claim unquantified/unsourced, ~10 employees) | 1 |
+| cannot support target comp ($1.4M seed, no revenue evidence) | 1 |
+| cannot support target comp ($1.3M pre-seed, FY25 revenue only ~Rs 37.4K) | 1 |
 | cannot support target comp | 1 |
 | biotech diagnostics — product is a physical/molecular diagnostic test (Ataraxis Breast cancer prognostic assay), fails Gate 1 hardware/devic… | 1 |
 | beyond target stage/size (Series C, $270M+ raised, $1.32B unicorn valuation, ~250-300 employees) | 1 |
@@ -2136,7 +2164,7 @@ _Last updated 2026-12-21._
 | theme:rag-docs | Document and RAG products | 2026-12-20 | 4 | 38 |
 | theme:voice-ai | Voice AI | 2026-12-21 | 4 | 39 |
 | vertical:edtech-ai | Applied AI — edtech | 2026-12-21 | 4 | 49 |
-| vertical:fintech-ai | AI-first fintech | 2026-12-03 | 3 | 33 |
+| vertical:fintech-ai | AI-first fintech | 2026-12-22 | 4 | 48 |
 | vertical:healthtech-ai | Applied AI — healthtech | 2026-12-03 | 3 | 49 |
 | vertical:legal-ai | Applied AI — legal and compliance | 2026-12-06 | 3 | 52 |
 | vertical:sales-support-ai | Applied AI — sales and support | 2026-12-06 | 3 | 42 |
