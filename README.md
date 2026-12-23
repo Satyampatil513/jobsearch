@@ -2,7 +2,7 @@
 
 _Last updated 2026-12-23._
 
-**1167** companies seen total — **615** enriched, **552** rejected, **0** still queued.
+**1176** companies seen total — **620** enriched, **556** rejected, **0** still queued.
 
 ## Outreach queue — email these
 
@@ -11,6 +11,8 @@ _Last updated 2026-12-23._
 | Session | Score | Company | Who to contact | Angle |
 |---|---|---|---|---|
 | 2026-12-23 | 81.0 | Zango AI (zango.ai) | Ritesh Singhania, Co-founder & CEO. No confirmed email or LinkedIn URL found in open search; recommend a direct LinkedIn search for 'Ritesh … | 1) Open with the $4.8M Nexus Venture Partners-led seed and the explicit plan to scale the Bengaluru engineering team (Businesswire/Inc42, mi… |
+| 2026-12-23 | 74.0 | SwishX (swishx.com) | Dushyant Sapre, Founder & CEO - no verified email found (GitHub commit mining returned nothing for swishx.com); recommend LinkedIn search 'D… | 1. Open referencing the $2.2M seed (May 2026, Powerhouse/Blume/Sadev/Atrium-backed) and the SwishX pivot from Swish Club into agentic AI for… |
+| 2026-12-23 | 63.0 | Kris@Work (krisatwork.com) | Arun Singh, CEO/co-founder, or hiring contact Shagun Ahuja (named on multiple Kris@Work job postings) - no verified email found (GitHub comm… | 1. Open referencing the $3M seed (Info Edge Ventures-led, Feb 2026) and Kris@Work's pitch of unifying fragmented GTM tooling into one AI-nat… |
 | 2026-12-23 | 58.0 | Moritz (usemoritz.com) | Pamir Ehsas, Founder & CEO. No verified email or LinkedIn URL found in open search; apply via the YC jobs page (ycombinator.com/companies/mo… | 1) Open with the $9M seed (3x oversubscribed) and the Oslo→SF HQ move to scale faster (artificiallawyer.com, May 2026). 2) Ask about the Fou… |
 | 2026-12-23 | 56.0 | Crimson (crimson.law) | Mark Feldner, Co-founder & CEO. No verified email or LinkedIn URL found; YC's company profile lists founders@crimson.law as the public conta… | 1) Open with the $2.5M oversubscribed YC seed and new NY office serving Magic Circle/Am Law 10 litigation teams (legaltechnology.com). 2) As… |
 | 2026-12-23 | 53.0 | Vector Legal (vectorlegal.com) | Mitch Duncombe, Founder & CEO. No verified email or LinkedIn URL found; apply via the Rippling careers page (ats.rippling.com/vector-legal) … | 1) Open with the $5.19M seed led by Base10 Partners (Jul 2026) and the YC W26 batch. 2) Ask about the Founding AI Engineer / Founding Engine… |
@@ -713,12 +715,17 @@ _Last updated 2026-12-23._
 | Session | Tier | Score | Company | Domain | Location | Funding | Last round | Headcount | Sector | Risk flags | Careers |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-12-23 | A | 81.0 | Zango AI | zango.ai | Multi-office: London, San Francisco, and Bengaluru | $4.8M seed | $4.8M seed led by Nexus Venture Partners, emerged from stealth ~June 30, 2025 — ~18 months old as of Dec 2026, not stale | ~25-50 (Inc42: ~28 employees, +7.69% over trailing 90 days; AI Market Watch: 25-50 range) | Applied AI — vertical (legal/regtech compliance) | None found — searched explicitly for layoffs/shutdown/founder departure/negative signals; nothing surfaced. One undated Inc42 piece noted it… | [link](https://zango.ai) |
+| 2026-12-23 | B | 74.0 | SwishX | swishx.com | Bengaluru, India | $2.2M seed | $2.2M seed, announced May 2026 (BioSpectrum India, CXOToday, IndianPharmaPost), backed by Powerhouse Ventures, Blume Ventures, Sadev Venture… | 11-50 per ZoomInfo (third-party estimate, not company-disclosed); founder self-reports ~$1M ARR | Applied AI in a vertical | Inc42 reports that the company (then Swish Club) 'had undertaken layoffs during the transition period when it pivoted away from its earlier … | unknown |
+| 2026-12-23 | C | 63.0 | Kris@Work | krisatwork.com | Bengaluru, India per most funding coverage (Entrepreneur India, Devdiscourse, CXODigitalPulse); one profile instead describes it as Singapor… | $3M seed | $3M seed led by Info Edge Ventures, with JN Capital & Growth Advisory (Singapore) participating, announced February 2026 | 11-50 per Wellfound; Cutshort lists 20-100 - treat as a small-to-mid team, not a 5-10 person shop | AI-first SaaS / B2B | None found. Checked explicitly for layoffs, down-round, founder departure - none found as of this check. | unknown - listings found via Cutshort/Wellfound, not a direct company careers page |
 | 2026-12-23 | C | 58.0 | Moritz | usemoritz.com | Originally Oslo, Norway; relocating HQ to San Francisco per funding coverage (cited reason: thin Norwegian legal-tech talent pool, slow-movi… | $9M seed | $9M seed (3x oversubscribed vs a $3M target), reported ~May 2026 (seedtable: seed-2026-05), investors Y Combinator, 20VC, Urban Innovation F… | 7-10 (one report: 7 FTE in ops/engineering plus 50+ contracted lawyers who finalize documents; YC profile lists team size 10) | Applied AI — vertical (legal) | None found — searched explicitly for layoffs/shutdown/founder departure/negative signals; nothing surfaced. The Oslo→SF HQ relocation is a d… | [link](https://www.ycombinator.com/companies/moritz/jobs) |
 | 2026-12-23 | C | 56.0 | Crimson | crimson.law | London, UK (opened a New York office after the seed round) | $2.5M seed | $2.5M oversubscribed seed led by Y Combinator, reported ~May 2026 (seedtable: seed-2026-05) | 4-6 (YC profile team size 6; an earlier YC listing showed 4) | Applied AI — vertical (legal) | None found — searched explicitly for layoffs/shutdown/founder departure/negative signals (combined query covering Crimson, Paxton, GitLaw, M… | [link](https://www.workatastartup.com/jobs/78679) |
 | 2026-12-23 | C | 53.0 | Vector Legal | vectorlegal.com | San Francisco, CA | $5.19M seed | $5.19M seed led by Base10 Partners, late July 2026 (Y Combinator and angel Chris Smoak also participated) | 3-5 (YC profile: 3; Employbl/Round Funded: 5) | Applied AI — vertical (legal) | None found — searched explicitly for layoffs/shutdown/founder departure/negative signals; nothing surfaced. Funding amount is disputed in we… | [link](https://ats.rippling.com/vector-legal) |
+| 2026-12-23 | C | 43.0 | Giga | giga.ai | San Francisco, CA | ~$64.6M ($3.6M seed 2023 + $61M Series A) | $61M Series A led by Redpoint Ventures, with Y Combinator and Nexus Venture Partners participating, announced November 2025 | Estimates disagree widely: BuiltIn SF lists 30-37, LinkedIn self-reports 51-200, Revelio Labs ~86 as of March 2026 (up from 13 in 2023). Cle… | Applied AI in a vertical | None found. Explicitly checked for layoffs, down-round, founder departure, stalled hiring after the Series A - none found; a related TrueUp … | unknown |
 | 2026-12-23 | C | 42.0 | GitLaw | gitlaw.com | San Francisco, US (per BusinessCloud: 'Apprentice finalist raises $3M in San Francisco') | $3M pre-seed | $3M pre-seed led by Jackson Square Ventures (Flex Capital, Background Capital, and angels also participating), announced Nov 3, 2025 — ~13 m… | ~7 (Fundz estimate, unconfirmed/third-party aggregator) | Applied AI — vertical (legal) | None found — searched explicitly for layoffs/shutdown/founder departure/negative signals; nothing surfaced. | [link](https://git.law) |
 | 2026-12-23 | C | 33.0 | Superpanel | superpanel.io | Disputed across sources — described variously as California-founded, Los Angeles-based, and New York-based with an Atlanta, GA presence; no … | $5.3M seed | $5.3M seed, announced Sept 23, 2025 (TechCrunch) — ~15 months old as of Dec 2026, not stale | unknown — not found in open search | Applied AI — vertical (legal) | None found — searched explicitly for layoffs/shutdown/founder departure/negative signals; nothing surfaced. | [link](https://superpanel.io) |
+| 2026-12-23 | C | 25.0 | Minimal AI | gominimal.ai | San Francisco, per the founder's own account; also hiring for an Amsterdam office | ~$3.6M per a single source (Dutch IT Channel, March 2026) - not corroborated by any other source in this check; Crunchbase separately lists … | ~$3.6M closed ahead of YC S25 Demo Day, per Dutch IT Channel (March 2026); the same report says 15 of the company's own customers joined as … | Very small/undisclosed - founder describes running lean via an internal 'minimal-brain' agent-instruction repository rather than a larger te… | Applied AI in a vertical | None found. Checked explicitly for layoffs, shutdown or founder-departure signals - none found. | [link](https://www.ycombinator.com/companies/minimal-ai/jobs) |
 | 2026-12-23 | C | 22.0 | Genie AI | genieai.co | Cambridge, England, UK (CB Insights) — other sources describe it as London-based; HQ city disputed | ~$17.8M Series A total (reported totals range from £13.3M to over $20M across sources) | $17.8M Series A led by Google Ventures (with Khosla Ventures participating), October 2024 — ~26 months old as of Dec 2026, no newer round fo… | unclear — an old Legal Futures figure of ~20 staff predates the Series A; Dealroom lists 'under 100'; no current confirmed figure | Applied AI — vertical (legal) | Stale-funding risk: last round ($17.8M Series A, Google Ventures-led) was ~26 months ago as of Dec 2026 with no newer round reported, per Ga… | unknown |
+| 2026-12-23 | C | 17.0 | Letterbook | letterbook.ai | San Francisco, CA | $2M seed | $2M seed from Y Combinator - EveryDev dates it to February 2026 under the Martin/Letterbook headline, while a separate YesPress profile inst… | Very small - YC profile lists Team Size: 2, though this figure may be dated to the original S23 listing and could be stale; a September 2026… | AI-native infrastructure and devtools | None found for a negative-health signal (no layoffs, down-round or founder departure found). Noting as a practical barrier rather than a hea… | [link](https://www.ycombinator.com/companies/letterbook/jobs) |
 
 ### Session: 2026-12-22
 
@@ -1914,8 +1921,10 @@ _Last updated 2026-12-23._
 | dead — acquired and absorbed by Automattic (Dec 2024); CodeWP/AgentWP discontinued in current form, founding team joined Automattic | 1 |
 | dead — acquired and absorbed by Automattic (Dec 2024), same company as codewp.ai (WPAI Inc) | 1 |
 | dead - company ceased operations ~April 2026 per Startup Nation Central and PitchBook | 1 |
+| dead - acquired by Atlassian in 2022 (CB Insights/PitchBook, acquisition dated Dec 2022/Jan 2022), absorbed, not independently operating | 1 |
 | dead - acquired and absorbed into HaystackID; total funding only $500K and the company no longer operates independently. | 1 |
 | dead - acquired and absorbed by ServiceNow, confirmed by company blog and press (deal ~$60-80M, announced/closed March 2026), folded into Se… | 1 |
+| dead - acquired and absorbed by Monaco (SF AI revenue platform, Benchmark-backed) announced Sept 2026; founders Anmol Chaman and Snehil Salu… | 1 |
 | dead - acquired and absorbed by ClickHouse, January 2026 per Langfuse's own press page and CB Insights. Fails Gate 4. Source: https://langfu… | 1 |
 | dead - acquired and absorbed by Cisco, deal closed 2026-05-22 (Cisco's own acquisition page), folded into Splunk Observability Cloud. Fails … | 1 |
 | cannot verify this is the company's real domain — extensive search (multiple queries) found only third-party aggregator/academic references … | 1 |
@@ -2045,6 +2054,7 @@ _Last updated 2026-12-23._
 | cannot support target comp -- .3M pre-seed (most consistent figure across sources), below the M threshold, no revenue evidence | 1 |
 | cannot support target comp - ~Rs 8 Cr (~$0.9M) seed, sub-$1M threshold, no verifiable revenue beyond a self-reported customer count | 1 |
 | cannot support target comp - ~Rs 2.35 Cr (~$250-280K) seed, far below threshold, no revenue evidence found | 1 |
+| cannot support target comp - ~$500K total raised (pre-seed Apr 2024, YC W24 + 10 BOND), no verified revenue (one Latka profile claims $440K … | 1 |
 | cannot support target comp - ~$500K total raised (YC W26, convertible note) per CB Insights/PitchBook, below the ~$2M Gate 3 threshold; no r… | 1 |
 | cannot support target comp - ~$500K pre-seed total (YC-backed, Sep 2025 per VCBacked), below the ~$2M Gate 3 threshold; no revenue evidence … | 1 |
 | cannot support target comp - total raised ~GBP1m (~$1.3M), below $2M threshold, no revenue evidence disclosed | 1 |
@@ -2089,6 +2099,7 @@ _Last updated 2026-12-23._
 | cannot support target comp - funding amount undisclosed/unverifiable (only valuation reported, ~Rs16.7cr); also leans services/managed-SEO-A… | 1 |
 | cannot support target comp - funding amount undisclosed in all sources, no revenue evidence | 1 |
 | cannot support target comp - funding amount undisclosed (Stellaris Venture Partners, announced June 30 2026), no verified revenue figure fou… | 1 |
+| cannot support target comp - confirmed total funding only ~INR 8Cr / $960K seed (Mar 2026), below the $2M bar; a single unverified third-par… | 1 |
 | cannot support target comp - company only days old (YC W26), funding unknown, no revenue evidence | 1 |
 | cannot support target comp - Series A confirmed (Crunchbase) with 8 institutional investors incl. Peak XV, Makers Fund, HF0, Soma Capital, b… | 1 |
 | cannot support target comp - 25K pre-seed only (2024), no revenue evidence found | 1 |
@@ -2211,5 +2222,5 @@ _Last updated 2026-12-23._
 | vertical:fintech-ai | AI-first fintech | 2026-12-22 | 4 | 48 |
 | vertical:healthtech-ai | Applied AI — healthtech | 2026-12-22 | 4 | 62 |
 | vertical:legal-ai | Applied AI — legal and compliance | 2026-12-23 | 4 | 65 |
-| vertical:sales-support-ai | Applied AI — sales and support | 2026-12-06 | 3 | 42 |
+| vertical:sales-support-ai | Applied AI — sales and support | 2026-12-23 | 4 | 51 |
 | vertical:space-deeptech | Space and deep tech with software/AI core (CanSat + ISRO hook) | 2026-12-08 | 3 | 23 |
