@@ -1,10 +1,21 @@
 # Job search pipeline — results
 
-_Last updated 2026-12-22._
+_Last updated 2026-12-23._
 
-**1154** companies seen total — **608** enriched, **546** rejected, **0** still queued.
+**1167** companies seen total — **615** enriched, **552** rejected, **0** still queued.
 
 ## Outreach queue — email these
+
+### Session: 2026-12-23
+
+| Session | Score | Company | Who to contact | Angle |
+|---|---|---|---|---|
+| 2026-12-23 | 81.0 | Zango AI (zango.ai) | Ritesh Singhania, Co-founder & CEO. No confirmed email or LinkedIn URL found in open search; recommend a direct LinkedIn search for 'Ritesh … | 1) Open with the $4.8M Nexus Venture Partners-led seed and the explicit plan to scale the Bengaluru engineering team (Businesswire/Inc42, mi… |
+| 2026-12-23 | 58.0 | Moritz (usemoritz.com) | Pamir Ehsas, Founder & CEO. No verified email or LinkedIn URL found in open search; apply via the YC jobs page (ycombinator.com/companies/mo… | 1) Open with the $9M seed (3x oversubscribed) and the Oslo→SF HQ move to scale faster (artificiallawyer.com, May 2026). 2) Ask about the Fou… |
+| 2026-12-23 | 56.0 | Crimson (crimson.law) | Mark Feldner, Co-founder & CEO. No verified email or LinkedIn URL found; YC's company profile lists founders@crimson.law as the public conta… | 1) Open with the $2.5M oversubscribed YC seed and new NY office serving Magic Circle/Am Law 10 litigation teams (legaltechnology.com). 2) As… |
+| 2026-12-23 | 53.0 | Vector Legal (vectorlegal.com) | Mitch Duncombe, Founder & CEO. No verified email or LinkedIn URL found; apply via the Rippling careers page (ats.rippling.com/vector-legal) … | 1) Open with the $5.19M seed led by Base10 Partners (Jul 2026) and the YC W26 batch. 2) Ask about the Founding AI Engineer / Founding Engine… |
+| 2026-12-23 | 42.0 | GitLaw (gitlaw.com) | Nick Holzherr, Founder & CEO. No confirmed email or LinkedIn URL found in open search; recommend a direct LinkedIn search for 'Nick Holzherr… | 1) Open with the $3M Jackson Square Ventures-led pre-seed and public launch of the AI contract agent (Nov 2025, tech.eu/PR Newswire). 2) Gen… |
+| 2026-12-23 | 33.0 | Superpanel (superpanel.io) | Julien Emery, Co-founder & CEO. No confirmed email or LinkedIn URL found in open search; recommend a direct LinkedIn search for 'Julien Emer… | 1) Open with the $5.3M seed and active 2026 expansion (Voco voice layer, new deployments at Lawfty and McCready Law). 2) General backend/AI … |
 
 ### Session: 2026-12-22
 
@@ -696,6 +707,18 @@ _Last updated 2026-12-22._
 | 2026-08-17 | 47.0 | Steps AI (stepsai.co) | Reshmanth Jonnalagadda, Co-Founder. LinkedIn: https://ca.linkedin.com/in/reshmanth-jonnalagadda. No public email found - do not invent one. | 1. Open with: Steps AI ('AI Agents That Sell, Support, and Act') is a bootstrapped, 29-person agentic-AI product company with an open Softwa… |
 
 ## Ranked candidates
+
+### Session: 2026-12-23
+
+| Session | Tier | Score | Company | Domain | Location | Funding | Last round | Headcount | Sector | Risk flags | Careers |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-23 | A | 81.0 | Zango AI | zango.ai | Multi-office: London, San Francisco, and Bengaluru | $4.8M seed | $4.8M seed led by Nexus Venture Partners, emerged from stealth ~June 30, 2025 — ~18 months old as of Dec 2026, not stale | ~25-50 (Inc42: ~28 employees, +7.69% over trailing 90 days; AI Market Watch: 25-50 range) | Applied AI — vertical (legal/regtech compliance) | None found — searched explicitly for layoffs/shutdown/founder departure/negative signals; nothing surfaced. One undated Inc42 piece noted it… | [link](https://zango.ai) |
+| 2026-12-23 | C | 58.0 | Moritz | usemoritz.com | Originally Oslo, Norway; relocating HQ to San Francisco per funding coverage (cited reason: thin Norwegian legal-tech talent pool, slow-movi… | $9M seed | $9M seed (3x oversubscribed vs a $3M target), reported ~May 2026 (seedtable: seed-2026-05), investors Y Combinator, 20VC, Urban Innovation F… | 7-10 (one report: 7 FTE in ops/engineering plus 50+ contracted lawyers who finalize documents; YC profile lists team size 10) | Applied AI — vertical (legal) | None found — searched explicitly for layoffs/shutdown/founder departure/negative signals; nothing surfaced. The Oslo→SF HQ relocation is a d… | [link](https://www.ycombinator.com/companies/moritz/jobs) |
+| 2026-12-23 | C | 56.0 | Crimson | crimson.law | London, UK (opened a New York office after the seed round) | $2.5M seed | $2.5M oversubscribed seed led by Y Combinator, reported ~May 2026 (seedtable: seed-2026-05) | 4-6 (YC profile team size 6; an earlier YC listing showed 4) | Applied AI — vertical (legal) | None found — searched explicitly for layoffs/shutdown/founder departure/negative signals (combined query covering Crimson, Paxton, GitLaw, M… | [link](https://www.workatastartup.com/jobs/78679) |
+| 2026-12-23 | C | 53.0 | Vector Legal | vectorlegal.com | San Francisco, CA | $5.19M seed | $5.19M seed led by Base10 Partners, late July 2026 (Y Combinator and angel Chris Smoak also participated) | 3-5 (YC profile: 3; Employbl/Round Funded: 5) | Applied AI — vertical (legal) | None found — searched explicitly for layoffs/shutdown/founder departure/negative signals; nothing surfaced. Funding amount is disputed in we… | [link](https://ats.rippling.com/vector-legal) |
+| 2026-12-23 | C | 42.0 | GitLaw | gitlaw.com | San Francisco, US (per BusinessCloud: 'Apprentice finalist raises $3M in San Francisco') | $3M pre-seed | $3M pre-seed led by Jackson Square Ventures (Flex Capital, Background Capital, and angels also participating), announced Nov 3, 2025 — ~13 m… | ~7 (Fundz estimate, unconfirmed/third-party aggregator) | Applied AI — vertical (legal) | None found — searched explicitly for layoffs/shutdown/founder departure/negative signals; nothing surfaced. | [link](https://git.law) |
+| 2026-12-23 | C | 33.0 | Superpanel | superpanel.io | Disputed across sources — described variously as California-founded, Los Angeles-based, and New York-based with an Atlanta, GA presence; no … | $5.3M seed | $5.3M seed, announced Sept 23, 2025 (TechCrunch) — ~15 months old as of Dec 2026, not stale | unknown — not found in open search | Applied AI — vertical (legal) | None found — searched explicitly for layoffs/shutdown/founder departure/negative signals; nothing surfaced. | [link](https://superpanel.io) |
+| 2026-12-23 | C | 22.0 | Genie AI | genieai.co | Cambridge, England, UK (CB Insights) — other sources describe it as London-based; HQ city disputed | ~$17.8M Series A total (reported totals range from £13.3M to over $20M across sources) | $17.8M Series A led by Google Ventures (with Khosla Ventures participating), October 2024 — ~26 months old as of Dec 2026, no newer round fo… | unclear — an old Legal Futures figure of ~20 staff predates the Series A; Dealroom lists 'under 100'; no current confirmed figure | Applied AI — vertical (legal) | Stale-funding risk: last round ($17.8M Series A, Google Ventures-led) was ~26 months ago as of Dec 2026 with no newer round reported, per Ga… | unknown |
 
 ### Session: 2026-12-22
 
@@ -1620,6 +1643,8 @@ _Last updated 2026-12-22._
 | too large for target profile: 326 employees as of Jul 2026, well above Series-B/200-person cap; last raise (Series B, Mar 2024) also aging t… | 1 |
 | too large for target company profile: ~700-930 employees, unicorn scale ($1.15B valuation) and $150M+ raised despite still being labeled 'Se… | 1 |
 | too large for stage/reachability fit: Series B, $73M total, ~130-150 employees scaling to 300 by end of 2026 (Milan-based, doubling headcoun… | 1 |
+| too large for cold-outreach target profile: ~1150-1175 employees (Tracxn/TipRanks/Dealroom Nov 2026), majority PE-owned by Haveli Investment… | 1 |
+| too large for cold-outreach target profile: 272-467 employees (Dealroom/Revelio Labs), Series B $60M (total >$115M), 150+ lawyers across US,… | 1 |
 | stale/alternate domain - company's current live domain and careers page is baz.ai; tracking under baz.ai instead to avoid duplicate record | 1 |
 | stale funding risk and unclear runway: last substantial equity round was 2020 ($1M grant), most recent activity is a Sep-2025 grant/prize no… | 1 |
 | stale funding and unverifiable runway - last confirmed round is a $6M seed from Aug 2021 (4+ years old), no newer round found, no current In… | 1 |
@@ -1863,6 +1888,7 @@ _Last updated 2026-12-22._
 | declining / negative signals: co-founder/CEO Jared Zoneraich departed PromptLayer in 2026 to become builder-in-residence at Cognition (per a… | 1 |
 | declining / negative signals: RagaAI headcount down 14% YoY to 29 employees (May 2025), FY2024 revenue down 36.46% and profit down over 1300… | 1 |
 | declining / negative signals: FY25 revenue of INR69.2L, down 71.3% YoY from INR2.4Cr in FY24 (per Tracxn/Inc42 filings) - a clear business-h… | 1 |
+| declining / negative signals: CTO & co-founder Michael Ulin departed in June 2025 for a stealth agent startup (artificiallawyer.com/2025/06/… | 1 |
 | declining / negative signals — sued by both Eli Lilly (Apr 2025) and Novo Nordisk (Aug 2025) in federal court over unlicensed practice of me… | 1 |
 | declining / negative signals — founder/CEO Alan Cowen and ~7 senior engineers departed to Google DeepMind in a talent-plus-license deal (Jan… | 1 |
 | declining / negative signals — co-founder Ahmed Khan departed the company (reported by GeekWire, left 'last year' to start a new stealth sta… | 1 |
@@ -1913,6 +1939,7 @@ _Last updated 2026-12-22._
 | cannot support target comp: tiny pre-seed only, Rs 1.1 Cr (~$124K) led by PedalStart, no revenue evidence | 1 |
 | cannot support target comp: seed round only Rs 2.35 Cr (~$243-273K) led by Inflection Point Ventures, closed July 23 2026 (per entrackr.com/… | 1 |
 | cannot support target comp: pre-seed only, Rs 2.5 Cr (~$290K) raised July 2026 led by AJVC (per entrackr.com/snippets/alchemic-raises-rs-25-… | 1 |
+| cannot support target comp: pre-seed only ~INR 96 lakh (~$115k) led by Inflection Point Ventures, well under $2M Gate 3 threshold, no revenu… | 1 |
 | cannot support target comp: pre-seed $793K (Rs 7.5 Cr, June 23 2026) is below the $2M bar; company also claims via an unverified LinkedIn po… | 1 |
 | cannot support target comp: only ~25-235K raised (pre-seed), well under $2M threshold. Latka's cited $1.2M revenue is an unverified 'estimat… | 1 |
 | cannot support target comp: only ~$500K convertible note (Apr 2024), no revenue evidence; also unclear product pivot (semantic search analyt… | 1 |
@@ -1944,6 +1971,7 @@ _Last updated 2026-12-22._
 | cannot support target comp: no disclosed funding beyond YC W26 standard deal | 1 |
 | cannot support target comp: funding undisclosed (Tracxn shows 1 institutional investor but no amount found), no revenue evidence found despi… | 1 |
 | cannot support target comp: funding amount unverifiable across Crunchbase/PitchBook/Zoominfo/OpenPR — only investor names (WTIA Startup Prog… | 1 |
+| cannot support target comp: funding amount disputed across sources (one report says undisclosed pre-seed, Signalbase cites only $100K pre-se… | 1 |
 | cannot support target comp: explicitly reported as unfunded/no funding raised as of Sep 2026 despite repeat founders and 8-person team | 1 |
 | cannot support target comp: confirmed $250K pre-seed from Entrepreneurs First (LinkedIn post by co-founder Shubham Palriwala), well under th… | 1 |
 | cannot support target comp: bootstrapped/unfunded as of research (10 employees per Tracxn); founder Siddharth Panwar reported seeking a $10M… | 1 |
@@ -1954,6 +1982,7 @@ _Last updated 2026-12-22._
 | cannot support target comp: EUR1M pre-seed (~$1.08M), under the $2M funding bar, and no verifiable revenue found beyond marketing copy ('pay… | 1 |
 | cannot support target comp: EUR1.5M pre-seed (~$1.6M), sub-$2M threshold, no revenue evidence found | 1 |
 | cannot support target comp: Clara AI care-agent for hospitals, founded 2025, 7 employees, but no funding amount or revenue evidence found an… | 1 |
+| cannot support target comp: Caplight lists $500K seed (Jul 2024, NEA/Goodwater Capital participation); Dealroom lists conflicting $125K figu… | 1 |
 | cannot support target comp: AI-native healthcare-logistics control tower, SF-based, 2024-founded, no funding information found anywhere desp… | 1 |
 | cannot support target comp: AI-native ecommerce platform, only $500k pre-seed (June 2026), sub-$1M with no revenue evidence — fails Gate 3 | 1 |
 | cannot support target comp: AI pitch-deck/due-diligence tool published under 'Pulse AI Studio' on Product Hunt, no funding or revenue eviden… | 1 |
@@ -2181,6 +2210,6 @@ _Last updated 2026-12-22._
 | vertical:edtech-ai | Applied AI — edtech | 2026-12-21 | 4 | 49 |
 | vertical:fintech-ai | AI-first fintech | 2026-12-22 | 4 | 48 |
 | vertical:healthtech-ai | Applied AI — healthtech | 2026-12-22 | 4 | 62 |
-| vertical:legal-ai | Applied AI — legal and compliance | 2026-12-06 | 3 | 52 |
+| vertical:legal-ai | Applied AI — legal and compliance | 2026-12-23 | 4 | 65 |
 | vertical:sales-support-ai | Applied AI — sales and support | 2026-12-06 | 3 | 42 |
 | vertical:space-deeptech | Space and deep tech with software/AI core (CanSat + ISRO hook) | 2026-12-08 | 3 | 23 |
