@@ -2,7 +2,7 @@
 
 _Last updated 2026-12-24._
 
-**1186** companies seen total — **623** enriched, **563** rejected, **0** still queued.
+**1189** companies seen total — **623** enriched, **566** rejected, **0** still queued.
 
 ## Outreach queue — email these
 
@@ -2196,6 +2196,8 @@ _Last updated 2026-12-24._
 | Gate 3 — funding amount undisclosed despite strong team pedigree (Stanford/Harvard/IIT Delhi/Penn) and named angel backers; no confirmed dol… | 1 |
 | Gate 3 — cannot support target comp. Founded 2021/YC S22, still only 4 employees per Crunchbase/PitchBook; no confirmed funding round beyond… | 1 |
 | Gate 3 unverifiable - funding/founder data conflated across multiple similarly-named 'Memori' companies, cannot confirm facts specific to my… | 1 |
+| Gate 3 fail: no funding or revenue evidence found for chicory.ai (Seattle multi-agent data-automation platform, ~10+ people per village.ai) … | 1 |
+| Gate 3 fail: no funding announcement found for Cruitical (AI-native hiring/assessment platform, founder Yash Thakkar, SF) after multiple sea… | 1 |
 | Gate 3 fail: cannot support target comp. Recall (Amsterdam, founded 2022 by Paul Richards) has raised only ~$1.62M total (a $1.5M Calacanis-… | 1 |
 | Gate 3 fail: cannot support target comp. Raised only $500K (YC-standard pre-seed, Jun 2025) per Crunchbase/PitchBook/aVenture — well under t… | 1 |
 | Gate 3 fail: cannot support target comp - total funding only ~$200K (GBP120k seed + ~$46K pre-seed), reported ~$1M revenue with only 9 staff… | 1 |
@@ -2203,6 +2205,7 @@ _Last updated 2026-12-24._
 | Gate 3 comp: unfunded 13-person team, cannot plausibly pay 25-30 LPA; founder quality concerns (user feedback) | 1 |
 | Gate 3 comp: bootstrapped with no revenue evidence; team quality concerns (user feedback) | 1 |
 | Gate 2 location: Noida-onsite, the city he is leaving (user feedback); also comp doubts | 1 |
+| Gate 1 fail: positions itself as an AI-native SYSTEMS INTEGRATOR/IT-modernization service (builtin/crunchbase: 'pod of AI agents working alo… | 1 |
 | Gate 1 fail: physical products company (custom stickers, labels, magnets, apparel, printing/manufacturing), not an AI-native software compan… | 1 |
 | Gate 1 fail: insurance brokerage/comparison platform (insurtech); AI (fraud detection, claims automation) is a feature bolted onto an existi… | 1 |
 | Gate 1 fail: Shopify quiz/marketing SaaS tool founded 2016; new AI quiz builder (Phoenix, Oct 2026) is a feature layered onto an existing no… | 1 |
@@ -2216,7 +2219,7 @@ _Last updated 2026-12-24._
 | Source | Label | Last scanned | Runs | New found |
 |---|---|---|---|---|
 | board:remoteok-ai | Remote OK — AI startups | 2026-12-24 | 5 | 81 |
-| board:wellfound-remote-ai | Wellfound — remote AI startups | 2026-12-07 | 4 | 77 |
+| board:wellfound-remote-ai | Wellfound — remote AI startups | 2026-12-24 | 5 | 80 |
 | geo:bangalore-ai | Bangalore AI startups hiring engineers | 2026-12-08 | 4 | 40 |
 | geo:bangalore-ai-devtools | Bangalore AI devtools and infrastructure startups | 2026-12-10 | 4 | 25 |
 | geo:bangalore-ai-seed | Bangalore AI startups, seed to Series A, funded in last 12 months | 2026-12-11 | 4 | 37 |
