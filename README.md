@@ -1,10 +1,16 @@
 # Job search pipeline — results
 
-_Last updated 2026-12-23._
+_Last updated 2026-12-24._
 
-**1176** companies seen total — **620** enriched, **556** rejected, **0** still queued.
+**1186** companies seen total — **623** enriched, **563** rejected, **0** still queued.
 
 ## Outreach queue — email these
+
+### Session: 2026-12-24
+
+| Session | Score | Company | Who to contact | Angle |
+|---|---|---|---|---|
+| 2026-12-24 | 75.0 | Phaidra (phaidra.ai) | Jim Gao, CEO & Co-founder (or Katie Hoffman, COO & Co-founder) -- no public email found via GitHub-commit search; reach via LinkedIn (search… | 1. Open with the Oct 2025 Series B ($50M+, Collaborative Fund/NVIDIA/Index) and the NVIDIA Omniverse RL-agent partnership -- shows real mome… |
 
 ### Session: 2026-12-23
 
@@ -709,6 +715,14 @@ _Last updated 2026-12-23._
 | 2026-08-17 | 47.0 | Steps AI (stepsai.co) | Reshmanth Jonnalagadda, Co-Founder. LinkedIn: https://ca.linkedin.com/in/reshmanth-jonnalagadda. No public email found - do not invent one. | 1. Open with: Steps AI ('AI Agents That Sell, Support, and Act') is a bootstrapped, 29-person agentic-AI product company with an open Softwa… |
 
 ## Ranked candidates
+
+### Session: 2026-12-24
+
+| Session | Tier | Score | Company | Domain | Location | Funding | Last round | Headcount | Sector | Risk flags | Careers |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-24 | B | 75.0 | Phaidra | phaidra.ai | Seattle, WA (USA) -- but company states no physical office, fully distributed | ~$92.5M total (CB Insights estimate; ZoomInfo $91M, Craft $30.5M looks outdated) | $50M+ Series B, announced Oct 1 2025, led by Collaborative Fund w/ Helena, Index Ventures, NVIDIA, Sony Innovation Fund (source: PRNewswire … | conflicting sources: Built In lists 43 total employees, Wellfound lists 51-200 band -- treat as roughly 40-150, uncertain | Applied AI infrastructure (industrial) | Searched explicitly for layoffs/down-round/founder-departure signals -- none found as of Dec 2026. Headcount figures conflict across sources… | [link](https://phaidra.ai/careers) |
+| 2026-12-24 | C | 32.0 | Inworld AI | inworld.ai | Mountain View, CA (USA) | ~$117M total (CB Insights, Simplify) -- Dealroom cites a broader $100-500M range off a 2023 valuation, less precise | $50M raised Aug 2 2023 at ~$500M valuation (TechCrunch/PocketGamer) -- ~40 months old as of Dec 2026, stale. Oct 2026 Ultravox acquisition t… | ~86-88 per Dealroom/Fundz, reportedly down ~16.2% YoY; other boards list broader 51-200 or 101-200 bands | AI-native infrastructure / applied AI vertical (gaming & virtual characters) | Headcount estimated down ~16.2% YoY (Dealroom, to ~88) -- no confirmed formal layoff press report found despite searching. Funding stale: la… | [link](https://inworld.ai/career) |
+| 2026-12-24 | C | 12.0 | Rebuy Engine | rebuyengine.com | Minneapolis, MN (USA) | $17-21M (TechCrunch reports $17M Series A; other aggregators show $21.4M total across 2 rounds -- treat $17-21M as the range) | Series A, $17M, announced Feb 24 2023 (TechCrunch) -- ~34 months old as of Dec 2026, no newer round found (stale-funding risk) | unknown precisely -- conflicting estimates: Built In Chicago 108, Latka 114, one profile ~126; Built In LA shows 1000 which looks like a dat… | AI-first SaaS / B2B (ecommerce) | Stale funding: last confirmed round Feb 2023 (~34 months old), no newer raise found despite searching. No confirmed layoffs or founder depar… | [link](https://www.rebuyengine.com (careers page not directly confirmed, roles found via Built In / RemoteOK / RemoteRocketship)) |
 
 ### Session: 2026-12-23
 
@@ -1652,6 +1666,8 @@ _Last updated 2026-12-23._
 | too large for stage/reachability fit: Series B, $73M total, ~130-150 employees scaling to 300 by end of 2026 (Milan-based, doubling headcoun… | 1 |
 | too large for cold-outreach target profile: ~1150-1175 employees (Tracxn/TipRanks/Dealroom Nov 2026), majority PE-owned by Haveli Investment… | 1 |
 | too large for cold-outreach target profile: 272-467 employees (Dealroom/Revelio Labs), Series B $60M (total >$115M), 150+ lawyers across US,… | 1 |
+| too large / not early-stage (xAI, thousands of employees, multi-billion funding) - doesn't fit stage/size criteria | 1 |
+| too large (327-407 employees per Crunchbase/trackers, Series C 13M) and stale funding (last round April 2022, >24mo, no newer raise found) —… | 1 |
 | stale/alternate domain - company's current live domain and careers page is baz.ai; tracking under baz.ai instead to avoid duplicate record | 1 |
 | stale funding risk and unclear runway: last substantial equity round was 2020 ($1M grant), most recent activity is a Sep-2025 grant/prize no… | 1 |
 | stale funding and unverifiable runway - last confirmed round is a $6M seed from Aug 2021 (4+ years old), no newer round found, no current In… | 1 |
@@ -1805,6 +1821,7 @@ _Last updated 2026-12-23._
 | not AI-native software: autonomous amphibious cargo aircraft manufacturer (Aspera Industries) - hardware/aerospace, permanent Gate 1 exclusi… | 1 |
 | not AI-native software — legal consultation/call-center marketplace (LOTS247 roadside legal assistance via on-call lawyers); AI described on… | 1 |
 | not AI-native software product per Gate 1 - core business is human-curated RLHF/SFT data labeling via a 1M+ contributor workforce (a service… | 1 |
+| not AI-native software company (on-demand manufacturing/CNC marketplace, hardware-adjacent) - Gate 1 fail | 1 |
 | not AI-native software - core product is an AI wearable device (Neo 1), hardware-first per Gate 1 wearables exclusion | 1 |
 | not AI-native software - Knit is a plain integrations/iPaaS platform (third-party API integrations for SaaS), no meaningful AI/ML core | 1 |
 | not AI-native per Gate 1 - core product is asset-backed credit/banking infrastructure (secured credit cards, lending rails); AI is an automa… | 1 |
@@ -1830,6 +1847,8 @@ _Last updated 2026-12-23._
 | location (HQ Mandi, Himachal Pradesh, onsite, no remote evidence) | 1 |
 | location (HQ Lucknow, onsite, no remote evidence) | 1 |
 | location (HQ Gurugram, onsite, no remote evidence) | 1 |
+| large nonprofit research institute, not an early-stage startup fit for cold outreach model | 1 |
+| iPaaS/workflow-automation platform since 2012 with AI features layered on; core product is integration automation, not AI-native — fails Gat… | 1 |
 | hardware/clinical-device company (edge-enabled AI models and clinical hardware, O-Health band device), not AI-native software | 1 |
 | hard-exclusion services/outsourcing: global BPO and AI-amplified staffing firm, 201-500 employees, not an AI-native product company | 1 |
 | hard-exclusion services/consulting: AI-native management consulting and engineering firm (Austin), project-based engagements $10k+ minimum, … | 1 |
@@ -1874,6 +1893,7 @@ _Last updated 2026-12-23._
 | gate1 not-AI-native: Singapore business-spend-management/corporate-card fintech, no AI-core product | 1 |
 | gate1 not-AI-native-software: physics R&D lab building simulation/design tooling for physical systems (data-center and orbital-mission engin… | 1 |
 | gate1 hardware: edge-AI ARAS hardware platform for two-wheeler safety (custom processor board + camera + radar perception stack on Ambarella… | 1 |
+| fintech/payments core product (InfinitePay) — AI used for internal agents/support, not AI-core product; fails Gate 1 (fintech that mentions … | 1 |
 | fails stage/size fit: founded 2014, ~434-613 employees, ~$37M revenue (getlatka/Inc42/LeadIQ) -- already a large-scale CX/CRM company, not a… | 1 |
 | fails Gate 3: raised only ~Rs 5 crore (~$530-600K) pre-seed, well under $2M threshold; 17,000 signups but zero revenue (paywall not launched… | 1 |
 | fails Gate 1 permanently - this is The Guild (formerly EtherealX), a Bengaluru spacetech company building a fully reusable launch vehicle (R… | 1 |
@@ -2147,6 +2167,7 @@ _Last updated 2026-12-23._
 | biotech diagnostics — product is a physical/molecular diagnostic test (Ataraxis Breast cancer prognostic assay), fails Gate 1 hardware/devic… | 1 |
 | beyond target stage/size (Series C, $270M+ raised, $1.32B unicorn valuation, ~250-300 employees) | 1 |
 | beyond target stage/size (8,500+ employees, $10B valuation, in-person emphasis) | 1 |
+| ambiguous — multiple unrelated companies share the name Dimension; original remoteok listing (Founding AI Engineer) is ~990 days old/stale; … | 1 |
 | already in pipeline — duplicate domain for the same company as engram.org (Dan Biderman / Sabri Eyuboglu's Engram, $98M raise); recorded und… | 1 |
 | already in pipeline / dead - acquired and absorbed by Meta (announced July 2025 per Bloomberg/TechCrunch), entire team folded into Meta's AI… | 1 |
 | already in pipeline (already-contacted exclusion list) | 1 |
@@ -2194,7 +2215,7 @@ _Last updated 2026-12-23._
 
 | Source | Label | Last scanned | Runs | New found |
 |---|---|---|---|---|
-| board:remoteok-ai | Remote OK — AI startups | 2026-12-07 | 4 | 71 |
+| board:remoteok-ai | Remote OK — AI startups | 2026-12-24 | 5 | 81 |
 | board:wellfound-remote-ai | Wellfound — remote AI startups | 2026-12-07 | 4 | 77 |
 | geo:bangalore-ai | Bangalore AI startups hiring engineers | 2026-12-08 | 4 | 40 |
 | geo:bangalore-ai-devtools | Bangalore AI devtools and infrastructure startups | 2026-12-10 | 4 | 25 |
