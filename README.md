@@ -2,7 +2,7 @@
 
 _Last updated 2026-12-25._
 
-**1194** companies seen total — **625** enriched, **569** rejected, **0** still queued.
+**1199** companies seen total — **628** enriched, **571** rejected, **0** still queued.
 
 ## Outreach queue — email these
 
@@ -11,6 +11,7 @@ _Last updated 2026-12-25._
 | Session | Score | Company | Who to contact | Angle |
 |---|---|---|---|---|
 | 2026-12-25 | 82.0 | Asha Health (ashahealth.com) | Gokul Kumarresen, Co-Founder & CTO (engineering-facing) or Akkshay Khoslaa, Co-Founder & CEO - no verifiable email found (public GitHub comm… | 1. Open referencing Asha Health's YC F24 + General Catalyst-backed seed and its active, ongoing Bengaluru engineering-team hiring (Software … |
+| 2026-12-25 | 80.0 | Unbound (getunbound.ai) | Rajaram Srinivasan, Co-Founder & CEO — LinkedIn: linkedin.com/in/rajaramsrinivasan (confirmed via public post). No email address found; neve… | 1) Open with their AASB launch (Mar 2026, ahead of RSAC) and the stated India expansion — genuine, recent signal. 2) Ask specifically about … |
 | 2026-12-25 | 78.0 | Stimuler (stimuler.com) | Akshay Akash, CEO & co-founder - no verifiable email found (public GitHub commit mining via find_contacts.py returned nothing for stimuler.c… | 1. Open referencing the active, multi-level backend/ML hiring push (Founding Backend Engineer, Senior Backend Engineer, ML Engineer Intern a… |
 
 ### Session: 2026-12-24
@@ -728,7 +729,10 @@ _Last updated 2026-12-25._
 | Session | Tier | Score | Company | Domain | Location | Funding | Last round | Headcount | Sector | Risk flags | Careers |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-12-25 | A | 82.0 | Asha Health | ashahealth.com | New York, NY (company HQ); Bengaluru, Karnataka, India - confirmed active engineering office (multiple live 'AI Agents' engineering roles ex… | $3-4.4M total (sources vary: PitchBook lists $3.5M total / $3M seed; Caplight lists $4.4M total) | $3M seed, 13 Dec 2024 (PitchBook), led by General Catalyst; Caplight separately lists an additional seed-stage round dated ~Oct 2025 with th… | ~6 total employees per PitchBook (small team, within the 5-25 sweet spot) | Applied AI in a vertical | None found - checked explicitly for layoffs, shutdown, down round, founder departure; found none. The confirmed Dec 2024 seed round is now r… | [link](https://jobs.reachcapital.com/companies/asha-health-2; https://www.ycombinator.com/companies/asha-health/jobs) |
+| 2026-12-25 | A | 80.0 | Unbound | getunbound.ai | US (founders' backgrounds and YC/US investor base suggest SF Bay Area HQ), with a confirmed Bengaluru hiring presence (Founding Engineer rol… | $4M | Seed, $4M, led by Race Capital with Wayfinder Ventures, Y Combinator, Massive Tech Ventures and angels participating — reported May 2025 (~1… | small, seed-stage (exact count not found; YC batch S24) | AI-native infrastructure and devtools | None found — searched explicitly for layoffs/down-round/founder departure/dormant socials and found nothing negative. Funding is ~19 months … | [link](https://www.ycombinator.com/companies/unbound/jobs) |
 | 2026-12-25 | B | 78.0 | Stimuler | stimuler.com | Bengaluru (HSR Layout), India | $3.75M (pre-Series A) | $3.75M pre-Series A, announced late April/early May 2025, led by Lightspeed and SWC Global, with MVP, Rebright, Force Ventures, GradCapital,… | unknown - multiple concurrent founding/senior-level openings suggest a small, early-stage engineering team | Applied AI in a vertical | None found - checked explicitly for layoffs, shutdown, down round, founder departure; found none. Note: the pre-Series A round is now ~19-20… | [link](https://wellfound.com/company/stimuler-1/jobs) |
+| 2026-12-25 | C | 53.0 | RapidCanvas | rapidcanvas.ai | Austin, Texas (HQ), with a Hyderabad, India office | $52.5M total disclosed | Series B, $29M, announced Oct 16, 2026 (very fresh, <3 months old) — led by Vertex Ventures SEA & India with Hitachi Ventures (one report sa… | ~79-100 employees, split across Austin (HQ) and Hyderabad offices (estimates range 51-100+ across sources; treat ~80-100 as best estimate) | Applied AI / AI-first SaaS (enterprise) | None found — searched explicitly for layoffs/down-round/shutdown signals; funding is very fresh (Oct 2026) so no stale-funding risk. Sources… | [link](https://www.rapidcanvas.ai (careers/newsroom section referenced but not directly verified)) |
+| 2026-12-25 | C | 23.0 | OneTab AI | onetab.ai | Disputed across sources: directories list Singapore HQ with India operations; press describes it as founded/started in Indore, Madhya Prades… | $3.3M seed (aggregators cite $3.48M total after an additional undisclosed round from Hyperscope Limited Fund and Elrise) | Seed, $3.3M; exact 2024/2025 date not confirmed in sources found — treat as unknown/possibly aging | 11-50 (AI Market Watch directory estimate, unverified) | AI-native infrastructure and devtools | Looked for layoffs/down-round/shutdown signals — none found. HQ location is genuinely disputed across sources (Singapore vs Indore/India) wh… | unknown |
 
 ### Session: 2026-12-24
 
@@ -1968,6 +1972,8 @@ _Last updated 2026-12-25._
 | cannot verify ability to pay 25-30+ LPA — no funding figures found for Awear AI (smart-glasses software platform, founder Ash Saulsbury); st… | 1 |
 | cannot verify Gate 3 - Kakao Ventures pre-seed amount is undisclosed in all sources found; unknown funding amount treated as failing the M b… | 1 |
 | cannot support target comp: €1.3M seed (Apr 2026, 4Founders Capital), below $2M Gate 3 threshold; no disclosed current revenue/ARR, only a f… | 1 |
+| cannot support target comp: total funding ~00K pre-seed/convertible note (Jan 2024, YC W24), no Series A or later round found despite active… | 1 |
+| cannot support target comp: total funding ~00K (YC pre-seed convertible note + undisclosed Tekedia Capital investment June 2026, amount unco… | 1 |
 | cannot support target comp: total funding ~.33M across 5 rounds (Tracxn/PitchBook), below the M Gate 3 threshold; the .1M ARR figure is a La… | 1 |
 | cannot support target comp: total funding only ~00K (standard YC W26 deal), no seed round found despite investor list (General Catalyst/Nexu… | 1 |
 | cannot support target comp: total funding only 13K (Crunchbase); FY25 revenue ~Rs 1.81 Cr / ~$218K per Tracxn official filings on a ~41-50 p… | 1 |
@@ -2241,7 +2247,7 @@ _Last updated 2026-12-25._
 | geo:bangalore-ai-devtools | Bangalore AI devtools and infrastructure startups | 2026-12-10 | 4 | 25 |
 | geo:bangalore-ai-seed | Bangalore AI startups, seed to Series A, funded in last 12 months | 2026-12-11 | 4 | 37 |
 | geo:europe-non-yc-early | Europe (esp. Luxembourg) AI startups, non-YC-backed, funded by other reputable VCs, early stage | 2026-12-15 | 4 | 41 |
-| geo:india-ai-devtools | India-based AI devtools and infrastructure startups | 2026-12-08 | 4 | 27 |
+| geo:india-ai-devtools | India-based AI devtools and infrastructure startups | 2026-12-25 | 5 | 32 |
 | geo:india-ai-seed | India AI startups, pre-seed to Series A, funded in last 12 months | 2026-12-09 | 4 | 32 |
 | geo:remote-india-ai | AI startups hiring remote-within-India engineers | 2026-12-11 | 4 | 44 |
 | geo:us-non-yc-early | US AI startups, non-YC-backed, funded by other reputable VCs, early stage | 2026-12-16 | 4 | 32 |
