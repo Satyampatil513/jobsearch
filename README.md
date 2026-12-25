@@ -1,10 +1,17 @@
 # Job search pipeline — results
 
-_Last updated 2026-12-24._
+_Last updated 2026-12-25._
 
-**1189** companies seen total — **623** enriched, **566** rejected, **0** still queued.
+**1194** companies seen total — **625** enriched, **569** rejected, **0** still queued.
 
 ## Outreach queue — email these
+
+### Session: 2026-12-25
+
+| Session | Score | Company | Who to contact | Angle |
+|---|---|---|---|---|
+| 2026-12-25 | 82.0 | Asha Health (ashahealth.com) | Gokul Kumarresen, Co-Founder & CTO (engineering-facing) or Akkshay Khoslaa, Co-Founder & CEO - no verifiable email found (public GitHub comm… | 1. Open referencing Asha Health's YC F24 + General Catalyst-backed seed and its active, ongoing Bengaluru engineering-team hiring (Software … |
+| 2026-12-25 | 78.0 | Stimuler (stimuler.com) | Akshay Akash, CEO & co-founder - no verifiable email found (public GitHub commit mining via find_contacts.py returned nothing for stimuler.c… | 1. Open referencing the active, multi-level backend/ML hiring push (Founding Backend Engineer, Senior Backend Engineer, ML Engineer Intern a… |
 
 ### Session: 2026-12-24
 
@@ -715,6 +722,13 @@ _Last updated 2026-12-24._
 | 2026-08-17 | 47.0 | Steps AI (stepsai.co) | Reshmanth Jonnalagadda, Co-Founder. LinkedIn: https://ca.linkedin.com/in/reshmanth-jonnalagadda. No public email found - do not invent one. | 1. Open with: Steps AI ('AI Agents That Sell, Support, and Act') is a bootstrapped, 29-person agentic-AI product company with an open Softwa… |
 
 ## Ranked candidates
+
+### Session: 2026-12-25
+
+| Session | Tier | Score | Company | Domain | Location | Funding | Last round | Headcount | Sector | Risk flags | Careers |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-25 | A | 82.0 | Asha Health | ashahealth.com | New York, NY (company HQ); Bengaluru, Karnataka, India - confirmed active engineering office (multiple live 'AI Agents' engineering roles ex… | $3-4.4M total (sources vary: PitchBook lists $3.5M total / $3M seed; Caplight lists $4.4M total) | $3M seed, 13 Dec 2024 (PitchBook), led by General Catalyst; Caplight separately lists an additional seed-stage round dated ~Oct 2025 with th… | ~6 total employees per PitchBook (small team, within the 5-25 sweet spot) | Applied AI in a vertical | None found - checked explicitly for layoffs, shutdown, down round, founder departure; found none. The confirmed Dec 2024 seed round is now r… | [link](https://jobs.reachcapital.com/companies/asha-health-2; https://www.ycombinator.com/companies/asha-health/jobs) |
+| 2026-12-25 | B | 78.0 | Stimuler | stimuler.com | Bengaluru (HSR Layout), India | $3.75M (pre-Series A) | $3.75M pre-Series A, announced late April/early May 2025, led by Lightspeed and SWC Global, with MVP, Rebright, Force Ventures, GradCapital,… | unknown - multiple concurrent founding/senior-level openings suggest a small, early-stage engineering team | Applied AI in a vertical | None found - checked explicitly for layoffs, shutdown, down round, founder departure; found none. Note: the pre-Series A round is now ~19-20… | [link](https://wellfound.com/company/stimuler-1/jobs) |
 
 ### Session: 2026-12-24
 
@@ -2134,10 +2148,13 @@ _Last updated 2026-12-24._
 | cannot support target comp - $1.5M total raised (Feb/Jun 2024 seed, 20 investors), below the ~$2M bar and no verified revenue figure despite… | 1 |
 | cannot support target comp - $1.2M pre-seed (Kalaari Capital's CXXO), below the ~$2M bar | 1 |
 | cannot support target comp (~Rs 1.5 Cr / ~$180k pre-seed, no revenue evidence) | 1 |
+| cannot support target comp (total raise ~$180-300K since 2021; FY25 revenue of only Rs 81K, down 93.4% YoY from FY24 - severe decline) | 1 |
 | cannot support target comp (total funding ~$950K-$1.4M seed, Aug 2024, below $2M threshold; no revenue evidence found; round also >24mo old) | 1 |
 | cannot support target comp (seed round led by Texas AI Ventures, amount undisclosed; no revenue evidence found) | 1 |
 | cannot support target comp (pre-seed ~M combined with GPU credits/perks, not verifiable cash funding near M; Mumbai/SF, not Bangalore) | 1 |
 | cannot support target comp (no-code AI workflow agents, Gurugram/Bengaluru, 1-10 employees; seed round via Inflection Point Ventures' IdeaSc… | 1 |
+| cannot support target comp (no funding/revenue evidence found despite being described as 'funded' - AP automation software, Bengaluru, found… | 1 |
+| cannot support target comp (no funding evidence found; registered Sept 2025, no public product description or financials located) | 1 |
 | cannot support target comp (identity likely 'Outpost Innovations', SF gen-AI pre-seed with ~$1M total funding per VCBacked; a separate same-… | 1 |
 | cannot support target comp (identity ambiguous between a recruitment-AI co in Utrecht ~$500K funded, and a doc-intelligence co; either way f… | 1 |
 | cannot support target comp (funding/revenue unverifiable — no funding round, investor, or revenue evidence found in any source despite multi… | 1 |
@@ -2220,7 +2237,7 @@ _Last updated 2026-12-24._
 |---|---|---|---|---|
 | board:remoteok-ai | Remote OK — AI startups | 2026-12-24 | 5 | 81 |
 | board:wellfound-remote-ai | Wellfound — remote AI startups | 2026-12-24 | 5 | 80 |
-| geo:bangalore-ai | Bangalore AI startups hiring engineers | 2026-12-08 | 4 | 40 |
+| geo:bangalore-ai | Bangalore AI startups hiring engineers | 2026-12-25 | 5 | 45 |
 | geo:bangalore-ai-devtools | Bangalore AI devtools and infrastructure startups | 2026-12-10 | 4 | 25 |
 | geo:bangalore-ai-seed | Bangalore AI startups, seed to Series A, funded in last 12 months | 2026-12-11 | 4 | 37 |
 | geo:europe-non-yc-early | Europe (esp. Luxembourg) AI startups, non-YC-backed, funded by other reputable VCs, early stage | 2026-12-15 | 4 | 41 |
