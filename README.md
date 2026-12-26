@@ -1,10 +1,22 @@
 # Job search pipeline — results
 
-_Last updated 2026-12-25._
+_Last updated 2026-12-26._
 
-**1199** companies seen total — **628** enriched, **571** rejected, **0** still queued.
+**1216** companies seen total — **637** enriched, **577** rejected, **2** still queued.
 
 ## Outreach queue — email these
+
+### Session: 2026-12-26
+
+| Session | Score | Company | Who to contact | Angle |
+|---|---|---|---|---|
+| 2026-12-26 | 67.0 | Satlyt (satlyt.com) | Rama Afullo, Founder & CEO -- no verifiable email found (find_contacts.py returned no public GitHub-commit hits for satlyt.com); approach vi… | 1. Open with the $8M seed (Oct 2026, non sibi ventures) and the Gemma-3-on-satellite demo -- a concrete, very recent signal (siliconangle.co… |
+| 2026-12-26 | 44.0 | Latitudo 40 (latitudo40.com) | Gaetano Volpe (CEO & founder per an AWS case study) -- no verifiable email found (find_contacts.py returned no GitHub-commit hits for latitu… | 1. Open referencing the ~EUR2.9M Vertis SGR capital increase (2026) and Latitudo 40's 'Agentic Earth Observation' framing (Dealroom). 2. Ask… |
+| 2026-12-26 | 43.0 | Another Earth (anotherearth.ai) | Maya Pindeus, Co-founder -- no verifiable email found (find_contacts.py returned no GitHub-commit hits for anotherearth.ai); search LinkedIn… | 1. Open referencing the EUR3.5M Wake-Up Capital seed (Mar 2026) and Another Earth's generative-AI-for-synthetic-satellite-data pitch. 2. Ask… |
+| 2026-12-26 | 38.0 | LGND AI (lgnd.ai) | Dan Hammer, Co-founder & Chief Product Officer -- no verifiable email found (find_contacts.py returned no GitHub-commit hits for lgnd.ai); s… | 1. Open referencing the $9M Javelin-led seed (Jul 2025) and LGND's 'ChatGPT for Earth' framing (TechCrunch, Jul 10 2025). 2. Ask about backe… |
+| 2026-12-26 | 35.0 | Stellaria (stellaria.ai) | HR@stellaria.ai -- found via a public LinkedIn recruiting repost soliciting applications with portfolios/demos/GitHub links (not verified vi… | 1. Open referencing the $6.8M seed (Aug 2026) and Stellaria's active, multi-role technical hiring push (Forward Deployed AI Engineer, Senior… |
+| 2026-12-26 | 35.0 | Antaris (antaris.space) | Tom Barton, CEO & Co-founder -- no verifiable email found (find_contacts.py returned no GitHub-commit hits for antaris.space); search Linked… | 1. Open referencing the $28M Series A (Apr 2026, WestWave Capital + Lockheed Martin Ventures) and the TrueTwin digital-twin platform. 2. Ask… |
+| 2026-12-26 | 33.0 | SatLeo Labs (satleo.space) | Shravan Bhati, CEO & co-founder -- no verifiable email found (find_contacts.py returned nothing for satleo.space); search LinkedIn for 'Shra… | 1. Open with the $2.2M Unicorn India Ventures seed (reported Nov 2025, inc42.com) and the team's ex-ISRO background -- a direct resonance wi… |
 
 ### Session: 2026-12-25
 
@@ -723,6 +735,20 @@ _Last updated 2026-12-25._
 | 2026-08-17 | 47.0 | Steps AI (stepsai.co) | Reshmanth Jonnalagadda, Co-Founder. LinkedIn: https://ca.linkedin.com/in/reshmanth-jonnalagadda. No public email found - do not invent one. | 1. Open with: Steps AI ('AI Agents That Sell, Support, and Act') is a bootstrapped, 29-person agentic-AI product company with an open Softwa… |
 
 ## Ranked candidates
+
+### Session: 2026-12-26
+
+| Session | Tier | Score | Company | Domain | Location | Funding | Last round | Headcount | Sector | Risk flags | Careers |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-26 | B | 67.0 | Satlyt | satlyt.com | San Francisco Bay Area, US (sources disagree: SF per Antler/Dealroom/BounceWatch, Sunnyvale per Fundz, San Mateo/Alameda per a job posting) | ~$8.3M ($8M seed + $300K Antler pre-seed) | $8M seed led by non sibi ventures, closed Oct 2026 (siliconangle.com/2026/10/01/satellite-software-provider-satlyt-closes-8m-investment) | 2-10 (Antler careers page, BounceWatch '8', StartupList Africa '2-10') | AI-native infrastructure / devtools | None found. Looked specifically for layoffs/down-round/founder-departure signals -- found none; company reads as a small, recently-funded, g… | unknown (job found via career.com aggregator, not company's own site) |
+| 2026-12-26 | C | 44.0 | Latitudo 40 | latitudo40.com | Naples, Italy | ~EUR2.9M-$3.3M across a 2026 capital increase (sources vary: a LinkedIn post cites EUR2.9M; SpaceNexus records a $3.3M equity round from Ver… | EUR2.9M capital increase / $3.3M equity round from Vertis SGR, dated ~Sep 30 2026 per SpaceNexus | Conflicting: Latka ~20 (2026), Techstars '11-50', SpaceBandits '1-10', AI4Europe 'grown to over 10' | space software / geospatial AI | None found -- looked for layoffs/down-round/founder-departure signals specifically, found none. Funding round is recent (within the last ~3 … | unknown -- latitudo40.com itself was not directly retrieved in search results |
+| 2026-12-26 | C | 43.0 | Another Earth | anotherearth.ai | Vienna, Austria | EUR3.5M (one outlet reports the same round as $4M) | EUR3.5M, led by Wake-Up Capital, reported Mar 2026 (tech.eu/2026/03/11/another-earth-secures-eur35m-to-scale-ai-data-and-simulation-platform… | unknown -- no figure found, but company is only ~2-3 years old and described as a small team | applied AI in a vertical | None found -- looked specifically for layoffs/down-round/founder-departure signals, found none. Only one funding event identified, dated wit… | unknown |
+| 2026-12-26 | C | 38.0 | LGND AI | lgnd.ai | New York, US | $9M seed | $9M seed led by Javelin Venture Partners, announced Jul 10 2025 (siliconangle.com/2025/07/11/lgnd-raises-9m-help-ai-models-analyze-geospatia… | ~30 (unverified third-party estimate, not company-reported) | AI-native infrastructure | None found -- looked for layoffs/down-round/founder-departure signals specifically and found none; only one funding event on record, ~17 mon… | unknown |
+| 2026-12-26 | C | 35.0 | Stellaria | stellaria.ai | UAE (Abu Dhabi) | $6.8M (AED25M) seed | AED25M (~$6.8M) seed from angel investors, reported Aug 2026 at a $114.4M valuation (zawya.com, wamda.com, pulse2.com all corroborate the am… | unknown -- no figure found | space software / geospatial AI | None found re: company health -- funding and hiring signals both point up, no layoff/founder-exit signals surfaced. Separately noted as a fi… | unknown -- roles found via thehub.io, qureos.com and talentmate.com aggregators, not stellaria.ai directly |
+| 2026-12-26 | C | 35.0 | Antaris | antaris.space | Los Altos, California, US | ~$32M+ ($28M Series A + $4.2M seed) | $28M Series A led by WestWave Capital, with Lockheed Martin Ventures participating, announced early April 2026 (satnews.com/2026/04/02/antar… | Conflicting: ZoomInfo/TheOrg '11-50', Dealroom '38', StartupHub '~33'; Antaris's own job board shows '1-10' (likely stale) | space software / geospatial AI | None found -- looked specifically for layoffs/down-round/founder-departure signals, found none. Funding round is recent (within ~9 months of… | [link](https://jobs.spacetalent.org/companies/antaris) |
+| 2026-12-26 | C | 33.0 | SatLeo Labs | satleo.space | Ahmedabad, India | $5.5M total (per Entrepreneur India/Inc42) | $2.2M seed led by Unicorn India Ventures, reported Nov 2025 (inc42.com/buzz/satleo-labs-raises-2-2-mn-to-advance-thermal-satellite-intellige… | ~25-30 (YourStory Nov 2025 says 25; Inc42/Indian Television say grew 8 to 30) | space software / geospatial AI | Conflicting/unverifiable launch-date claims for its TAPAS-1 mission across sources (YourStory says targeted Feb 2026, Space.com caption says… | unknown |
+| 2026-12-26 | C | 26.0 | LiveEO | liveeo.com | Berlin, Germany | ~EUR51.6M per its own release (sources conflict: Welcome to the Jungle lists $71M, Dealroom a less-reliable $100-500M range) | EUR25M Series B led by NordicNinja and DeepTech & Climate Fonds, announced Jun 25 2024 (tech.eu/2024/06/25/liveeo-secures-25m-to-analyse-cli… | ~130 at time of 2024 Series B coverage; more recent estimates range 101-200 (Welcome to the Jungle) to 163 (Dealroom) | applied AI in a vertical | None found re: health -- revenue reported tripling since 2021 Series A, funding trend is upward (Series A -> EUR19M -> EUR25M Series B), no … | [link](https://app.welcometothejungle.com/companies/LiveEO) |
+| 2026-12-26 | C | 22.0 | Quindar | quindar.io | Denver, Colorado, US (new classified facility also in Denver metro) | ~$26.5M (seed + 2024 seed extension + $18M Series A) | $18M Series A led by Washington Harbour, announced Nov 2025, for a classified ops center (washingtontechnology.com/companies/2025/11/quindar… | Conflicting: YC profile ~41, a later YC job listing ~57, Endeavor Colorado '30-100', Dealroom 'under 100, 45% YoY growth' -- treat as ~40-55 | space software | None found re: company health -- funding is recent and growing (seed -> extension -> Series A), no layoff or founder-exit signals surfaced. … | [link](https://www.ycombinator.com/companies/quindar/jobs) |
 
 ### Session: 2026-12-25
 
@@ -1782,7 +1808,10 @@ _Last updated 2026-12-25._
 | not an AI-native software company — RCS/SMS/MMS messaging API and SDK infrastructure, no AI/ML core to the product — Gate 1 permanent exclus… | 1 |
 | not an AI-native software company — GrowthX is a membership community/accelerator (growthx.club) and a related AI-enabled content-marketing … | 1 |
 | not an AI-native software company — AnyoneAI is an ML/AI bootcamp and job-placement service for LatAm developers (pay-after-you-get-a-job mo… | 1 |
+| not an AI-native software company -- geospatial surveying/services firm (CORS network installs for Survey of India, Esri-partnered GIS porta… | 1 |
+| not an AI-native software company -- core product is an ultra-secure classified project-management/collaboration platform for defense progra… | 1 |
 | not an AI-native software company -- builds/operates AI-native law firms; product is legal services (replacing the billable hour), not softw… | 1 |
+| not an AI-native software company -- OurSky merged with telescope maker PlaneWave Instruments in Feb 2025 to form Observable Space, explicit… | 1 |
 | not an AI-native software company -- IP enforcement legal services business (per-campaign pricing, NDA audits, counsel-supervised filings), … | 1 |
 | not an AI-native software company -- AI-native immigration law firm; product sold is legal services, not software (Gate 1) | 1 |
 | not an AI-native software company - unified data/observability compression platform, no AI/ML core to the product | 1 |
@@ -2085,12 +2114,15 @@ _Last updated 2026-12-25._
 | cannot support target comp / stale funding (most recent substantive round ~2021-22 ($825K seed), ~$1.2M total across 7 rounds per CB Insight… | 1 |
 | cannot support target comp -- ~.8-1.85M seed (Rs 15.5 Cr, led by Utsav Somani, Jul 2025), under the ~$2M Gate 3 threshold, with no revenue e… | 1 |
 | cannot support target comp -- total verifiable equity funding is ~EUR1.5M / ~$1.6M seed (Dec 2022, led by Elaia with Bessemer participating)… | 1 |
+| cannot support target comp -- total funding across its 2023 (~INR7cr) and Feb 2026 bridge (INR4.5cr) rounds is roughly $1.3-1.4M, below the … | 1 |
+| cannot support target comp -- only disclosed funding is a $1.7M pre-seed from Aug 2023 (now stale, >24mo old), team is ~7 people per PitchBo… | 1 |
 | cannot support target comp -- only 00K YC funding (Sep 2025), no revenue evidence | 1 |
 | cannot support target comp -- only 00K YC accelerator funding disclosed (Jan 2026), no revenue evidence | 1 |
 | cannot support target comp -- no funding beyond standard YC F25 deal found; revenue figure (~684K) only from an unverified third-party estim… | 1 |
 | cannot support target comp -- no funding amount disclosed beyond YC backing, no revenue evidence | 1 |
 | cannot support target comp -- funding reports conflict and most reliable trackers (VCBacked, StartupHub) show only ~$500K total raised at pr… | 1 |
 | cannot support target comp -- YC F26 batch, 2 employees, no funding beyond standard YC deal found, no revenue evidence | 1 |
+| cannot support target comp -- CB Insights lists $1.5M total raised at pre-seed stage, below the ~$2M Gate 3 threshold, no revenue evidence f… | 1 |
 | cannot support target comp -- .3M pre-seed (most consistent figure across sources), below the M threshold, no revenue evidence | 1 |
 | cannot support target comp - ~Rs 8 Cr (~$0.9M) seed, sub-$1M threshold, no verifiable revenue beyond a self-reported customer count | 1 |
 | cannot support target comp - ~Rs 2.35 Cr (~$250-280K) seed, far below threshold, no revenue evidence found | 1 |
@@ -2270,4 +2302,4 @@ _Last updated 2026-12-25._
 | vertical:healthtech-ai | Applied AI — healthtech | 2026-12-22 | 4 | 62 |
 | vertical:legal-ai | Applied AI — legal and compliance | 2026-12-23 | 4 | 65 |
 | vertical:sales-support-ai | Applied AI — sales and support | 2026-12-23 | 4 | 51 |
-| vertical:space-deeptech | Space and deep tech with software/AI core (CanSat + ISRO hook) | 2026-12-08 | 3 | 23 |
+| vertical:space-deeptech | Space and deep tech with software/AI core (CanSat + ISRO hook) | 2026-12-26 | 4 | 40 |
