@@ -2,7 +2,7 @@
 
 _Last updated 2026-12-26._
 
-**1216** companies seen total — **637** enriched, **577** rejected, **2** still queued.
+**1230** companies seen total — **641** enriched, **589** rejected, **0** still queued.
 
 ## Outreach queue — email these
 
@@ -10,6 +10,9 @@ _Last updated 2026-12-26._
 
 | Session | Score | Company | Who to contact | Angle |
 |---|---|---|---|---|
+| 2026-12-26 | 76.0 | GameRamp (gameramp.gg) | Vivek Ramachandran, Co-founder & CEO — LinkedIn (search 'Vivek Ramachandran GameRamp'); no public email found | 1) Open with the BITKRAFT-led $5.4M pre-seed and the explicit plan to expand engineering/applied-AI headcount in the Bangalore R&D hub. 2) A… |
+| 2026-12-26 | 74.0 | Humanize (humanizetech.ai) (humanizetech.ai) | Raja Roy, Co-founder & CTO — LinkedIn (search 'Raja Roy humanizetech.ai CTO'); no public email found | 1) Open with the IAN Alpha Fund-led ₹25 Cr seed announced Dec 16, 2026 — days-old news, first institutional round. 2) Ask specifically about… |
+| 2026-12-26 | 69.0 | MeshDefend (meshdefend.com) | Tejas Pandit, Co-founder & CEO — LinkedIn (search 'Tejas Pandit MeshDefend'); no public email found | 1) Open with the Kalaari Capital-led $2.3M pre-seed (Nov 2025) and the live Founding Engineering Manager (Bengaluru) posting as the hiring s… |
 | 2026-12-26 | 67.0 | Satlyt (satlyt.com) | Rama Afullo, Founder & CEO -- no verifiable email found (find_contacts.py returned no public GitHub-commit hits for satlyt.com); approach vi… | 1. Open with the $8M seed (Oct 2026, non sibi ventures) and the Gemma-3-on-satellite demo -- a concrete, very recent signal (siliconangle.co… |
 | 2026-12-26 | 44.0 | Latitudo 40 (latitudo40.com) | Gaetano Volpe (CEO & founder per an AWS case study) -- no verifiable email found (find_contacts.py returned no GitHub-commit hits for latitu… | 1. Open referencing the ~EUR2.9M Vertis SGR capital increase (2026) and Latitudo 40's 'Agentic Earth Observation' framing (Dealroom). 2. Ask… |
 | 2026-12-26 | 43.0 | Another Earth (anotherearth.ai) | Maya Pindeus, Co-founder -- no verifiable email found (find_contacts.py returned no GitHub-commit hits for anotherearth.ai); search LinkedIn… | 1. Open referencing the EUR3.5M Wake-Up Capital seed (Mar 2026) and Another Earth's generative-AI-for-synthetic-satellite-data pitch. 2. Ask… |
@@ -740,6 +743,9 @@ _Last updated 2026-12-26._
 
 | Session | Tier | Score | Company | Domain | Location | Funding | Last round | Headcount | Sector | Risk flags | Careers |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-26 | B | 76.0 | GameRamp | gameramp.gg | San Francisco (HQ) with a Bangalore R&D hub | $5.4M | pre-seed, led by BITKRAFT Ventures with South Park Commons, Mixi, DeVC and angels participating, reported Aug 5 2025 (yourstory.com/2025/08/… | unknown exact count | AI-first SaaS / B2B | none found (searched explicitly); funding round is aging toward 2 years with no confirmed follow-on yet — worth checking status before outre… | unknown |
+| 2026-12-26 | B | 74.0 | Humanize (humanizetech.ai) | humanizetech.ai | Noida and Bengaluru, India | INR 25 Cr (~$2.71M) | seed, led by IAN Alpha Fund (IAN Group, via IAN Alpha Fund and IAN Angel Fund), reported Dec 16 2026 — company's first institutional round (… | unknown | AI-first SaaS / B2B | none found — funding is brand new (days old), too recent for negative signals to have surfaced; will need re-verification on next pass | unknown |
+| 2026-12-26 | B | 69.0 | MeshDefend | meshdefend.com | Bengaluru, India | $2.3M (INR 20.4 Cr) | pre-seed, led by Kalaari Capital with Kettleborough VC, reported Nov 2025 (entrackr.com/snippets/meshdefend-raises-23-mn-in-pre-seed-round-l… | unknown exact count; founding-stage team actively hiring a Founding Engineering Manager in Bengaluru (foundit.in/job/founding-engineering-ma… | AI-native infrastructure and devtools | none found (searched explicitly for layoffs/shutdown/founder departures — no negative signal surfaced) | unknown (no official site surfaced in search; job posting via foundit.in) |
 | 2026-12-26 | B | 67.0 | Satlyt | satlyt.com | San Francisco Bay Area, US (sources disagree: SF per Antler/Dealroom/BounceWatch, Sunnyvale per Fundz, San Mateo/Alameda per a job posting) | ~$8.3M ($8M seed + $300K Antler pre-seed) | $8M seed led by non sibi ventures, closed Oct 2026 (siliconangle.com/2026/10/01/satellite-software-provider-satlyt-closes-8m-investment) | 2-10 (Antler careers page, BounceWatch '8', StartupList Africa '2-10') | AI-native infrastructure / devtools | None found. Looked specifically for layoffs/down-round/founder-departure signals -- found none; company reads as a small, recently-funded, g… | unknown (job found via career.com aggregator, not company's own site) |
 | 2026-12-26 | C | 44.0 | Latitudo 40 | latitudo40.com | Naples, Italy | ~EUR2.9M-$3.3M across a 2026 capital increase (sources vary: a LinkedIn post cites EUR2.9M; SpaceNexus records a $3.3M equity round from Ver… | EUR2.9M capital increase / $3.3M equity round from Vertis SGR, dated ~Sep 30 2026 per SpaceNexus | Conflicting: Latka ~20 (2026), Techstars '11-50', SpaceBandits '1-10', AI4Europe 'grown to over 10' | space software / geospatial AI | None found -- looked for layoffs/down-round/founder-departure signals specifically, found none. Funding round is recent (within the last ~3 … | unknown -- latitudo40.com itself was not directly retrieved in search results |
 | 2026-12-26 | C | 43.0 | Another Earth | anotherearth.ai | Vienna, Austria | EUR3.5M (one outlet reports the same round as $4M) | EUR3.5M, led by Wake-Up Capital, reported Mar 2026 (tech.eu/2026/03/11/another-earth-secures-eur35m-to-scale-ai-data-and-simulation-platform… | unknown -- no figure found, but company is only ~2-3 years old and described as a small team | applied AI in a vertical | None found -- looked specifically for layoffs/down-round/founder-departure signals, found none. Only one funding event identified, dated wit… | unknown |
@@ -747,6 +753,7 @@ _Last updated 2026-12-26._
 | 2026-12-26 | C | 35.0 | Stellaria | stellaria.ai | UAE (Abu Dhabi) | $6.8M (AED25M) seed | AED25M (~$6.8M) seed from angel investors, reported Aug 2026 at a $114.4M valuation (zawya.com, wamda.com, pulse2.com all corroborate the am… | unknown -- no figure found | space software / geospatial AI | None found re: company health -- funding and hiring signals both point up, no layoff/founder-exit signals surfaced. Separately noted as a fi… | unknown -- roles found via thehub.io, qureos.com and talentmate.com aggregators, not stellaria.ai directly |
 | 2026-12-26 | C | 35.0 | Antaris | antaris.space | Los Altos, California, US | ~$32M+ ($28M Series A + $4.2M seed) | $28M Series A led by WestWave Capital, with Lockheed Martin Ventures participating, announced early April 2026 (satnews.com/2026/04/02/antar… | Conflicting: ZoomInfo/TheOrg '11-50', Dealroom '38', StartupHub '~33'; Antaris's own job board shows '1-10' (likely stale) | space software / geospatial AI | None found -- looked specifically for layoffs/down-round/founder-departure signals, found none. Funding round is recent (within ~9 months of… | [link](https://jobs.spacetalent.org/companies/antaris) |
 | 2026-12-26 | C | 33.0 | SatLeo Labs | satleo.space | Ahmedabad, India | $5.5M total (per Entrepreneur India/Inc42) | $2.2M seed led by Unicorn India Ventures, reported Nov 2025 (inc42.com/buzz/satleo-labs-raises-2-2-mn-to-advance-thermal-satellite-intellige… | ~25-30 (YourStory Nov 2025 says 25; Inc42/Indian Television say grew 8 to 30) | space software / geospatial AI | Conflicting/unverifiable launch-date claims for its TAPAS-1 mission across sources (YourStory says targeted Feb 2026, Space.com caption says… | unknown |
+| 2026-12-26 | C | 28.0 | Shamrock AI | shamrockai.com | Shillong, Meghalaya, India, with offices in Hyderabad and San Francisco | $5M | seed, led by Endiya Partners with Capria Ventures participating, reported Oct 14-16 2026 (inc42.com/buzz/shamrock-ai-bags-5-mn-to-help-enter… | unknown; company states a target of 70-80% of staff based in India by end-2027 but gives no current count | AI-native infrastructure and devtools | none found (searched explicitly; no company-specific negative signal surfaced) | unknown |
 | 2026-12-26 | C | 26.0 | LiveEO | liveeo.com | Berlin, Germany | ~EUR51.6M per its own release (sources conflict: Welcome to the Jungle lists $71M, Dealroom a less-reliable $100-500M range) | EUR25M Series B led by NordicNinja and DeepTech & Climate Fonds, announced Jun 25 2024 (tech.eu/2024/06/25/liveeo-secures-25m-to-analyse-cli… | ~130 at time of 2024 Series B coverage; more recent estimates range 101-200 (Welcome to the Jungle) to 163 (Dealroom) | applied AI in a vertical | None found re: health -- revenue reported tripling since 2021 Series A, funding trend is upward (Series A -> EUR19M -> EUR25M Series B), no … | [link](https://app.welcometothejungle.com/companies/LiveEO) |
 | 2026-12-26 | C | 22.0 | Quindar | quindar.io | Denver, Colorado, US (new classified facility also in Denver metro) | ~$26.5M (seed + 2024 seed extension + $18M Series A) | $18M Series A led by Washington Harbour, announced Nov 2025, for a classified ops center (washingtontechnology.com/companies/2025/11/quindar… | Conflicting: YC profile ~41, a later YC job listing ~57, Endeavor Colorado '30-100', Dealroom 'under 100, 45% YoY growth' -- treat as ~40-55 | space software | None found re: company health -- funding is recent and growing (seed -> extension -> Series A), no layoff or founder-exit signals surfaced. … | [link](https://www.ycombinator.com/companies/quindar/jobs) |
 
@@ -1697,6 +1704,7 @@ _Last updated 2026-12-26._
 | wrong domain: this candidate's real site is marble-imaging.de (Bremen Earth-observation startup); re-enqueuing under the correct domain | 1 |
 | wrong domain — company's real site/primary source (seed announcement blog) is at interloom.com, which is already a known/recorded company in… | 1 |
 | wrong domain — actual company website is shamrockus.ai, not shamrock.ai; re-enqueued under correct domain | 1 |
+| wrong domain — actual company is humanizetech.ai (ex-Tech Mahindra execs' agentic AI venture); correct domain enqueued and researched separa… | 1 |
 | wrong domain - the Mumbai lend-tech company (ex-Kissht founders, $12.5M Series A led by Norwest) actually operates at getrezolv.com, not rez… | 1 |
 | wrong domain - actual company (Niteshift, ex-Datadog founders) is already tracked correctly under niteshift.dev (status=enriched, Tier C, sc… | 1 |
 | web3/crypto-only (DeFi lending protocol on Ethereum), not an AI-native software company — hard exclusion | 1 |
@@ -1745,7 +1753,9 @@ _Last updated 2026-12-26._
 | not an AI-native software product (kids audio storytelling/podcasting platform); funding is grant/impact-fund backed (Allia Impact Fund, Inn… | 1 |
 | not an AI-native software company: wearable hardware (smart rings), physical product core, Gate 1 permanent | 1 |
 | not an AI-native software company: spiritual-tech marketplace (puja booking, prasad delivery, live darshan) — no AI/ML core to the product, … | 1 |
+| not an AI-native software company: self-serve lending/LOS infrastructure for NBFCs and banks; 'AI-native' is a marketing label, no AI/ML dec… | 1 |
 | not an AI-native software company: satellite/spacecraft hardware, avionics-as-a-service and ISR satellite constellation manufacturer, Gate 1… | 1 |
+| not an AI-native software company: satellite hardware/sensors (DataDOT, pico-satellite), permanent Gate 1 exclusion | 1 |
 | not an AI-native software company: robotics-first physical AI for industrial robot arms (computer vision + force feedback hardware integrati… | 1 |
 | not an AI-native software company: reusable launch vehicle / rocket engine manufacturer | 1 |
 | not an AI-native software company: quick-commerce/dark-store delivery platform for building materials (plywood, paint, electricals) to contr… | 1 |
@@ -1755,6 +1765,7 @@ _Last updated 2026-12-26._
 | not an AI-native software company: physical outpatient gastro/liver clinic chain, product is clinical care delivery not software | 1 |
 | not an AI-native software company: physical neurotech wearable headset (tDCS device), hardware core product | 1 |
 | not an AI-native software company: payments infrastructure / Merchant-of-Record platform; AI/ML used only for fraud detection as a feature, … | 1 |
+| not an AI-native software company: no-code lending-as-a-service / Loan Origination System; AI (underwriting scorecards) is one bolted-on fea… | 1 |
 | not an AI-native software company: multi-dimensional indexing/query optimization for data lakehouses (Delta Lake/Iceberg/Hudi) — a database/… | 1 |
 | not an AI-native software company: it is a licensed, practicing law firm selling attorney-delivered legal services (flat-fee contract review… | 1 |
 | not an AI-native software company: human-assisted concierge/task-fulfillment service (WhatsApp+app booking laundry, paperwork, errands via t… | 1 |
@@ -2001,6 +2012,7 @@ _Last updated 2026-12-26._
 | cannot verify ability to pay 25-30+ LPA — no funding figures found for Awear AI (smart-glasses software platform, founder Ash Saulsbury); st… | 1 |
 | cannot verify Gate 3 - Kakao Ventures pre-seed amount is undisclosed in all sources found; unknown funding amount treated as failing the M b… | 1 |
 | cannot support target comp: €1.3M seed (Apr 2026, 4Founders Capital), below $2M Gate 3 threshold; no disclosed current revenue/ARR, only a f… | 1 |
+| cannot support target comp: ~Rs 2.15 Cr (~50K) total raised (AJVC pre-seed + F&F), below M; a single aggregator's 70K bootstrapped-revenue c… | 1 |
 | cannot support target comp: total funding ~00K pre-seed/convertible note (Jan 2024, YC W24), no Series A or later round found despite active… | 1 |
 | cannot support target comp: total funding ~00K (YC pre-seed convertible note + undisclosed Tekedia Capital investment June 2026, amount unco… | 1 |
 | cannot support target comp: total funding ~.33M across 5 rounds (Tracxn/PitchBook), below the M Gate 3 threshold; the .1M ARR figure is a La… | 1 |
@@ -2019,6 +2031,7 @@ _Last updated 2026-12-26._
 | cannot support target comp: pre-seed only, Rs 2.5 Cr (~$290K) raised July 2026 led by AJVC (per entrackr.com/snippets/alchemic-raises-rs-25-… | 1 |
 | cannot support target comp: pre-seed only ~INR 96 lakh (~$115k) led by Inflection Point Ventures, well under $2M Gate 3 threshold, no revenu… | 1 |
 | cannot support target comp: pre-seed $793K (Rs 7.5 Cr, June 23 2026) is below the $2M bar; company also claims via an unverified LinkedIn po… | 1 |
+| cannot support target comp: pre-funding/unfunded (founded Aug 2026, Dealroom lists as pre-revenue, no round reported), no revenue evidence | 1 |
 | cannot support target comp: only ~25-235K raised (pre-seed), well under $2M threshold. Latka's cited $1.2M revenue is an unverified 'estimat… | 1 |
 | cannot support target comp: only ~$500K convertible note (Apr 2024), no revenue evidence; also unclear product pivot (semantic search analyt… | 1 |
 | cannot support target comp: only ~$380K (EUR 350K) seed raised (Jan 2025), no revenue evidence found | 1 |
@@ -2049,6 +2062,7 @@ _Last updated 2026-12-26._
 | cannot support target comp: no disclosed funding beyond YC W26 standard deal | 1 |
 | cannot support target comp: funding undisclosed (Tracxn shows 1 institutional investor but no amount found), no revenue evidence found despi… | 1 |
 | cannot support target comp: funding amount unverifiable across Crunchbase/PitchBook/Zoominfo/OpenPR — only investor names (WTIA Startup Prog… | 1 |
+| cannot support target comp: funding amount undisclosed/unverifiable, only confirmed backer is Entrepreneur First (typically sub-00k), no rev… | 1 |
 | cannot support target comp: funding amount disputed across sources (one report says undisclosed pre-seed, Signalbase cites only $100K pre-se… | 1 |
 | cannot support target comp: explicitly reported as unfunded/no funding raised as of Sep 2026 despite repeat founders and 8-person team | 1 |
 | cannot support target comp: confirmed $250K pre-seed from Entrepreneurs First (LinkedIn post by co-founder Shubham Palriwala), well under th… | 1 |
@@ -2057,6 +2071,7 @@ _Last updated 2026-12-26._
 | cannot support target comp: bootstrapped, no institutional funding found, team described as 400+ support staff not engineering, no revenue e… | 1 |
 | cannot support target comp: SF-based, no funding rounds found beyond possible standard YC deal, well under $2M gate | 1 |
 | cannot support target comp: Raven (YC S22, Bengaluru, AI assistants for manufacturing) has raised only $1.4M total, last round Sept 2022 (~4… | 1 |
+| cannot support target comp: M seed (Feb 2026, led by angel Bhavesh Gupta), below M threshold, no revenue evidence | 1 |
 | cannot support target comp: EUR1M pre-seed (~$1.08M), under the $2M funding bar, and no verifiable revenue found beyond marketing copy ('pay… | 1 |
 | cannot support target comp: EUR1.5M pre-seed (~$1.6M), sub-$2M threshold, no revenue evidence found | 1 |
 | cannot support target comp: Clara AI care-agent for hospitals, founded 2025, 7 employees, but no funding amount or revenue evidence found an… | 1 |
@@ -2065,10 +2080,13 @@ _Last updated 2026-12-26._
 | cannot support target comp: AI-native ecommerce platform, only $500k pre-seed (June 2026), sub-$1M with no revenue evidence — fails Gate 3 | 1 |
 | cannot support target comp: AI pitch-deck/due-diligence tool published under 'Pulse AI Studio' on Product Hunt, no funding or revenue eviden… | 1 |
 | cannot support target comp: AI dev-API stack (Singapore), total raised ~$1.5-2.2M across sources, below the ~$2M threshold with no revenue e… | 1 |
+| cannot support target comp: 50K pre-seed at M valuation (Sept 2025, Kolkata), far below M threshold, no revenue evidence | 1 |
 | cannot support target comp: 31K seed round (Tracxn, round dated 2026-05-06) led by B2V Ventures/MGA Ventures/Mbrd Investment, 3 employees, n… | 1 |
 | cannot support target comp: 00K pre-seed (Oct 2026), no revenue evidence, below M funding bar | 1 |
 | cannot support target comp: 00K pre-seed (Lumikai-led, Sept 2026), sub-$1M threshold per Gate 3, pre-launch with no revenue evidence | 1 |
+| cannot support target comp: .5M seed (Lumikai, Mar 2026) plus an undisclosed earlier pre-seed; disclosed total is below the M bar and the un… | 1 |
 | cannot support target comp: .4M seed (Mar 2026), below the ~M funding threshold, no verifiable revenue evidence (30k app downloads is tracti… | 1 |
+| cannot support target comp: .2M pre-seed (Oct 2026, Vesper Alpha/Marlboro Lane), below M threshold, no revenue evidence | 1 |
 | cannot support target comp: .2M pre-seed (Kalaari, Nov 2025), no revenue evidence, below M bar | 1 |
 | cannot support target comp: $500K pre-seed (July 2026, Venture Catalysts angel network), no revenue evidence found | 1 |
 | cannot support target comp — ~€1M total funding (mostly grants: Invitalia, GCM Group, Padda Health, 28Digital), no verifiable revenue figure… | 1 |
@@ -2226,6 +2244,7 @@ _Last updated 2026-12-26._
 | already in pipeline — duplicate domain for the same company as engram.org (Dan Biderman / Sabri Eyuboglu's Engram, $98M raise); recorded und… | 1 |
 | already in pipeline / dead - acquired and absorbed by Meta (announced July 2025 per Bloomberg/TechCrunch), entire team folded into Meta's AI… | 1 |
 | already in pipeline (already-contacted exclusion list) | 1 |
+| already a services/consulting firm hard exclusion: pod-based consulting, architecture and implementation delivery model, not a software prod… | 1 |
 | acquisition-absorption: Kovr.AI acquired by Fortreum (PE/Gryphon-backed) on 2026-04-13, no longer an independent 5-40p AI-native startup - a… | 1 |
 | acquired by Invoca (May 28, 2025) — acquisition-and-absorbed | 1 |
 | acquired by Apple Jan 2025, company discontinuing operations | 1 |
@@ -2280,7 +2299,7 @@ _Last updated 2026-12-26._
 | geo:bangalore-ai-seed | Bangalore AI startups, seed to Series A, funded in last 12 months | 2026-12-11 | 4 | 37 |
 | geo:europe-non-yc-early | Europe (esp. Luxembourg) AI startups, non-YC-backed, funded by other reputable VCs, early stage | 2026-12-15 | 4 | 41 |
 | geo:india-ai-devtools | India-based AI devtools and infrastructure startups | 2026-12-25 | 5 | 32 |
-| geo:india-ai-seed | India AI startups, pre-seed to Series A, funded in last 12 months | 2026-12-09 | 4 | 32 |
+| geo:india-ai-seed | India AI startups, pre-seed to Series A, funded in last 12 months | 2026-12-26 | 5 | 46 |
 | geo:remote-india-ai | AI startups hiring remote-within-India engineers | 2026-12-11 | 4 | 44 |
 | geo:us-non-yc-early | US AI startups, non-YC-backed, funded by other reputable VCs, early stage | 2026-12-16 | 4 | 32 |
 | investor:accel-seed | Accel seed-stage AI cheques | 2026-12-09 | 4 | 34 |
