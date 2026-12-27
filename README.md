@@ -1,10 +1,18 @@
 # Job search pipeline — results
 
-_Last updated 2026-12-26._
+_Last updated 2026-12-27._
 
-**1230** companies seen total — **641** enriched, **589** rejected, **0** still queued.
+**1237** companies seen total — **645** enriched, **592** rejected, **0** still queued.
 
 ## Outreach queue — email these
+
+### Session: 2026-12-27
+
+| Session | Score | Company | Who to contact | Angle |
+|---|---|---|---|---|
+| 2026-12-27 | 77.0 | Zoca (zoca.ai) | Ashish Verma, Co-Founder & CEO - no verifiable email found (find_contacts.py returned no public GitHub presence for zoca.ai); no confirmed L… | 1. Open with the Accel-led $6M seed and the Bengaluru-anchored 54-person team scaling to serve the US local-services market - a concrete, re… |
+| 2026-12-27 | 68.0 | Oolka (oolka.in) | Utkrishta Kumar, Founder & CEO - no verifiable email found (find_contacts.py returned no public GitHub presence for oolka.in); no confirmed … | 1. Open with the $45M Series B (Dec 10, 2026, led by Bessemer) and the 6M-to-15M user growth story - both are two weeks old, extremely fresh… |
+| 2026-12-27 | 45.0 | Earendil (earendil.com) | Armin Ronacher, Co-Founder - no verifiable email found (find_contacts.py returned no public GitHub org presence for earendil.com specificall… | 1. Open with the $25M seed and Pi Roam's public-alpha launch, both from December 21, 2026 - genuinely fresh, no one else has had more than a… |
 
 ### Session: 2026-12-26
 
@@ -738,6 +746,15 @@ _Last updated 2026-12-26._
 | 2026-08-17 | 47.0 | Steps AI (stepsai.co) | Reshmanth Jonnalagadda, Co-Founder. LinkedIn: https://ca.linkedin.com/in/reshmanth-jonnalagadda. No public email found - do not invent one. | 1. Open with: Steps AI ('AI Agents That Sell, Support, and Act') is a bootstrapped, 29-person agentic-AI product company with an open Softwa… |
 
 ## Ranked candidates
+
+### Session: 2026-12-27
+
+| Session | Tier | Score | Company | Domain | Location | Funding | Last round | Headcount | Sector | Risk flags | Careers |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-27 | B | 77.0 | Zoca | zoca.ai | Formally a US-market-facing company (product targets US local-service businesses), but the operating/engineering team is anchored in Bengalu… | $6M | $6M seed led by Accel, with GTMfund, Elevation Capital, and Better Capital participating. Announcement dated ~2025-05-27 (TheAIInsider/Accel… | Conflicting figures: Indian Startup News states the company's operational team is anchored in Bengaluru with 54 employees (as of its most re… | AI-first SaaS / B2B | None found. Searched explicitly for layoffs/shutdown/down-round/founder-departure signals for Zoca - no negative coverage surfaced in this s… | unknown - no official Zoca careers page found; postings surfaced via foundit.in, standout.work, jooble, qureos aggregators, legal entity nam… |
+| 2026-12-27 | B | 68.0 | Oolka | oolka.in | Bengaluru, India | ~$66M total disclosed (per fourweekmba/inc42 aggregate) | $45M Series B led by Bessemer Venture Partners, announced 2026-12-10 (YourStory, Entrackr, Inc42) - 17 days before this run, not stale. Prec… | ~101 employees (Inc42, as of Series B coverage) - up from smaller teams at seed stage; above the 5-25 sweet spot | AI-first fintech | None found. Searched explicitly for layoffs/down-round/founder-departure/shutdown signals for 'Oolka' - no negative coverage surfaced. Fundi… | unknown - direct careers page not found; postings surfaced via jobs.weekday.works, jobs.clanx.ai, startup.jobs aggregators |
+| 2026-12-27 | C | 45.0 | Earendil | earendil.com | Vienna, Austria | $25M | $25M seed led by Union Square Ventures, Accel, and Balderton Capital, with angel participation (including Peter Steinberger, creator of Open… | unknown - not found in this session; company states the raise will fund hiring, implying the team is still small post-seed | AI-native infrastructure and devtools | None found. Searched explicitly for layoffs/down-round/founder-departure/shutdown signals for Earendil - no negative coverage exists yet (co… | unknown - likely earendil.com/careers or similar, not confirmed in this session |
+| 2026-12-27 | C | 34.0 | Nuance Labs | nuancelabs.ai | Seattle, WA, USA | ~$60-67M total (sources conflict: fourweekmba cites $46.7M on a Form D plus a $50M Series A figure quoted elsewhere; Upstarts cites an earli… | $50M Series A led by Lightspeed Venture Partners, with Accel and South Park Commons returning and NVIDIA and Define Ventures joining as new … | ~10-11 people per TrueUp (6 open job postings listed) - within the 5-25 sweet spot | AI-native infrastructure and devtools | None found. TrueUp profile explicitly states 'No known layoffs.' Searched explicitly for layoffs/down-round/founder-departure signals - no n… | nuancelabs.ai/careers (per a third-party job listing reference) - not independently verified by direct fetch in this session |
 
 ### Session: 2026-12-26
 
@@ -2258,6 +2275,8 @@ _Last updated 2026-12-26._
 | acquired and absorbed -- Harvey acquired Guardrails AI, announced Sept 9, 2026 (harvey.ai/blog/guardrails-ai-joins-harvey); co-founders Shre… | 1 |
 | acquired and absorbed (Palo Alto Networks completed acquisition May 29, 2026, integrated into Prisma AIRS; no longer an independent startup) | 1 |
 | Series C, 75M raised, 634 employees — far past Series B / 200-person cap, large slow-growing devtools company at this stage | 1 |
+| Pure security/infosec product (AI security agents for code/CI/cloud remediation) - hard exclusion per criteria.md 'Other hard exclusions: Pu… | 1 |
+| Not an AI-native software company (Gate 1, permanent). B2B pharma-distribution supply-chain financing/credit fintech (Mumbai, founded 2021 b… | 1 |
 | Gate3/Gate4 fail: no funding beyond generic YC backing found (no $2M+ raise, no revenue evidence) AND stalled/dormant signal — founders Seba… | 1 |
 | Gate3 fail: cannot support target comp. Raised only $500K pre-seed (Jun 2025, YC S25) per Crunchbase — investors CrunchFund/Galaxy Digital/H… | 1 |
 | Gate3 fail: cannot support target comp. Raised only $500K over 1 round (YC S26 standard pre-seed) per Crunchbase, founded 2026. No additiona… | 1 |
@@ -2284,6 +2303,7 @@ _Last updated 2026-12-26._
 | Gate 1 fail: insurance brokerage/comparison platform (insurtech); AI (fraud detection, claims automation) is a feature bolted onto an existi… | 1 |
 | Gate 1 fail: Shopify quiz/marketing SaaS tool founded 2016; new AI quiz builder (Phoenix, Oct 2026) is a feature layered onto an existing no… | 1 |
 | Dead: acquired and absorbed. Mintlify acquired Trieve (announced Jul 24, 2025); Trieve is being sunset Nov 1 with its license changed to MIT… | 1 |
+| Cannot support target comp (Gate 3) - also a domain mix-up discovered mid-research. This is a DIFFERENT company from the Accel Atoms 2026 co… | 1 |
 | AI-native fractional family office / wealth-advisory service for HNIs — a financial advisory/services business, not an AI-native software pr… | 1 |
 | AI services/consulting firm (strategy consulting, custom AI solution dev, managed AI operations for enterprise clients) — explicitly exclude… | 1 |
 | AI features (Magic Fields, Recap Assistant, follow-up detection) are assistive additions to a core CRM/contact-management SaaS product, not … | 1 |
@@ -2302,7 +2322,7 @@ _Last updated 2026-12-26._
 | geo:india-ai-seed | India AI startups, pre-seed to Series A, funded in last 12 months | 2026-12-26 | 5 | 46 |
 | geo:remote-india-ai | AI startups hiring remote-within-India engineers | 2026-12-11 | 4 | 44 |
 | geo:us-non-yc-early | US AI startups, non-YC-backed, funded by other reputable VCs, early stage | 2026-12-16 | 4 | 32 |
-| investor:accel-seed | Accel seed-stage AI cheques | 2026-12-09 | 4 | 34 |
+| investor:accel-seed | Accel seed-stage AI cheques | 2026-12-27 | 5 | 41 |
 | investor:antler-elevation | Antler / Elevation recent AI cheques | 2026-12-10 | 4 | 26 |
 | investor:blume-india-quotient | Blume / India Quotient / Kae recent AI cheques | 2026-12-12 | 4 | 27 |
 | investor:peak-xv-surge | Peak XV Surge AI cohort | 2026-12-12 | 4 | 27 |
