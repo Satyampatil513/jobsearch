@@ -2,7 +2,7 @@
 
 _Last updated 2026-12-27._
 
-**1237** companies seen total — **645** enriched, **592** rejected, **0** still queued.
+**1238** companies seen total — **645** enriched, **593** rejected, **0** still queued.
 
 ## Outreach queue — email these
 
@@ -2058,6 +2058,7 @@ _Last updated 2026-12-27._
 | cannot support target comp: only disclosed funding is standard YC S26 deal; no additional seed round or revenue evidence found despite searc… | 1 |
 | cannot support target comp: only disclosed funding is standard YC S26 deal; 45k GitHub stars on GitNexus is open-source traction, not revenu… | 1 |
 | cannot support target comp: only disclosed funding is standard YC S26 deal (~$500K); no seed round found beyond that; $500M+ 'in production'… | 1 |
+| cannot support target comp: only 35K pre-seed (Arali Ventures, Jan 2025), no later round found as of Dec 2026 | 1 |
 | cannot support target comp: only 25K disclosed seed funding (2021), no verifiable M+ raise or revenue evidence | 1 |
 | cannot support target comp: only 00K total funding (Crunchbase) plus a founder-stated ~M ARR bootstrapped (Dec 2024, ~21mo stale) spread acr… | 1 |
 | cannot support target comp: only 00K pre-seed (YC S25, Sept 2025) plus reported ~40K revenue on a 4-person team; core product is free-foreve… | 1 |
@@ -2315,7 +2316,7 @@ _Last updated 2026-12-27._
 | board:remoteok-ai | Remote OK — AI startups | 2026-12-24 | 5 | 81 |
 | board:wellfound-remote-ai | Wellfound — remote AI startups | 2026-12-24 | 5 | 80 |
 | geo:bangalore-ai | Bangalore AI startups hiring engineers | 2026-12-25 | 5 | 45 |
-| geo:bangalore-ai-devtools | Bangalore AI devtools and infrastructure startups | 2026-12-10 | 4 | 25 |
+| geo:bangalore-ai-devtools | Bangalore AI devtools and infrastructure startups | 2026-12-27 | 5 | 26 |
 | geo:bangalore-ai-seed | Bangalore AI startups, seed to Series A, funded in last 12 months | 2026-12-11 | 4 | 37 |
 | geo:europe-non-yc-early | Europe (esp. Luxembourg) AI startups, non-YC-backed, funded by other reputable VCs, early stage | 2026-12-15 | 4 | 41 |
 | geo:india-ai-devtools | India-based AI devtools and infrastructure startups | 2026-12-25 | 5 | 32 |
