@@ -2,9 +2,16 @@
 
 _Last updated 2026-12-28._
 
-**1240** companies seen total — **645** enriched, **595** rejected, **0** still queued.
+**1242** companies seen total — **647** enriched, **595** rejected, **0** still queued.
 
 ## Outreach queue — email these
+
+### Session: 2026-12-28
+
+| Session | Score | Company | Who to contact | Angle |
+|---|---|---|---|---|
+| 2026-12-28 | 85.0 | Pascal AI Labs (pascalailabs.com) | Vibhav Viswanathan, Co-Founder & CEO (or Mithun Madhusudan, Co-Founder & Chief AI Officer) - no verified email found (find_contacts.py retur… | 1. Open with Pascal AI Labs' Kalaari-led $3.1M seed (Sept 2025) and the fact that they have a live Wellfound posting asking specifically for… |
+| 2026-12-28 | 78.0 | Sol (Sol Foundry Inc.) (hellosol.app) | Anish Karan, Co-Founder & CEO - LinkedIn: https://www.linkedin.com/in/anishkaran (found and high-confidence matched to Sol Foundry Inc. in t… | 1. Open with Sol's emergence from stealth and $4M seed (General Catalyst + Nexus Venture Partners, Sept 2026) - genuinely recent news, ~3 mo… |
 
 ### Session: 2026-12-27
 
@@ -746,6 +753,13 @@ _Last updated 2026-12-28._
 | 2026-08-17 | 47.0 | Steps AI (stepsai.co) | Reshmanth Jonnalagadda, Co-Founder. LinkedIn: https://ca.linkedin.com/in/reshmanth-jonnalagadda. No public email found - do not invent one. | 1. Open with: Steps AI ('AI Agents That Sell, Support, and Act') is a bootstrapped, 29-person agentic-AI product company with an open Softwa… |
 
 ## Ranked candidates
+
+### Session: 2026-12-28
+
+| Session | Tier | Score | Company | Domain | Location | Funding | Last round | Headcount | Sector | Risk flags | Careers |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-28 | A | 85.0 | Pascal AI Labs | pascalailabs.com | Bengaluru, India | $3.1M | $3.1M seed, announced 2025-09-15, led by Kalaari Capital with Norwest Venture Partners, Info Edge Ventures, Antler Global and Samarthya Capi… | ~17-21 (Tracxn/Wellfound aggregator estimates disagree: 17, 20, and 21 all appear; one profile flags a small -5% 6-month dip alongside a +43… | AI-first fintech | None found for layoffs/down-round/founder-departure/shutdown - searched explicitly, no negative coverage surfaced. One minor note: a single … | [link](https://wellfound.com/company/pascal-ai-labs/jobs) |
+| 2026-12-28 | B | 78.0 | Sol (Sol Foundry Inc.) | hellosol.app | Bengaluru, India (per Inc42 company profile) | $4M | $4M seed, announced 2026-09-23, led by General Catalyst and Nexus Venture Partners (Nexus Venture Partners, not the unrelated Brussels agent… | unknown - no confirmed employee count found for Sol Foundry in this session | AI-native productivity / applied AI B2B-SaaS | None found for layoffs/down-round/founder-departure/shutdown - searched explicitly for all three founders plus the company name, no negative… | unknown - hellosol.app is a product waitlist page, not a careers page |
 
 ### Session: 2026-12-27
 
@@ -2319,7 +2333,7 @@ _Last updated 2026-12-28._
 | board:wellfound-remote-ai | Wellfound — remote AI startups | 2026-12-24 | 5 | 80 |
 | geo:bangalore-ai | Bangalore AI startups hiring engineers | 2026-12-25 | 5 | 45 |
 | geo:bangalore-ai-devtools | Bangalore AI devtools and infrastructure startups | 2026-12-27 | 5 | 26 |
-| geo:bangalore-ai-seed | Bangalore AI startups, seed to Series A, funded in last 12 months | 2026-12-11 | 4 | 37 |
+| geo:bangalore-ai-seed | Bangalore AI startups, seed to Series A, funded in last 12 months | 2026-12-28 | 5 | 39 |
 | geo:europe-non-yc-early | Europe (esp. Luxembourg) AI startups, non-YC-backed, funded by other reputable VCs, early stage | 2026-12-15 | 4 | 41 |
 | geo:india-ai-devtools | India-based AI devtools and infrastructure startups | 2026-12-25 | 5 | 32 |
 | geo:india-ai-seed | India AI startups, pre-seed to Series A, funded in last 12 months | 2026-12-26 | 5 | 46 |
