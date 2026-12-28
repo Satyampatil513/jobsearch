@@ -1,8 +1,8 @@
 # Job search pipeline — results
 
-_Last updated 2026-12-27._
+_Last updated 2026-12-28._
 
-**1238** companies seen total — **645** enriched, **593** rejected, **0** still queued.
+**1240** companies seen total — **645** enriched, **595** rejected, **0** still queued.
 
 ## Outreach queue — email these
 
@@ -2072,6 +2072,7 @@ _Last updated 2026-12-27._
 | cannot support target comp: only $500K YC pre-seed (Jan 2026), 2-person team | 1 |
 | cannot support target comp: only $500K YC pre-seed (Dec 2025), 2-person team | 1 |
 | cannot support target comp: only $1M pre-seed (Sep 2026, YC F26 + Entrepreneur First), below $2M gate-3 threshold, company 3 months old with… | 1 |
+| cannot support target comp: only $125K pre-seed (Oct 2025) from Antler, explicitly stated as aiming to close the round up to $1M and still o… | 1 |
 | cannot support target comp: only $1.6M total raised, last round in 2022 (stale, ~4yr old); reported revenue (~$1M) is not clearly enough to … | 1 |
 | cannot support target comp: no verifiable funding found (Crunchbase lists an unspecified 'Angel round', Tracxn and other searches say unfund… | 1 |
 | cannot support target comp: no funding round found in any source despite real traction (National Cancer Grid of India partnership, IIT Bomba… | 1 |
@@ -2088,6 +2089,7 @@ _Last updated 2026-12-27._
 | cannot support target comp: bootstrapped, self-reported ~$5K MRR, 2 founders + 8 employees, no institutional funding | 1 |
 | cannot support target comp: bootstrapped, no institutional funding found, team described as 400+ support staff not engineering, no revenue e… | 1 |
 | cannot support target comp: SF-based, no funding rounds found beyond possible standard YC deal, well under $2M gate | 1 |
+| cannot support target comp: Rs 4 Cr (~17-543K) seed round Oct 2026 led by Antler/Nikhil Kamath, plus a small unspecified 2024 angel round, t… | 1 |
 | cannot support target comp: Raven (YC S22, Bengaluru, AI assistants for manufacturing) has raised only $1.4M total, last round Sept 2022 (~4… | 1 |
 | cannot support target comp: M seed (Feb 2026, led by angel Bhavesh Gupta), below M threshold, no revenue evidence | 1 |
 | cannot support target comp: EUR1M pre-seed (~$1.08M), under the $2M funding bar, and no verifiable revenue found beyond marketing copy ('pay… | 1 |
@@ -2324,7 +2326,7 @@ _Last updated 2026-12-27._
 | geo:remote-india-ai | AI startups hiring remote-within-India engineers | 2026-12-11 | 4 | 44 |
 | geo:us-non-yc-early | US AI startups, non-YC-backed, funded by other reputable VCs, early stage | 2026-12-16 | 4 | 32 |
 | investor:accel-seed | Accel seed-stage AI cheques | 2026-12-27 | 5 | 41 |
-| investor:antler-elevation | Antler / Elevation recent AI cheques | 2026-12-10 | 4 | 26 |
+| investor:antler-elevation | Antler / Elevation recent AI cheques | 2026-12-28 | 5 | 28 |
 | investor:blume-india-quotient | Blume / India Quotient / Kae recent AI cheques | 2026-12-12 | 4 | 27 |
 | investor:peak-xv-surge | Peak XV Surge AI cohort | 2026-12-12 | 4 | 27 |
 | network:iit-mandi-founders | IIT Mandi alumni-founded startups (warm intro — highest reply rate) | 2026-12-13 | 4 | 13 |
