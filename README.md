@@ -1,10 +1,18 @@
 # Job search pipeline — results
 
-_Last updated 2026-12-28._
+_Last updated 2026-12-29._
 
-**1242** companies seen total — **647** enriched, **595** rejected, **0** still queued.
+**1256** companies seen total — **652** enriched, **604** rejected, **0** still queued.
 
 ## Outreach queue — email these
+
+### Session: 2026-12-29
+
+| Session | Score | Company | Who to contact | Angle |
+|---|---|---|---|---|
+| 2026-12-29 | 81.0 | Genios AI (geniosAI) (genios.ai) | Prabhdeep Singh, reported Co-founder/CEO (unconfirmed - one source names a different CEO) - LinkedIn, no verified profile URL found, search … | 1. Open with the Nov 2026 $19.1M stealth-emergence + FactSet partnership, and the active Bengaluru 'Engineering Lead - AI Platform (India)' … |
+| 2026-12-29 | 74.0 | LearnTube.ai (formerly CareerNinja) (learntube.ai) | Shronit Ladhani, Co-founder & CEO - LinkedIn (no direct URL verified, search 'Shronit Ladhani LearnTube'); no public email found, do not gue… | 1. Open with the Google 'AI First' accelerator recognition and the 2.2M-learner / 110% YoY growth story, and the AI Data Engineer (RAG pipel… |
+| 2026-12-29 | 64.0 | Sharpsell.ai (sharpsell.ai) | Hanuman Kamma, CEO - LinkedIn, no verified profile URL found, search 'Hanuman Kamma Sharpsell'; no public email found, do not guess one. | 1. Open with the Series A (INR 30 Cr, Equentis Angel Fund's largest Category-I AIF bet) and the SEA/MENA expansion plans as a growth signal.… |
 
 ### Session: 2026-12-28
 
@@ -753,6 +761,16 @@ _Last updated 2026-12-28._
 | 2026-08-17 | 47.0 | Steps AI (stepsai.co) | Reshmanth Jonnalagadda, Co-Founder. LinkedIn: https://ca.linkedin.com/in/reshmanth-jonnalagadda. No public email found - do not invent one. | 1. Open with: Steps AI ('AI Agents That Sell, Support, and Act') is a bootstrapped, 29-person agentic-AI product company with an open Softwa… |
 
 ## Ranked candidates
+
+### Session: 2026-12-29
+
+| Session | Tier | Score | Company | Domain | Location | Funding | Last round | Headcount | Sector | Risk flags | Careers |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-29 | A | 81.0 | Genios AI (geniosAI) | genios.ai | Santa Clara or San Jose, CA, US (sources conflict on exact city) - with an active India engineering hub in Bengaluru per its Rippling job bo… | $19.1M combined seed and Series A | Announced Nov 9, 2026; Series A led by FactSet, with Zoom as strategic partner and General Catalyst also reported as an investor by one trac… | ~8-50 (trackers disagree: Dealroom/Fundz list ~8, one tracker lists 11-50 band) | AI-first fintech | Searched explicitly for layoffs/down-round/founder-departure news in 2026 - found none. NOTE: company identity carries moderate uncertainty … | [link](https://ats.rippling.com/genios-ai/jobs) |
+| 2026-12-29 | B | 74.0 | LearnTube.ai (formerly CareerNinja) | learntube.ai | Mumbai, India | ~$2-2.5M (sources conflict: $2.0M per one tracker, $2.5M per CB Insights; one article claims $5M but conflicts with others, treated as unrel… | Seed led by IAN Angel Fund, with Nazara Technologies and Blitzscaling Ventures participating; reported ~Jan 2026 (https://www.ciol.com/fundi… | unknown - not independently verified; seed-stage team, likely small | Applied AI vertical | Searched explicitly for layoffs/shutdown/negative signals in 2026 - found none. Funding figures conflict across sources ($2.0M vs $2.5M vs a… | [link](https://wellfound.com/company/learntube-ai) |
+| 2026-12-29 | C | 64.0 | Sharpsell.ai | sharpsell.ai | Bangalore, India | $3.45M per CB Insights (2 rounds) to $6.51M per Tracxn (4 rounds) - sources conflict | Series A, INR 30 Cr (~$3.4M), led by Equentis Angel Fund (its largest Category-I AIF bet to date, ₹10 Cr of the round), with Cornerstone Ven… | ~120 employees as of Feb 2026 per Tracxn legal-entity data, up from 94 in Aug 2025 (growing, not shrinking) | AI-first SaaS / B2B | Explicitly searched for layoffs/shutdown/down-round in 2026 - found none; headcount reported growing (94 to 120) rather than shrinking. Fund… | [link](https://wellfound.com/company/sharpsell-ai-1) |
+| 2026-12-29 | C | 62.0 | Memorang | memorang.com | Los Angeles or San Francisco, US (sources conflict); one uncorroborated listing (Uplers) adds Chennai, India as a second HQ location | unknown/conflicting - ZoomInfo and Village both report ~$500-521K; PitchBook reports $5.22M; no figure independently confirmed. Revenue clai… | ETS Capital investment announced Jan 29, 2026, amount not disclosed (https://www.ca.ets.org/newsroom/ets-capital-expands-portfolio-with-inve… | unknown | Applied AI vertical | No layoffs/shutdown signals found in research, but funding figures are inconsistent across every source checked (ranging 10x from ~$500K to … | [link](https://memorang.com) |
+| 2026-12-29 | C | 33.0 | JustAI (formerly Just Words) | justai.co | San Francisco, US | $17M+ (Series A) | Series A, ~$17M, led by Base10 with Y Combinator and Peak XV Partners participating; reported June 2026 (https://axios.com/pro/enterprise-so… | unknown | AI-first SaaS / B2B | No negative signals found. Note: the India-expansion claim appears only in Indian trade press paraphrasing the funding use-of-proceeds, not … | unknown |
 
 ### Session: 2026-12-28
 
@@ -1743,6 +1761,7 @@ _Last updated 2026-12-28._
 | web3-only | 1 |
 | unreachable domain - DNS does not resolve; actual company (Amanda Kahlow's AI sales startup) is at 1mind.com, a different domain not discove… | 1 |
 | unreachable domain (does not resolve) | 1 |
+| unable to verify company identity: original discovery was a job-board title 'Founding Full-Stack Engineer - LAMP / EdTech AI (Remote)' where… | 1 |
 | too late stage — Series D, $156M raised, ~300-590 headcount, exceeds Series B/200-headcount cap | 1 |
 | too large for target profile: 326 employees as of Jul 2026, well above Series-B/200-person cap; last raise (Series B, Mar 2024) also aging t… | 1 |
 | too large for target company profile: ~700-930 employees, unicorn scale ($1.15B valuation) and $150M+ raised despite still being labeled 'Se… | 1 |
@@ -1765,11 +1784,13 @@ _Last updated 2026-12-28._
 | stage too late / too large — Series C, $140M+ total raised, ~200-250 employees; exceeds target range | 1 |
 | stage too late / too large — Series B, $146.5M total raised, headcount estimates 154-257 (most recent estimate 257, exceeds the under-200 th… | 1 |
 | stage too late / too large for target — Series C, $130M+ total raised, enterprise govtech scale; exceeds Pre-seed-to-Series A range (Series … | 1 |
+| space hardware+embedded company: core product (STORM) is a physical AI edge-computing module deployed onboard third-party satellites in orbi… | 1 |
 | services/consulting — government consultancy and AI platform integrator (human-centered design, strategy, engineering for govcon clients), n… | 1 |
 | services/consulting agency (custom software & AI consulting), hard exclusion | 1 |
 | services/consulting agency (100+ AI professionals selling strategy consulting, custom dev and systems integration services, not a product co… | 1 |
 | services/agency — digital product design and development studio, hard exclusion | 1 |
 | services/agency (dev/design studio-for-hire, not a product company) — Sanctuary Computer builds custom digital products for clients (Stripe,… | 1 |
+| satellite hardware company: builds SAR+MSI satellite payloads; majority of open roles are hardware/embedded (camera electronics, thermal des… | 1 |
 | requires US work authorization, no remote path (founding engineer role explicitly US citizen/visa only, in-person NYC office) | 1 |
 | recruiting/staffing marketplace connecting freelance developers to companies, not an AI-native software product; also functions as a recruit… | 1 |
 | recruiting-as-a-service agency, not a product company; services/agency hard exclusion | 1 |
@@ -1907,6 +1928,7 @@ _Last updated 2026-12-28._
 | not AI-native software: iron-air battery hardware/materials deep-tech, not a software product | 1 |
 | not AI-native software: in-orbit satellite servicing hardware/robotics company, not a software product | 1 |
 | not AI-native software: hybrid home-tutor marketplace/logistics platform (O2O tutoring), majority-acquired by Navneet Education Sept 2021 (5… | 1 |
+| not AI-native software: core product is traditional APM/observability (traces/metrics/logs on ClickHouse); LLM observability is a newer 'AI … | 1 |
 | not AI-native software: autonomous amphibious cargo aircraft manufacturer (Aspera Industries) - hardware/aerospace, permanent Gate 1 exclusi… | 1 |
 | not AI-native software — legal consultation/call-center marketplace (LOTS247 roadside legal assistance via on-call lawyers); AI described on… | 1 |
 | not AI-native software product per Gate 1 - core business is human-curated RLHF/SFT data labeling via a 1M+ contributor workforce (a service… | 1 |
@@ -1920,6 +1942,7 @@ _Last updated 2026-12-28._
 | no verifiable company/product information found for this domain; original note describes a solo-founder US email client with no funding evid… | 1 |
 | no verifiable company or product found for this domain on re-check; unreachable/unidentifiable domain | 1 |
 | no verifiable company or product found for this domain (reconfirmed on a second research pass — domain appears dead/unused) | 1 |
+| no public information found: original discovery was a since-closed 'Founding AI Engineer' posting (edifyer.io, Gurugram) for a conversationa… | 1 |
 | no funding/hiring/product/news signal in 12+ months: last funding .3M seed Oct 2022 (Scale3 Labs), last known product activity a June 2024 l… | 1 |
 | no funding, hiring, product or news signal in 12+ months: last public activity was $1M seed in April 2021, no 2025/2026 coverage found, like… | 1 |
 | marketing/consulting agency (AI-powered digital marketing agency for fintech/AI companies), not an AI-native software product — services har… | 1 |
@@ -1938,6 +1961,7 @@ _Last updated 2026-12-28._
 | location (HQ Gurugram, onsite, no remote evidence) | 1 |
 | large nonprofit research institute, not an early-stage startup fit for cold outreach model | 1 |
 | iPaaS/workflow-automation platform since 2012 with AI features layered on; core product is integration automation, not AI-native — fails Gat… | 1 |
+| hardware/satellite company: builds and launches its own proprietary cubesats (TAPAS-1 launched Oct 2026 on SpaceX Transporter-18); core engi… | 1 |
 | hardware/clinical-device company (edge-enabled AI models and clinical hardware, O-Health band device), not AI-native software | 1 |
 | hard-exclusion services/outsourcing: global BPO and AI-amplified staffing firm, 201-500 employees, not an AI-native product company | 1 |
 | hard-exclusion services/consulting: AI-native management consulting and engineering firm (Austin), project-based engagements $10k+ minimum, … | 1 |
@@ -1983,6 +2007,7 @@ _Last updated 2026-12-28._
 | gate1 not-AI-native-software: physics R&D lab building simulation/design tooling for physical systems (data-center and orbital-mission engin… | 1 |
 | gate1 hardware: edge-AI ARAS hardware platform for two-wheeler safety (custom processor board + camera + radar perception stack on Ambarella… | 1 |
 | fintech/payments core product (InfinitePay) — AI used for internal agents/support, not AI-core product; fails Gate 1 (fintech that mentions … | 1 |
+| fintech that mentions AI, not AI-native: core product is invoice discounting / vendor financing automation (invoice reconciliation, ERP inte… | 1 |
 | fails stage/size fit: founded 2014, ~434-613 employees, ~$37M revenue (getlatka/Inc42/LeadIQ) -- already a large-scale CX/CRM company, not a… | 1 |
 | fails Gate 3: raised only ~Rs 5 crore (~$530-600K) pre-seed, well under $2M threshold; 17,000 signups but zero revenue (paywall not launched… | 1 |
 | fails Gate 1 permanently - this is The Guild (formerly EtherealX), a Bengaluru spacetech company building a fully reusable launch vehicle (R… | 1 |
@@ -2260,6 +2285,8 @@ _Last updated 2026-12-28._
 | cannot support target comp (Sei AI, YC-backed mortgage-lending voice AI agents; CB Insights shows ~$500K total raised, under $2M threshold) | 1 |
 | cannot support target comp (Rs 3.25 Cr / ~$351K pre-seed, Dec 2026, MGS Ventures; no revenue evidence; sub-$1M tiny pre-seed per Gate 3) | 1 |
 | cannot support target comp (M seed, May 2026 — below the ~M threshold, no revenue evidence found) | 1 |
+| cannot support target comp (Gate 3): raised only $1.3M seed (below the ~$2M bar) with reported ~$150K ARR on a team of 5 - insufficient reve… | 1 |
+| cannot support target comp (Gate 3): no funding round or revenue figure found anywhere despite multiple searches, only an ERP marketplace li… | 1 |
 | cannot support target comp (EUR1.55-1.6M seed, below ~M Gate 3 threshold) | 1 |
 | cannot support target comp (Bengaluru aviation-AI copilot, founded 2025, 0 employees listed, no funding found) | 1 |
 | cannot support target comp (AI-powered digital-asset/brand-name marketplace, Bangalore, 1-10 employees; no funding announcement found anywhe… | 1 |
@@ -2337,7 +2364,7 @@ _Last updated 2026-12-28._
 | geo:europe-non-yc-early | Europe (esp. Luxembourg) AI startups, non-YC-backed, funded by other reputable VCs, early stage | 2026-12-15 | 4 | 41 |
 | geo:india-ai-devtools | India-based AI devtools and infrastructure startups | 2026-12-25 | 5 | 32 |
 | geo:india-ai-seed | India AI startups, pre-seed to Series A, funded in last 12 months | 2026-12-26 | 5 | 46 |
-| geo:remote-india-ai | AI startups hiring remote-within-India engineers | 2026-12-11 | 4 | 44 |
+| geo:remote-india-ai | AI startups hiring remote-within-India engineers | 2026-12-29 | 5 | 58 |
 | geo:us-non-yc-early | US AI startups, non-YC-backed, funded by other reputable VCs, early stage | 2026-12-16 | 4 | 32 |
 | investor:accel-seed | Accel seed-stage AI cheques | 2026-12-27 | 5 | 41 |
 | investor:antler-elevation | Antler / Elevation recent AI cheques | 2026-12-28 | 5 | 28 |
