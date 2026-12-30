@@ -2,9 +2,15 @@
 
 _Last updated 2026-12-30._
 
-**1262** companies seen total — **658** enriched, **604** rejected, **0** still queued.
+**1264** companies seen total — **659** enriched, **605** rejected, **0** still queued.
 
 ## Outreach queue — email these
+
+### Session: 2026-12-30
+
+| Session | Score | Company | Who to contact | Angle |
+|---|---|---|---|---|
+| 2026-12-30 | 94.0 | Fermi.ai (Meraki Labs) (fermi.ai) | Peeyush Ranjan, Co-Founder & CEO — no verified email found; LinkedIn only (search 'Peeyush Ranjan Fermi.ai', no direct URL confirmed). Mukes… | 1. Open with the Jan 23, 2026 public launch of Fermi.ai by ex-Flipkart CTO Peeyush Ranjan and Myntra/Cult.fit founder Mukesh Bansal (Mukesh … |
 
 ### Session: 2026-12-29
 
@@ -768,6 +774,7 @@ _Last updated 2026-12-30._
 
 | Session | Tier | Score | Company | Domain | Location | Funding | Last round | Headcount | Sector | Risk flags | Careers |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-30 | A | 94.0 | Fermi.ai (Meraki Labs) | fermi.ai | Engineering team onsite in Bengaluru (HSR Layout); company also has US (Palo Alto, per Peeyush Ranjan's Crunchbase listing) and Singapore pr… | unknown — no amount disclosed. Backed by Meraki Labs, the founders' own venture studio (not a third-party round). Caplight lists Meraki Labs… | undisclosed date/amount, reported as the Jan 2026 launch backing from Meraki Labs (source: caplight.com/company/fermi-ai; startupfunds.in/fi… | unknown exact count — job postings spanning Junior Founding Engineer through Principal Engineer (9-15 YOE) across Jan-Dec 2026 suggest an ac… | vertical:edtech-ai | None found specific to Fermi.ai (edtech, India/Singapore). IMPORTANT disambiguation checked explicitly: a same-named US company 'Fermi Inc' … | unknown — no official fermi.ai/careers URL found; roles sourced via third-party boards (foundit.in, weekday.works, grabjobs.co) |
 | 2026-12-30 | C | 36.0 | Reinforce Labs | reinforcelabs.ai | Palo Alto, California | ~$15M reported (Clera data aggregator) - NOT independently confirmed by a press release or second source | unknown - no dated funding announcement found; amount above is an aggregator estimate only | conflicting: 1-10 (Clera) vs 11-50 (Simplify Jobs) - unresolved | AI-native infrastructure and devtools | None found for layoffs/shutdown/founder departure (searched explicitly). Flagging as a data-quality risk rather than a company-health risk: … | unknown - roles found via third-party job boards (Handshake, Teal, Joinrise, Simplify), not a confirmed company careers page |
 | 2026-12-30 | C | 24.0 | Rosella | rosellabrokerage.com | Sydney, Australia (also described with an Austin, Texas presence in one source) | A$3.7M (~US$2.3-2.5M); one source cites US$2.56M | A$3.7M pre-seed, closed/announced April 2026, co-led by Peak XV Partners (Surge) and Intact Private Capital | ~29-30 total (Tracxn, GetLatka April 2026), including ~15 sales reps/brokers per a founder interview - engineering headcount unknown but lik… | AI-first SaaS / B2B | None found. Searched explicitly for layoffs, down round, shutdown, founder departure, negative press - found none specific to Rosella. (Unre… | unknown |
 
@@ -2357,6 +2364,7 @@ _Last updated 2026-12-30._
 | Gate 2 location: Noida-onsite, the city he is leaving (user feedback); also comp doubts | 1 |
 | Gate 1 fail: positions itself as an AI-native SYSTEMS INTEGRATOR/IT-modernization service (builtin/crunchbase: 'pod of AI agents working alo… | 1 |
 | Gate 1 fail: physical products company (custom stickers, labels, magnets, apparel, printing/manufacturing), not an AI-native software compan… | 1 |
+| Gate 1 fail: not an AI-native software company — core product is live human tutoring / language learning (1:1 and small-group classes for ki… | 1 |
 | Gate 1 fail: insurance brokerage/comparison platform (insurtech); AI (fraud detection, claims automation) is a feature bolted onto an existi… | 1 |
 | Gate 1 fail: Shopify quiz/marketing SaaS tool founded 2016; new AI quiz builder (Phoenix, Oct 2026) is a feature layered onto an existing no… | 1 |
 | Dead: acquired and absorbed. Mintlify acquired Trieve (announced Jul 24, 2025); Trieve is being sunset Nov 1 with its license changed to MIT… | 1 |
@@ -2383,7 +2391,7 @@ _Last updated 2026-12-30._
 | investor:antler-elevation | Antler / Elevation recent AI cheques | 2026-12-28 | 5 | 28 |
 | investor:blume-india-quotient | Blume / India Quotient / Kae recent AI cheques | 2026-12-29 | 5 | 31 |
 | investor:peak-xv-surge | Peak XV Surge AI cohort | 2026-12-30 | 5 | 29 |
-| network:iit-mandi-founders | IIT Mandi alumni-founded startups (warm intro — highest reply rate) | 2026-12-13 | 4 | 13 |
+| network:iit-mandi-founders | IIT Mandi alumni-founded startups (warm intro — highest reply rate) | 2026-12-30 | 5 | 15 |
 | recency:india-funding-90d | Indian AI startups that raised in the last 90 days | 2026-12-13 | 4 | 26 |
 | recency:seed-90d | Seed rounds announced in the last 90 days | 2026-12-14 | 4 | 25 |
 | theme:agent-infra | Agent infrastructure and orchestration | 2026-12-14 | 4 | 53 |
