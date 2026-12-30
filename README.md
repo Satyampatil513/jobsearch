@@ -1,8 +1,8 @@
 # Job search pipeline — results
 
-_Last updated 2026-12-29._
+_Last updated 2026-12-30._
 
-**1260** companies seen total — **656** enriched, **604** rejected, **0** still queued.
+**1262** companies seen total — **658** enriched, **604** rejected, **0** still queued.
 
 ## Outreach queue — email these
 
@@ -763,6 +763,13 @@ _Last updated 2026-12-29._
 | 2026-08-17 | 47.0 | Steps AI (stepsai.co) | Reshmanth Jonnalagadda, Co-Founder. LinkedIn: https://ca.linkedin.com/in/reshmanth-jonnalagadda. No public email found - do not invent one. | 1. Open with: Steps AI ('AI Agents That Sell, Support, and Act') is a bootstrapped, 29-person agentic-AI product company with an open Softwa… |
 
 ## Ranked candidates
+
+### Session: 2026-12-30
+
+| Session | Tier | Score | Company | Domain | Location | Funding | Last round | Headcount | Sector | Risk flags | Careers |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-30 | C | 36.0 | Reinforce Labs | reinforcelabs.ai | Palo Alto, California | ~$15M reported (Clera data aggregator) - NOT independently confirmed by a press release or second source | unknown - no dated funding announcement found; amount above is an aggregator estimate only | conflicting: 1-10 (Clera) vs 11-50 (Simplify Jobs) - unresolved | AI-native infrastructure and devtools | None found for layoffs/shutdown/founder departure (searched explicitly). Flagging as a data-quality risk rather than a company-health risk: … | unknown - roles found via third-party job boards (Handshake, Teal, Joinrise, Simplify), not a confirmed company careers page |
+| 2026-12-30 | C | 24.0 | Rosella | rosellabrokerage.com | Sydney, Australia (also described with an Austin, Texas presence in one source) | A$3.7M (~US$2.3-2.5M); one source cites US$2.56M | A$3.7M pre-seed, closed/announced April 2026, co-led by Peak XV Partners (Surge) and Intact Private Capital | ~29-30 total (Tracxn, GetLatka April 2026), including ~15 sales reps/brokers per a founder interview - engineering headcount unknown but lik… | AI-first SaaS / B2B | None found. Searched explicitly for layoffs, down round, shutdown, founder departure, negative press - found none specific to Rosella. (Unre… | unknown |
 
 ### Session: 2026-12-29
 
@@ -2375,7 +2382,7 @@ _Last updated 2026-12-29._
 | investor:accel-seed | Accel seed-stage AI cheques | 2026-12-27 | 5 | 41 |
 | investor:antler-elevation | Antler / Elevation recent AI cheques | 2026-12-28 | 5 | 28 |
 | investor:blume-india-quotient | Blume / India Quotient / Kae recent AI cheques | 2026-12-29 | 5 | 31 |
-| investor:peak-xv-surge | Peak XV Surge AI cohort | 2026-12-12 | 4 | 27 |
+| investor:peak-xv-surge | Peak XV Surge AI cohort | 2026-12-30 | 5 | 29 |
 | network:iit-mandi-founders | IIT Mandi alumni-founded startups (warm intro — highest reply rate) | 2026-12-13 | 4 | 13 |
 | recency:india-funding-90d | Indian AI startups that raised in the last 90 days | 2026-12-13 | 4 | 26 |
 | recency:seed-90d | Seed rounds announced in the last 90 days | 2026-12-14 | 4 | 25 |
