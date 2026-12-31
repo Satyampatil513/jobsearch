@@ -2,7 +2,7 @@
 
 _Last updated 2026-12-31._
 
-**1269** companies seen total — **662** enriched, **607** rejected, **0** still queued.
+**1287** companies seen total — **671** enriched, **613** rejected, **3** still queued.
 
 ## Outreach queue — email these
 
@@ -12,6 +12,10 @@ _Last updated 2026-12-31._
 |---|---|---|---|---|
 | 2026-12-31 | 78.0 | Different (different.ai) |  | 1. Open with the Oct 20 2026 stealth exit and $48M General Catalyst-led seed - one of the largest India-linked AI seed rounds this year - an… |
 | 2026-12-31 | 62.0 | Ripik.ai (ripik.ai) | Pinak Dattaray, Founder & CEO - no verified email or LinkedIn URL found via find_contacts.py (no public GitHub presence) or web search in th… | 1. Open with the $14M Series B (Gaja Capital, Nov 30 2026) and the FY25 revenue growth (Rs 23.5 Cr, +92% YoY) as a concrete, recent signal. … |
+| 2026-12-31 | 49.0 | Modelence (modelence.com) | Aram Shatakhtsyan, CEO & Co-Founder - no email found (GitHub-based contact mining was unavailable this session; this session's network proxy… | 1. Open with the Jan 2026 YC-backed seed and the 'built for coding agents' framing - genuinely novel infra angle. 2. Ask specifically about … |
+| 2026-12-31 | 48.0 | Gojiberry (gojiberry.com) | Pierre-Eliott Lallemant, Dylan Teixeira, or Romàn Czerny (Co-Founders) - no email or LinkedIn URL confirmed in this session. Recommend a dir… | 1. Open with the Dec 2026 $4M seed and the $5M-ARR-in-12-months traction - genuinely impressive for a YC Spring 2026 company. 2. Ask about t… |
+| 2026-12-31 | 46.0 | NeoCognition (neocognition.ai) | Yu Su, CEO & Co-Founder - no email or confirmed LinkedIn URL found in this session (GitHub-based contact mining unavailable; this session's … | 1. Open with the $40M seed and 'agents that learn like humans' framing - a genuinely different technical bet from most agent-infra startups.… |
+| 2026-12-31 | 43.0 | Concentrate AI (concentrate.ai) | Ari Jacoby or Todd Lieberman, Co-Founders - no email or LinkedIn URL confirmed in this session (GitHub-based mining unavailable; this sessio… | 1. Open with the free LLM gateway launch and the AI-spend/regulation angle. 2. Ask specifically about an early backend/infra engineering rol… |
 
 ### Session: 2026-12-30
 
@@ -783,6 +787,15 @@ _Last updated 2026-12-31._
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-12-31 | B | 78.0 | Different | different.ai | San Francisco, with a stated team in Bengaluru | $48 million seed | $48M seed, announced Oct 20, 2026, led by General Catalyst with Lightspeed Venture Partners participating (also Together Fund, Haystack Vent… | unknown - company only exited stealth Oct 20 2026; too new for a reliable headcount figure | AI-first SaaS / B2B (marketing automation) | Searched explicitly for layoffs, down round, founder departure, failed raise - found none; company is brand new (launched 2 months before th… | unknown |
 | 2026-12-31 | C | 62.0 | Ripik.ai | ripik.ai | Noida, India | At least $14.5M total per AI Market Watch; $14M Series B tranche is the headline figure. Earlier CB Insights figure of $500K appears stale/o… | $14M Series B led by Gaja Capital, announced ~Nov 30 2026 (participation from existing investors Accel and Force Ventures) - source: yoursto… | Sources disagree: Wellfound lists 51-200, AI Market Watch lists 51-100, Apollo says 70+. Treat as roughly 50-100. | Applied AI in a vertical | Searched explicitly for layoffs, down round, founder departures, failed raise news - found none. Funding round is fresh (Nov 30 2026), not s… | unknown |
+| 2026-12-31 | C | 49.0 | Modelence | modelence.com | San Francisco, CA | $3.85M seed / $4.35M total (PitchBook, seed closed 2026-01-28) | $3.85M seed, announced 2026-01-28, led by Y Combinator with Rebel Fund participating. Not stale (11 months old at time of this run). Note: s… | 3 (YC company directory, as of batch S25 listing) | AI-native infrastructure and devtools | None found. Searched explicitly for layoffs/shutdown/founder-departure signals (grouped query covering Modelence) - no negative coverage fou… | [link](https://www.ycombinator.com/companies/modelence/jobs) |
+| 2026-12-31 | C | 48.0 | Gojiberry | gojiberry.com | Paris, France (also has a San Francisco office) | $4M | $4M seed, announced 2026-12-09/10 - roughly 3 weeks old at time of this run, not stale. Led by Y Combinator and Rebel Fund; some sources add… | Estimates conflict: one aggregator lists Team Size 16; a job board separately shows 5 open roles (a hiring signal, not a headcount). Used ~1… | AI-first SaaS / B2B (applied AI - sales) | None found. Searched explicitly for layoffs/shutdown/founder-departure signals in a grouped query - no negative coverage surfaced for Gojibe… | unknown - likely gojiberry.com/careers or YC jobs board, not directly confirmed |
+| 2026-12-31 | C | 46.0 | NeoCognition | neocognition.ai | Palo Alto, CA | $40M committed seed capital | $40M seed, announced/reported ~2026-04-21 (TechCrunch, TheNextWeb) - roughly 8 months old at time of this run, not stale. Co-led by Cambium … | Sources disagree: KuCoin/company messaging says ~15 PhD researchers; Simplify.jobs lists 11-50; Dealroom lists <100. Used the lower, more sp… | AI-native infrastructure and devtools | None found. Searched explicitly for layoffs/shutdown/founder-departure signals in a grouped query - no negative coverage surfaced for NeoCog… | unknown |
+| 2026-12-31 | C | 43.0 | Concentrate AI | concentrate.ai | New York, NY | $5M | $5M pre-seed, dated 2026-06-12 by Dealroom, backed by True Ventures and RRE Ventures. One outlier (RuntimeWire) describes a CapitalG-led Ser… | unknown - not found in this session | AI-native infrastructure and devtools | None found. Searched explicitly for layoffs/shutdown/founder-departure signals in a grouped query - no negative coverage surfaced for Concen… | unknown |
+| 2026-12-31 | C | 40.0 | Delightful AI | delightfullabs.ai | San Francisco, CA | $12.5M | $12.5M seed, emerged from stealth 2026-12-21. Sources disagree on the lead: most name Nava Ventures, Dealroom says a16z Speedrun led; both a… | unknown - company is ~4 months old, almost certainly still very small (low single digits to ~10), not confirmed | AI-native infrastructure (AI training data / RL environments for scientific and clinical AI) | None found. Company is too new (4 months old) for layoffs/down-round history to exist; searched explicitly for negative signals in a grouped… | unknown |
+| 2026-12-31 | C | 38.0 | Guava | guava.ai | Los Angeles, CA | $12.5M seed (plus an earlier, unspecified pre-seed from Commerce Ventures) | $12.5M seed, announced 2026-11-11, led by Acrew Capital with Flourish Ventures, WillowTree Ventures, Clocktower Ventures and existing invest… | unknown - not found in this session | Applied AI - voice AI (enterprise) | None found. Searched explicitly for layoffs/shutdown/founder-departure signals in a grouped query - no negative coverage surfaced for Guava. | unknown |
+| 2026-12-31 | C | 34.0 | Ergo | ergo.ai | San Francisco, CA | $2.8M (one tracker, VCBacked, lists only $500K; treated as an outlier against the press-release-backed $2.8M figure used by Dealroom, einpre… | $2.8M seed, announced 2026-06-16, led by FCVC with Y Combinator, Coughdrop Capital and Kulveer Taggar participating. ~6.5 months old at time… | unknown - not found in this session; YC W25 seed-stage company, likely small | AI-first SaaS / B2B (sales/revenue operations with embedded agents) | None found. Searched explicitly for layoffs/shutdown/founder-departure signals in a grouped query - no negative coverage surfaced for Ergo. | [link](https://www.ycombinator.com/companies/ergo/jobs) |
+| 2026-12-31 | C | 32.0 | Perry AI | perry.ai | London, UK | $2.2M (one UK outlet reports £1.7m instead; treated $2.2M as the better-supported figure given multiple independent sources agree) | $2.2M oversubscribed seed, announced 2026-11-18, led by Haatch with Antler, Syncorp Ventures and Araya Ventures participating. ~6 weeks old … | 5 employees as of 2026-10-31 (Tracxn) - within the 5-25 sweet spot; one other source gives 'about 3 people' as an alternative estimate | Applied AI - legal/compliance (AI-first vertical SaaS) | None found. Searched explicitly for layoffs/shutdown/founder-departure signals in a grouped query - no negative coverage surfaced for Perry … | unknown |
+| 2026-12-31 | C | 22.0 | HeyBreez | heybreez.com | Reports conflict: one source lists Delaware (US) incorporation with offices in Amman, Jordan and Dubai, UAE; Dealroom lists Amman as HQ. Tre… | $3.8M total (per Dealroom: $2.5M seed + $1.3M pre-seed) | $2.5M seed, announced 2026-08-19/20, led by Lunara Partners with Jabbar Group and DASH Ventures participating. Preceded by a $1.3M pre-seed … | unknown - not found in this session (Dealroom's employee field is blank) | Applied AI - voice AI (enterprise, MENA-focused) | None found. Searched explicitly for layoffs/shutdown/founder-departure signals in a grouped query - no negative coverage surfaced for HeyBre… | unknown |
 | 2026-12-31 | C | 17.0 | mistEO | misteo.ai | Thiruvananthapuram, Kerala, India | Rs 18 crore (~$1.92-2.02M depending on conversion rate used; one tracker gives $1.92M, direct INR/USD conversion at ~Rs89/$ gives ~$2.02M - … | Rs 18 Cr seed round, announced ~Nov 12, 2026, led by MGF-Kavachh with Seafund and other investors participating - source: entrackr.com/snipp… | unknown | Applied AI in a vertical (climate-risk/insurance decision intelligence) - not in stated priority sectors, loosely fintech-adjacent | Searched for layoffs, down round, founder departure - found none, but overall public information on this company is thin (no LinkedIn, no co… | unknown - no official website/domain could be confirmed in this search pass; misteo.ai is a best-guess domain, not verified |
 
 ### Session: 2026-12-30
@@ -1955,6 +1968,8 @@ _Last updated 2026-12-31._
 | not an AI-native software company (US insurance quote-bind API/SaaS infra platform; AI is a stated secondary enhancement, not the core produ… | 1 |
 | not an AI-native software company (Kubernetes policy/governance platform; AI copilot is a bolted-on feature, not the core product) | 1 |
 | not an AI-native software company (India EOR/HR-services platform, not AI-core) | 1 |
+| not a software product company — Liza Health operates physical primary-care clinic sites (Cambridge/Worcester/Evanston) with its own physici… | 1 |
+| not a software product company — Alecto operates its own regulated consumer law firm (conveyancing etc.) and uses AI internally; it sells le… | 1 |
 | not AI-native: billing/payments infra (Stripe-style merchant-of-record) marketed to AI-native customers via an MCP/agent API, but no AI/ML c… | 1 |
 | not AI-native — reference/citation management SaaS tool for researchers, no meaningful AI/ML core | 1 |
 | not AI-native — grab-bag of small SaaS utilities (AI calculators, SEO tools, email deliverability tools, business calculators) using LLM API… | 1 |
@@ -1968,6 +1983,8 @@ _Last updated 2026-12-31._
 | not AI-native software: autonomous amphibious cargo aircraft manufacturer (Aspera Industries) - hardware/aerospace, permanent Gate 1 exclusi… | 1 |
 | not AI-native software — legal consultation/call-center marketplace (LOTS247 roadside legal assistance via on-call lawyers); AI described on… | 1 |
 | not AI-native software product per Gate 1 - core business is human-curated RLHF/SFT data labeling via a 1M+ contributor workforce (a service… | 1 |
+| not AI-native software company — billing/subscription infrastructure for AI-agent companies; the product itself (invoicing, pricing, margins… | 1 |
+| not AI-native software company — AI-assisted regtech/compliance platform whose own stated design principle is deterministic rule-based syste… | 1 |
 | not AI-native software company (on-demand manufacturing/CNC marketplace, hardware-adjacent) - Gate 1 fail | 1 |
 | not AI-native software - core product is an AI wearable device (Neo 1), hardware-first per Gate 1 wearables exclusion | 1 |
 | not AI-native software - Knit is a plain integrations/iPaaS platform (third-party API integrations for SaaS), no meaningful AI/ML core | 1 |
@@ -2071,6 +2088,7 @@ _Last updated 2026-12-31._
 | declining / negative signals — co-founder Ahmed Khan departed the company (reported by GeekWire, left 'last year' to start a new stealth sta… | 1 |
 | declining / negative signals — GitHub repo (gpt-pilot) confirmed no longer maintained, and a supply-chain credential-stealer was hidden in t… | 1 |
 | declining / negative signals (Glassdoor reviews report recent layoffs attributed to poor management, low morale and high turnover; also 434-… | 1 |
+| dead: shut down in June 2026 — GitHub repo archived, team stopped maintaining the open-source project and returned unused seed capital to in… | 1 |
 | dead: shut down / no longer active (deadpooled) | 1 |
 | dead: confirmed company shutdown -- Ragie's RAG-as-a-service platform ended July 19 2026, customers directed to export data by Jul 3 deadlin… | 1 |
 | dead: company announced it is shutting down in 2026, customers told to migrate off platform before service termination (per buildbetter.ai a… | 1 |
@@ -2192,6 +2210,7 @@ _Last updated 2026-12-31._
 | cannot support target comp — unfunded per Tracxn, Bengaluru-based, no revenue evidence found | 1 |
 | cannot support target comp — unfunded (per Tracxn), no revenue evidence found | 1 |
 | cannot support target comp — total funding ~M (Caplight; YC W26 accelerator + small seed, no corroborated General Catalyst/Nexus/PeakXV roun… | 1 |
+| cannot support target comp — total funding only ~$1.15M ($800K seed + $350K pre-seed), below the ~$2M threshold, and no revenue evidence dis… | 1 |
 | cannot support target comp — total funding $583K across 3 rounds since 2016, no revenue evidence found | 1 |
 | cannot support target comp — total funding $292K across 3 rounds (last round Nov 2020), 29 employees, no revenue evidence | 1 |
 | cannot support target comp — stealth, no disclosed funding round found; claims 'paying enterprise customers' but no verifiable revenue figur… | 1 |
@@ -2410,7 +2429,7 @@ _Last updated 2026-12-31._
 | investor:peak-xv-surge | Peak XV Surge AI cohort | 2026-12-30 | 5 | 29 |
 | network:iit-mandi-founders | IIT Mandi alumni-founded startups (warm intro — highest reply rate) | 2026-12-30 | 5 | 15 |
 | recency:india-funding-90d | Indian AI startups that raised in the last 90 days | 2026-12-31 | 5 | 31 |
-| recency:seed-90d | Seed rounds announced in the last 90 days | 2026-12-14 | 4 | 25 |
+| recency:seed-90d | Seed rounds announced in the last 90 days | 2026-12-31 | 5 | 43 |
 | theme:agent-infra | Agent infrastructure and orchestration | 2026-12-14 | 4 | 53 |
 | theme:devtools-cli | AI devtools, CLI and developer-workflow startups (maps to CLAI) | 2026-12-15 | 4 | 31 |
 | theme:iit-founders-global | IIT-founder-led AI startups in US and Europe | 2026-12-16 | 4 | 21 |
