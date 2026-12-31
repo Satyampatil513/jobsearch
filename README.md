@@ -1,10 +1,17 @@
 # Job search pipeline — results
 
-_Last updated 2026-12-30._
+_Last updated 2026-12-31._
 
-**1264** companies seen total — **659** enriched, **605** rejected, **0** still queued.
+**1269** companies seen total — **662** enriched, **607** rejected, **0** still queued.
 
 ## Outreach queue — email these
+
+### Session: 2026-12-31
+
+| Session | Score | Company | Who to contact | Angle |
+|---|---|---|---|---|
+| 2026-12-31 | 78.0 | Different (different.ai) |  | 1. Open with the Oct 20 2026 stealth exit and $48M General Catalyst-led seed - one of the largest India-linked AI seed rounds this year - an… |
+| 2026-12-31 | 62.0 | Ripik.ai (ripik.ai) | Pinak Dattaray, Founder & CEO - no verified email or LinkedIn URL found via find_contacts.py (no public GitHub presence) or web search in th… | 1. Open with the $14M Series B (Gaja Capital, Nov 30 2026) and the FY25 revenue growth (Rs 23.5 Cr, +92% YoY) as a concrete, recent signal. … |
 
 ### Session: 2026-12-30
 
@@ -769,6 +776,14 @@ _Last updated 2026-12-30._
 | 2026-08-17 | 47.0 | Steps AI (stepsai.co) | Reshmanth Jonnalagadda, Co-Founder. LinkedIn: https://ca.linkedin.com/in/reshmanth-jonnalagadda. No public email found - do not invent one. | 1. Open with: Steps AI ('AI Agents That Sell, Support, and Act') is a bootstrapped, 29-person agentic-AI product company with an open Softwa… |
 
 ## Ranked candidates
+
+### Session: 2026-12-31
+
+| Session | Tier | Score | Company | Domain | Location | Funding | Last round | Headcount | Sector | Risk flags | Careers |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-31 | B | 78.0 | Different | different.ai | San Francisco, with a stated team in Bengaluru | $48 million seed | $48M seed, announced Oct 20, 2026, led by General Catalyst with Lightspeed Venture Partners participating (also Together Fund, Haystack Vent… | unknown - company only exited stealth Oct 20 2026; too new for a reliable headcount figure | AI-first SaaS / B2B (marketing automation) | Searched explicitly for layoffs, down round, founder departure, failed raise - found none; company is brand new (launched 2 months before th… | unknown |
+| 2026-12-31 | C | 62.0 | Ripik.ai | ripik.ai | Noida, India | At least $14.5M total per AI Market Watch; $14M Series B tranche is the headline figure. Earlier CB Insights figure of $500K appears stale/o… | $14M Series B led by Gaja Capital, announced ~Nov 30 2026 (participation from existing investors Accel and Force Ventures) - source: yoursto… | Sources disagree: Wellfound lists 51-200, AI Market Watch lists 51-100, Apollo says 70+. Treat as roughly 50-100. | Applied AI in a vertical | Searched explicitly for layoffs, down round, founder departures, failed raise news - found none. Funding round is fresh (Nov 30 2026), not s… | unknown |
+| 2026-12-31 | C | 17.0 | mistEO | misteo.ai | Thiruvananthapuram, Kerala, India | Rs 18 crore (~$1.92-2.02M depending on conversion rate used; one tracker gives $1.92M, direct INR/USD conversion at ~Rs89/$ gives ~$2.02M - … | Rs 18 Cr seed round, announced ~Nov 12, 2026, led by MGF-Kavachh with Seafund and other investors participating - source: entrackr.com/snipp… | unknown | Applied AI in a vertical (climate-risk/insurance decision intelligence) - not in stated priority sectors, loosely fintech-adjacent | Searched for layoffs, down round, founder departure - found none, but overall public information on this company is thin (no LinkedIn, no co… | unknown - no official website/domain could be confirmed in this search pass; misteo.ai is a best-guess domain, not verified |
 
 ### Session: 2026-12-30
 
@@ -1931,6 +1946,7 @@ _Last updated 2026-12-30._
 | not an AI-native software company (fintech spend-investment app, no genuine AI/ML core found) | 1 |
 | not an AI-native software company (fabless semiconductor / AI chip hardware, HrdWyr builds AISoC edge chips — engineering hires are chip/sem… | 1 |
 | not an AI-native software company (fabless edge-AI semiconductor/chip hardware startup -- Gate 1 permanent exclusion) | 1 |
+| not an AI-native software company (edge-AI/camera hardware designed in-house for textile quality control - hardware-coupled product, fails G… | 1 |
 | not an AI-native software company (core product is bank-native asset-backed credit/card infrastructure for banks; agentic AI is an internal … | 1 |
 | not an AI-native software company (core product is a SEBI-registered stock broking/trading platform -- Series B, ex-Swiggy-CTO-founded; AI i… | 1 |
 | not an AI-native software company (biotech: gene-editing enzyme design with wet-lab validation, product is enzymes not software) | 1 |
@@ -2271,6 +2287,7 @@ _Last updated 2026-12-30._
 | cannot support target comp - confirmed total funding only ~INR 8Cr / $960K seed (Mar 2026), below the $2M bar; a single unverified third-par… | 1 |
 | cannot support target comp - company only days old (YC W26), funding unknown, no revenue evidence | 1 |
 | cannot support target comp - Series A confirmed (Crunchbase) with 8 institutional investors incl. Peak XV, Makers Fund, HF0, Soma Capital, b… | 1 |
+| cannot support target comp - 50K pre-seed, sub-M, team of 1-10, no revenue evidence | 1 |
 | cannot support target comp - 25K pre-seed only (2024), no revenue evidence found | 1 |
 | cannot support target comp - 00K-1.07M pre-seed only, no revenue evidence found | 1 |
 | cannot support target comp - 00K total raised (YC + angels), below M threshold, no revenue evidence | 1 |
@@ -2392,7 +2409,7 @@ _Last updated 2026-12-30._
 | investor:blume-india-quotient | Blume / India Quotient / Kae recent AI cheques | 2026-12-29 | 5 | 31 |
 | investor:peak-xv-surge | Peak XV Surge AI cohort | 2026-12-30 | 5 | 29 |
 | network:iit-mandi-founders | IIT Mandi alumni-founded startups (warm intro — highest reply rate) | 2026-12-30 | 5 | 15 |
-| recency:india-funding-90d | Indian AI startups that raised in the last 90 days | 2026-12-13 | 4 | 26 |
+| recency:india-funding-90d | Indian AI startups that raised in the last 90 days | 2026-12-31 | 5 | 31 |
 | recency:seed-90d | Seed rounds announced in the last 90 days | 2026-12-14 | 4 | 25 |
 | theme:agent-infra | Agent infrastructure and orchestration | 2026-12-14 | 4 | 53 |
 | theme:devtools-cli | AI devtools, CLI and developer-workflow startups (maps to CLAI) | 2026-12-15 | 4 | 31 |
