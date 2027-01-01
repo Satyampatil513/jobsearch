@@ -1,10 +1,23 @@
 # Job search pipeline — results
 
-_Last updated 2026-12-31._
+_Last updated 2027-01-01._
 
-**1287** companies seen total — **671** enriched, **613** rejected, **3** still queued.
+**1293** companies seen total — **679** enriched, **614** rejected, **0** still queued.
 
 ## Outreach queue — email these
+
+### Session: 2027-01-01
+
+| Session | Score | Company | Who to contact | Angle |
+|---|---|---|---|---|
+| 2027-01-01 | 69.0 | Almanac Health (almanac.health) | cyril@almanac.chat (published directly in the company's $10M-seed press release as the contact for interested candidates, source: businesswi… | 1. Open with the April 2026 $10M seed (F-Prime/General Catalyst/Lightspeed) and the fact they're actively hiring across engineering + AI res… |
+| 2027-01-01 | 53.0 | Solid (solid.tech) | Trevor Keith, Founder & CEO — no public email or confirmed LinkedIn URL found in research; recommend direct LinkedIn search. Never invented … | 1. Open with the very recent (Dec 17, 2026) $6M seed co-led by Glasswing/Runa with OpenAI/Nvidia angels, and the stated plan to grow enginee… |
+| 2027-01-01 | 52.0 | Aevius Labs (aevius.ai) | Rowland Pettit, Co-founder & CEO — no public email or confirmed LinkedIn URL found in research; recommend direct LinkedIn search. Never inve… | 1. Open with the November 2026 $22M Insight Partners-led seed, fresh out of stealth with an MGB pedigree. 2. Ask about an early backend/AI e… |
+| 2027-01-01 | 50.0 | Health Universe (healthuniverse.com) | Dan Caron, Founder & CEO — no public email or confirmed LinkedIn URL found in research; recommend direct LinkedIn search or the company care… | 1. Open with the March 2026 $6M Kleiner Perkins-led seed and the open Lead Engineer - AI Clinical Navigator role. 2. Ask about a backend/ful… |
+| 2027-01-01 | 43.0 | Kindo (kindo.ai) | Ron Williams, Co-founder & CEO, or Margaret Jennings, Co-founder (ex-OpenAI) — no public email or confirmed LinkedIn URL found in research; … | 1. Open with the Nov 2026 $30M round (Crosspoint/Forgepoint) and 800% YoY revenue growth. 2. Ask about a backend/platform engineering role o… |
+| 2027-01-01 | 38.0 | Orchestra (getorchestra.io) | Hugo Lu, CEO & co-founder — no public email found; no confirmed LinkedIn URL either (only a MotherDuck author-bio page). Recommend a direct … | 1. Open with the Agentic Control Plane / Orchestra Runtime launch and the 10x usage growth + $3.3M seed (Differential Ventures). 2. Ask abou… |
+| 2027-01-01 | 36.0 | Airrived (airrived.ai) | Anurag Gurtu, Co-founder & CEO — no public email or confirmed LinkedIn URL found in research; recommend direct LinkedIn search. Never invent… | 1. Open with the Agentic OS launch, the Gartner Cool Vendor recognition and the AWS/CTIB accelerator #1 ranking. 2. Ask about a backend/plat… |
+| 2027-01-01 | 34.0 | Epiminds (epiminds.com) | Elias Malm or Mo Elkhidir, Co-founders — no public email or confirmed LinkedIn URL found in research; recommend direct LinkedIn search. Neve… | 1. Open with the Lightspeed-led $6.6M seed and the multi-agent marketing thesis. 2. Ask about a backend/AI engineering role building the mul… |
 
 ### Session: 2026-12-31
 
@@ -780,6 +793,19 @@ _Last updated 2026-12-31._
 | 2026-08-17 | 47.0 | Steps AI (stepsai.co) | Reshmanth Jonnalagadda, Co-Founder. LinkedIn: https://ca.linkedin.com/in/reshmanth-jonnalagadda. No public email found - do not invent one. | 1. Open with: Steps AI ('AI Agents That Sell, Support, and Act') is a bootstrapped, 29-person agentic-AI product company with an open Softwa… |
 
 ## Ranked candidates
+
+### Session: 2027-01-01
+
+| Session | Tier | Score | Company | Domain | Location | Funding | Last round | Headcount | Sector | Risk flags | Careers |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2027-01-01 | B | 69.0 | Almanac Health | almanac.health | Boston, MA | ~$12M (( ~$2M pre-seed + $10M seed ) | $10M seed, announced 2026-04-22, led by F-Prime, with General Catalyst and Lightspeed Venture Partners (source: businesswire.com/news/home/2… | unknown (third-party aggregator 'Standout' lists 2, which looks stale/wrong given $12M raised and active hiring across engineering/AI resear… | Applied AI in a vertical | None found. Searched explicitly for layoffs, down round, shutdown, failed raise, founder departure — no negative signals surfaced. Funding r… | [link](https://jobs.generalcatalyst.com/companies/almanac-health) |
+| 2027-01-01 | C | 53.0 | Solid | solid.tech | San Francisco, CA | $6M (first disclosed round) | $6M seed, announced 2026-12-17, co-led by Glasswing Ventures and Runa Capital, with angel investors from OpenAI and Nvidia (source: silicona… | unknown | AI-native infrastructure and devtools | None found. Searched explicitly for layoffs/down-round/founder-departure signals; found none (round is only ~2 weeks old as of this run). No… | unknown |
+| 2027-01-01 | C | 52.0 | Aevius Labs | aevius.ai | Boston, MA (with open roles also listed in Bay Area and NYC) | $22M seed (total reported, though one source shows an earlier $900K pre-seed / $2M equity filing that may be folded into this figure — amoun… | $22M seed led by Insight Partners, announced ~2026-11-17/23 (source: siliconangle.com/2026/11/23/aevius-labs-launches-with-22m-to-bring-unde… | ~1-10 (two third-party aggregators agree on this range, consistent with a company just out of stealth) | Applied AI in a vertical | None found. Searched explicitly for layoffs/down-round/founder-departure signals; found none. Funding round (Nov 2026) is ~2 months old, not… | [link](https://www.fastaijobs.com/companies/aevius) |
+| 2027-01-01 | C | 50.0 | Health Universe | healthuniverse.com | San Francisco, CA | ~$9.5M total (per multiple outlets; one outlet mislabels this figure as a valuation, which looks like an error) | $6M seed, announced ~2026-03-19/20, led by Kleiner Perkins (source: mobihealthnews.com/news/exclusive-health-universe-raises-6m-ai-agents-me… | conflicting: Built In lists 19 employees; other aggregators show 1-10 or ~240(est.) — the 19 figure from Built In is used here as most speci… | Applied AI in a vertical | None found. Searched explicitly for layoffs, shutdown, negative signals for Health Universe in 2026 — no company-specific hits; only general… | [link](https://builtin.com/company/health-universe/jobs) |
+| 2027-01-01 | C | 43.0 | Kindo | kindo.ai | Los Angeles, CA | $57.6M total after this round (one conflicting aggregator lists $27.6M and another $88M — used the figure most outlets agree on) | $30M growth round, announced ~2026-11-12/19, co-led by Crosspoint Capital (Andre Fuetsch) and Forgepoint Capital (Ernie Bio), who join the b… | ~56 employees (per employbl.com listing, dated 'as of Oct 26' — treat as approximate) | AI-native infrastructure and devtools | None found. Searched explicitly for Kindo layoffs/struggles; one unrelated result ('reality hit kindes struggles...') referenced a different… | [link](https://kindo.ai/) |
+| 2027-01-01 | C | 38.0 | Orchestra | getorchestra.io | London, UK | $4.6M total ($1.3M pre-seed led by Moonfire + $3.3M seed) | $3.3M seed led by Differential Ventures (Moonfire also participated), reported around Sept 2026 alongside the Agentic Control Plane / Orches… | unknown | AI-native infrastructure and devtools | None found. Did not surface any layoffs/down-round/shutdown reports for Orchestra/getorchestra.io in searches; coverage is all positive (lau… | [link](https://www.getorchestra.io/) |
+| 2027-01-01 | C | 36.0 | Airrived | airrived.ai | Dublin, California, USA | $6.1M (one aggregator, Dealroom, separately lists an earlier $6.5M seed and $24M valuation that conflicts with the press-release figure — tr… | $6.1M seed, announced 2026-02-03, led by Cannage Capital with Inner Loop Capital, Plug and Play Ventures, Rebellion Ventures and angels (sou… | unknown | AI-native infrastructure and devtools | None found. Searched for layoffs/shutdown/down-round signals specific to Airrived; found none (a similarly-named but unrelated company, 'Arr… | [link](https://airrived.ai/) |
+| 2027-01-01 | C | 34.0 | Epiminds | epiminds.com | Stockholm, Sweden | $6.6M | $6.6M seed, announced ~2025-10-14, led by Lightspeed Venture Partners, with EWOR, Entourage and angel investors (including Booking.com's for… | unknown | Applied AI in a vertical | None found. Searched explicitly for layoffs/shutdown/down-round signals; found none. Flagged instead that the Oct 2025 seed is the only fund… | [link](https://www.epiminds.com/) |
 
 ### Session: 2026-12-31
 
@@ -2138,6 +2164,7 @@ _Last updated 2026-12-31._
 | cannot support target comp: total disclosed funding ~$1.2M pre-seed (Sept 2024, as Zivy before pivoting to Zoven), below the ~$2M threshold,… | 1 |
 | cannot support target comp: tiny pre-seed only, Rs 1.1 Cr (~$124K) led by PedalStart, no revenue evidence | 1 |
 | cannot support target comp: seed round only Rs 2.35 Cr (~$243-273K) led by Inflection Point Ventures, closed July 23 2026 (per entrackr.com/… | 1 |
+| cannot support target comp: pre-seed ~$1.36-1.79M (Dealroom/PitchBook, Jul 2026), below $2M Gate 3 threshold, no revenue evidence found | 1 |
 | cannot support target comp: pre-seed only, Rs 2.5 Cr (~$290K) raised July 2026 led by AJVC (per entrackr.com/snippets/alchemic-raises-rs-25-… | 1 |
 | cannot support target comp: pre-seed only ~INR 96 lakh (~$115k) led by Inflection Point Ventures, well under $2M Gate 3 threshold, no revenu… | 1 |
 | cannot support target comp: pre-seed $793K (Rs 7.5 Cr, June 23 2026) is below the $2M bar; company also claims via an unverified LinkedIn po… | 1 |
@@ -2430,7 +2457,7 @@ _Last updated 2026-12-31._
 | network:iit-mandi-founders | IIT Mandi alumni-founded startups (warm intro — highest reply rate) | 2026-12-30 | 5 | 15 |
 | recency:india-funding-90d | Indian AI startups that raised in the last 90 days | 2026-12-31 | 5 | 31 |
 | recency:seed-90d | Seed rounds announced in the last 90 days | 2026-12-31 | 5 | 43 |
-| theme:agent-infra | Agent infrastructure and orchestration | 2026-12-14 | 4 | 53 |
+| theme:agent-infra | Agent infrastructure and orchestration | 2027-01-01 | 5 | 59 |
 | theme:devtools-cli | AI devtools, CLI and developer-workflow startups (maps to CLAI) | 2026-12-15 | 4 | 31 |
 | theme:iit-founders-global | IIT-founder-led AI startups in US and Europe | 2026-12-16 | 4 | 21 |
 | theme:llm-eval | LLM eval and observability | 2026-12-17 | 4 | 57 |
