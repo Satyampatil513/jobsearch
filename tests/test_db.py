@@ -326,3 +326,304 @@ def test_init_is_idempotent(tmp_path):
     row = c.execute("SELECT * FROM companies WHERE domain = 'x.com'").fetchone()
     assert row is not None
     c.close()
+
+
+# ---------------------------------------------------------------------------
+# Bangalore list + triage framework
+# ---------------------------------------------------------------------------
+
+def _write_sources(path, rows):
+    import yaml
+    path.write_text(yaml.safe_dump({"sources": rows}), encoding="utf-8")
+
+
+def test_city_is_normalized_on_enqueue(conn):
+    db.enqueue(conn, "a.ai", city="Bengaluru")
+    assert conn.execute("SELECT city FROM companies").fetchone()["city"] == "bangalore"
+
+
+def test_triage_batch_puts_bangalore_first_and_limits(conn):
+    db.enqueue(conn, "remote.ai")
+    db.enqueue(conn, "blr1.ai", city="bangalore")
+    db.enqueue(conn, "blr2.ai", city="Bengaluru")
+    batch = [r["domain"] for r in db.triage_batch(conn, limit=2)]
+    assert batch == ["blr1.ai", "blr2.ai"]
+
+
+def test_triage_choose_and_skip(conn):
+    db.enqueue(conn, "good.ai", city="bangalore")
+    db.enqueue(conn, "meh.ai", city="bangalore")
+    assert db.triage(conn, "good.ai", choose=True, match=72, note="FastAPI + RAG") == "shortlisted"
+    assert db.triage(conn, "meh.ai", choose=False, match=30, note="Java-only infra") == "skipped"
+
+    good = conn.execute("SELECT * FROM companies WHERE domain='good.ai'").fetchone()
+    meh = conn.execute("SELECT * FROM companies WHERE domain='meh.ai'").fetchone()
+    assert good["skill_match"] == 72 and good["recheck_after"] is None
+    assert meh["reject_reason"] == "Java-only infra"
+    assert meh["recheck_after"] == (date.today() + timedelta(days=180)).isoformat()
+
+    assert [r["domain"] for r in db.research_batch(conn)] == ["good.ai"]
+    assert db.triage_batch(conn) == []  # both triaged, skip not yet due
+
+
+def test_triage_requires_note_and_valid_match(conn):
+    db.enqueue(conn, "x.ai")
+    with pytest.raises(ValueError):
+        db.triage(conn, "x.ai", choose=True, match=150, note="ok")
+    with pytest.raises(ValueError):
+        db.triage(conn, "x.ai", choose=True, match=60, note="  ")
+
+
+def test_skipped_company_returns_to_triage_after_recheck(conn):
+    db.enqueue(conn, "later.ai")
+    db.triage(conn, "later.ai", choose=False, match=40, note="thin overlap", recheck_in="0d")
+    assert [r["domain"] for r in db.triage_batch(conn)] == ["later.ai"]
+
+
+def test_research_batch_orders_by_skill_match(conn):
+    for d, m in [("a.ai", 55), ("b.ai", 90), ("c.ai", 70)]:
+        db.enqueue(conn, d)
+        db.triage(conn, d, choose=True, match=m, note="fit")
+    assert [r["domain"] for r in db.research_batch(conn)] == ["b.ai", "c.ai", "a.ai"]
+    db.record(conn, "b.ai", {"name": "B", "score": 70, "tier": "B"})
+    assert [r["domain"] for r in db.research_batch(conn)] == ["c.ai", "a.ai"]
+
+
+def test_queue_status_counts(conn):
+    db.enqueue(conn, "blr.ai", city="bangalore")
+    db.enqueue(conn, "eu.ai", city="berlin")
+    db.enqueue(conn, "s.ai")
+    db.triage(conn, "s.ai", choose=True, match=60, note="fit")
+    assert db.queue_status(conn) == {
+        "untriaged_bangalore": 1, "untriaged_other": 1, "shortlisted": 1}
+
+
+def test_sources_removed_from_yaml_are_retired(conn, tmp_path):
+    src = tmp_path / "sources.yaml"
+    _write_sources(src, [{"id": "list:a", "pool": "list", "label": "A"},
+                         {"id": "old:space", "pool": "other", "label": "S"}])
+    db.sync_sources(conn, src)
+    _write_sources(src, [{"id": "list:a", "pool": "list", "label": "A"}])
+    result = db.sync_sources(conn, src)
+    assert result["retired"] == ["old:space"]
+    picked = db.get_stale_sources(conn, n=5, touch=False)
+    assert [s["source"] for s in picked] == ["list:a"]
+
+
+def test_stale_source_filters_by_pool(conn, tmp_path):
+    src = tmp_path / "sources.yaml"
+    _write_sources(src, [{"id": "list:a", "pool": "list"}, {"id": "theme:b", "pool": "other"}])
+    db.sync_sources(conn, src)
+    assert [s["source"] for s in db.get_stale_sources(conn, pool="other", touch=False)] == ["theme:b"]
+
+
+def test_every_days_holds_back_pool_scanned_recently(conn, tmp_path):
+    src = tmp_path / "sources.yaml"
+    _write_sources(src, [{"id": "theme:a", "pool": "other"}, {"id": "theme:b", "pool": "other"}])
+    db.sync_sources(conn, src)
+    first = db.get_stale_sources(conn, pool="other", every_days=7)
+    assert len(first) == 1
+    assert db.get_stale_sources(conn, pool="other", every_days=7) == []
+
+
+def test_invalid_pool_is_rejected(conn, tmp_path):
+    src = tmp_path / "sources.yaml"
+    _write_sources(src, [{"id": "x", "pool": "bogus"}])
+    with pytest.raises(ValueError):
+        db.sync_sources(conn, src)
+
+
+def test_set_cursor(conn, tmp_path):
+    src = tmp_path / "sources.yaml"
+    _write_sources(src, [{"id": "list:a", "pool": "list"}])
+    db.sync_sources(conn, src)
+    db.set_cursor(conn, "list:a", "page 4 of 31")
+    assert db.get_stale_sources(conn, touch=False)[0]["cursor"] == "page 4 of 31"
+    with pytest.raises(ValueError):
+        db.set_cursor(conn, "nope", "x")
+
+
+def test_old_db_without_new_columns_is_migrated(tmp_path):
+    import sqlite3
+    p = tmp_path / "old.db"
+    c = sqlite3.connect(p)
+    c.execute("CREATE TABLE companies (domain TEXT PRIMARY KEY, name TEXT, status TEXT)")
+    c.execute("CREATE TABLE search_log (source TEXT PRIMARY KEY, label TEXT, "
+              "last_run_at TEXT, runs INTEGER DEFAULT 0, found_new INTEGER DEFAULT 0)")
+    c.execute("INSERT INTO search_log (source) VALUES ('legacy')")
+    c.commit(); c.close()
+    assert db.main(["--db", str(p), "queue"]) == 0
+    c = db.get_connection(p)
+    row = c.execute("SELECT pool, active FROM search_log").fetchone()
+    assert (row["pool"], row["active"]) == ("other", 1)
+
+
+# ---------------------------------------------------------------------------
+# Outreach tracking: drafts, Notion status, report
+# ---------------------------------------------------------------------------
+
+def _enriched(conn, domain, score=50, flag=1, name=None):
+    db.enqueue(conn, domain, name=name or domain)
+    db.record(conn, domain, {"name": name or domain, "score": score, "tier": "B",
+                             "outreach_flag": flag, "outreach_contact": "Jane, CEO"})
+
+
+def test_new_columns_exist_and_migrate_on_old_db(tmp_path):
+    import sqlite3
+    path = tmp_path / "old.db"
+    raw = sqlite3.connect(path)
+    raw.execute("CREATE TABLE companies (domain TEXT PRIMARY KEY, name TEXT)")
+    raw.commit()
+    raw.close()
+    c = db.get_connection(path)
+    applied = db.apply_migrations(c)
+    cols = {r["name"] for r in c.execute("PRAGMA table_info(companies)")}
+    c.close()
+    assert {"notion_page_id", "outreach_status", "outreach_draft", "drafted_at"} <= cols
+    assert "companies.notion_page_id" in applied
+
+
+def test_draft_columns_not_writable_via_record(conn):
+    _enriched(conn, "a.com")
+    db.record(conn, "a.com", {"outreach_draft": "sneaky", "outreach_status": "Closed"})
+    row = conn.execute("SELECT * FROM companies WHERE domain='a.com'").fetchone()
+    assert row["outreach_draft"] is None and row["outreach_status"] is None
+
+
+def test_draft_batch_filters_and_orders(conn):
+    _enriched(conn, "low.com", score=40)
+    _enriched(conn, "high.com", score=90)
+    _enriched(conn, "noflag.com", score=95, flag=0)
+    _enriched(conn, "drafted.com", score=80)
+    _enriched(conn, "contacted.com", score=85)
+    _enriched(conn, "tocontact.com", score=60)
+    db.set_draft(conn, "drafted.com", "hi")
+    db.apply_outreach_status(conn, "contacted.com", "Contacted")
+    db.apply_outreach_status(conn, "tocontact.com", "To contact")
+    db.enqueue(conn, "cand.com")  # not enriched
+    got = [r["domain"] for r in db.draft_batch(conn, limit=10)]
+    assert got == ["high.com", "tocontact.com", "low.com"]
+    assert [r["domain"] for r in db.draft_batch(conn, limit=1)] == ["high.com"]
+
+
+def test_set_draft_stores_text_and_date_and_rejects_empty(conn):
+    _enriched(conn, "a.com")
+    db.set_draft(conn, "a.com", "  Hello there  ")
+    row = conn.execute("SELECT * FROM companies WHERE domain='a.com'").fetchone()
+    assert row["outreach_draft"] == "Hello there"
+    assert row["drafted_at"] == db.today()
+    with pytest.raises(ValueError):
+        db.set_draft(conn, "a.com", "   \n")
+    with pytest.raises(db.UnknownDomainError):
+        db.set_draft(conn, "nope.com", "x")
+
+
+def test_cli_draft_batch_and_set_draft(db_path, tmp_path):
+    c = db.get_connection(db_path)
+    _enriched(c, "a.com")
+    c.close()
+    script = Path(db.__file__)
+    f = tmp_path / "d.txt"
+    f.write_text("message body")
+    r = subprocess.run([sys.executable, str(script), "--db", str(db_path), "set-draft",
+                        "a.com", "--file", str(f)], capture_output=True, text=True)
+    assert r.returncode == 0, r.stderr
+    f.write_text("")
+    r = subprocess.run([sys.executable, str(script), "--db", str(db_path), "set-draft",
+                        "a.com", "--file", str(f)], capture_output=True, text=True)
+    assert r.returncode == 1
+    r = subprocess.run([sys.executable, str(script), "--db", str(db_path), "draft-batch"],
+                       capture_output=True, text=True)
+    assert r.returncode == 0 and r.stdout.strip() == "[]"
+
+
+def test_notion_push_rows_and_page_id(conn):
+    _enriched(conn, "flag.com")
+    _enriched(conn, "noflag.com", flag=0)
+    _enriched(conn, "synced.com", flag=0)
+    db.enqueue(conn, "cand.com")
+    db.set_notion_page_id(conn, "synced.com", "page-1")
+    got = {r["domain"] for r in db.notion_push_rows(conn)}
+    assert got == {"flag.com", "synced.com"}
+    assert db.domain_for_notion_page(conn, "page-1") == "synced.com"
+    assert db.domain_for_notion_page(conn, "zzz") is None
+
+
+def test_apply_status_contacted_sets_dates_once(conn):
+    _enriched(conn, "a.com")
+    conn.execute("UPDATE companies SET applied_at='2026-01-01', followup_due=NULL "
+                 "WHERE domain='a.com'")
+    conn.commit()
+    db.apply_outreach_status(conn, "a.com", "Contacted")
+    row = conn.execute("SELECT * FROM companies WHERE domain='a.com'").fetchone()
+    assert row["outreach_status"] == "Contacted"
+    assert row["applied_at"] == "2026-01-01"  # not overwritten
+    assert row["followup_due"] == (date.today() + timedelta(days=7)).isoformat()
+    assert row["outcome"] is None
+
+
+def test_apply_status_first_transition_sets_applied_at(conn):
+    _enriched(conn, "a.com")
+    res = db.apply_outreach_status(conn, "a.com", "Contacted")
+    assert res["changed"] is True
+    row = conn.execute("SELECT * FROM companies WHERE domain='a.com'").fetchone()
+    assert row["applied_at"] == db.today()
+    assert db.apply_outreach_status(conn, "a.com", "Contacted")["changed"] is False
+
+
+@pytest.mark.parametrize("status", ["Replied", "Interview", "Closed"])
+def test_apply_status_later_writes_outcome(conn, status):
+    _enriched(conn, "a.com")
+    db.apply_outreach_status(conn, "a.com", status)
+    row = conn.execute("SELECT * FROM companies WHERE domain='a.com'").fetchone()
+    assert row["outcome"] == status
+    assert row["applied_at"] == db.today()
+    assert row["followup_due"] is not None
+
+
+def test_apply_status_backwards_keeps_applied_at(conn):
+    _enriched(conn, "a.com")
+    db.apply_outreach_status(conn, "a.com", "Replied")
+    db.apply_outreach_status(conn, "a.com", "To contact")
+    row = conn.execute("SELECT * FROM companies WHERE domain='a.com'").fetchone()
+    assert row["outreach_status"] == "To contact"
+    assert row["applied_at"] == db.today()
+    assert row["outcome"] is None  # the outcome this function wrote is cleared
+
+
+def test_apply_status_to_contact_does_not_set_dates_or_clobber_manual_outcome(conn):
+    _enriched(conn, "a.com")
+    db.apply_outreach_status(conn, "a.com", "To contact")
+    row = conn.execute("SELECT * FROM companies WHERE domain='a.com'").fetchone()
+    assert row["applied_at"] is None and row["followup_due"] is None
+    conn.execute("UPDATE companies SET outcome='rejected by email' WHERE domain='a.com'")
+    db.apply_outreach_status(conn, "a.com", "Contacted")
+    row = conn.execute("SELECT * FROM companies WHERE domain='a.com'").fetchone()
+    assert row["outcome"] == "rejected by email"
+
+
+def test_apply_status_rejects_unknown_status_and_domain(conn):
+    _enriched(conn, "a.com")
+    with pytest.raises(ValueError):
+        db.apply_outreach_status(conn, "a.com", "Ghosted")
+    with pytest.raises(db.UnknownDomainError):
+        db.apply_outreach_status(conn, "nope.com", "Contacted")
+
+
+def test_report_splits_queue_and_in_progress(conn):
+    _enriched(conn, "fresh.com", name="Fresh Co")
+    _enriched(conn, "done.com", name="Done Co")
+    _enriched(conn, "todo.com", name="Todo Co")
+    db.apply_outreach_status(conn, "done.com", "Interview")
+    db.apply_outreach_status(conn, "todo.com", "To contact")
+    md = db.generate_report(conn)
+    queue = md.split("## Outreach queue")[1].split("## In progress")[0]
+    assert "Fresh Co" in queue and "Todo Co" in queue and "Done Co" not in queue
+    progress = md.split("## In progress")[1].split("## Ranked candidates")[0]
+    assert "Done Co" in progress and "Interview" in progress
+    assert (date.today() + timedelta(days=7)).isoformat() in progress
+
+
+def test_report_without_in_progress_has_no_section(conn):
+    _enriched(conn, "fresh.com")
+    assert "## In progress" not in db.generate_report(conn)

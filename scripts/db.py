@@ -93,6 +93,9 @@ CREATE TABLE IF NOT EXISTS companies (
     reject_reason   TEXT,
     recheck_after   TEXT,
     discovered_via  TEXT,
+    city            TEXT,
+    skill_match     REAL,
+    triage_note     TEXT,
     first_seen      TEXT DEFAULT CURRENT_TIMESTAMP,
     last_verified   TEXT,
 
@@ -133,7 +136,12 @@ CREATE TABLE IF NOT EXISTS companies (
     contact         TEXT,
     followup_due    TEXT,
     outcome         TEXT,
-    notes           TEXT
+    notes           TEXT,
+
+    notion_page_id  TEXT,
+    outreach_status TEXT,
+    outreach_draft  TEXT,
+    drafted_at      TEXT
 );
 
 CREATE TABLE IF NOT EXISTS search_log (
@@ -141,7 +149,10 @@ CREATE TABLE IF NOT EXISTS search_log (
     label       TEXT,
     last_run_at TEXT,
     runs        INTEGER DEFAULT 0,
-    found_new   INTEGER DEFAULT 0
+    found_new   INTEGER DEFAULT 0,
+    pool        TEXT DEFAULT 'other',
+    active      INTEGER DEFAULT 1,
+    cursor      TEXT
 );
 
 CREATE INDEX IF NOT EXISTS idx_status ON companies(status);
@@ -160,6 +171,7 @@ RECORD_FIELDS = {
     "product_desc", "is_hiring", "open_roles", "min_experience",
     "careers_url", "job_links", "founder_li", "eng_lead_li", "recent_news",
     "risk_flags", "outreach_flag", "outreach_contact", "outreach_angle", "source_urls",
+    "city",
 }
 
 # Columns added after the initial schema shipped. `CREATE TABLE IF NOT EXISTS` will not
@@ -167,7 +179,38 @@ RECORD_FIELDS = {
 MIGRATIONS = [
     ("companies", "outreach_contact", "TEXT"),
     ("companies", "risk_flags", "TEXT"),
+    ("companies", "city", "TEXT"),
+    ("companies", "skill_match", "REAL"),
+    ("companies", "triage_note", "TEXT"),
+    ("companies", "notion_page_id", "TEXT"),
+    ("companies", "outreach_status", "TEXT"),
+    ("companies", "outreach_draft", "TEXT"),
+    ("companies", "drafted_at", "TEXT"),
+    ("search_log", "pool", "TEXT DEFAULT 'other'"),
+    ("search_log", "active", "INTEGER DEFAULT 1"),
+    ("search_log", "cursor", "TEXT"),
 ]
+
+# Discovery pools (config/sources.yaml `pool:`). `list` sources walk exhaustive
+# Bangalore startup directories; `other` is the occasional non-Bangalore rotation.
+POOLS = ("list", "other")
+
+# Company lifecycle:
+#   candidate --triage choose--> shortlisted --record--> enriched
+#             --triage skip----> skipped  (not a skill fit; recheck_after TTL)
+#             --reject---------> rejected (hard/soft filters, unchanged)
+TRIAGE_SKIP_DEFAULT_TTL = "180d"
+
+CITY_ALIASES = {"bengaluru": "bangalore", "blr": "bangalore", "bangalore": "bangalore"}
+
+
+def normalize_city(raw: Optional[str]) -> Optional[str]:
+    if raw is None:
+        return None
+    s = raw.strip().lower()
+    if not s:
+        return None
+    return CITY_ALIASES.get(s, s)
 
 EXPORT_COLUMNS = [
     "domain", "name", "tier", "score", "score_rationale",
@@ -215,7 +258,7 @@ def apply_migrations(conn: sqlite3.Connection) -> list[str]:
     applied = []
     for table, column, coltype in MIGRATIONS:
         existing = {r["name"] for r in conn.execute(f"PRAGMA table_info({table})")}
-        if column not in existing:
+        if existing and column not in existing:  # empty = table not created yet
             conn.execute(f"ALTER TABLE {table} ADD COLUMN {column} {coltype}")
             applied.append(f"{table}.{column}")
     if applied:
@@ -229,32 +272,78 @@ def init_db(conn: sqlite3.Connection, sources_path: Optional[Path] = None) -> di
     migrated = apply_migrations(conn)
 
     sources_path = sources_path or DEFAULT_SOURCES_PATH
-    seeded = 0
-    if sources_path.exists():
-        import yaml  # local import: only needed for init
-        with open(sources_path, "r", encoding="utf-8") as f:
-            data = yaml.safe_load(f) or {}
-        for src in data.get("sources", []):
-            cur = conn.execute(
-                "INSERT OR IGNORE INTO search_log (source, label) VALUES (?, ?)",
-                (src["id"], src.get("label", "")),
-            )
-            if cur.rowcount:
-                seeded += 1
-        conn.commit()
+    synced = sync_sources(conn, sources_path)
 
     return {"schema": "created", "migrations_applied": migrated,
-            "sources_seeded": seeded, "sources_file_found": sources_path.exists()}
+            "sources_seeded": synced["added"], "sources_retired": synced["retired"],
+            "sources_file_found": sources_path.exists()}
 
 
-def get_stale_sources(conn: sqlite3.Connection, n: int = 1, touch: bool = True) -> list[dict]:
+def sync_sources(conn: sqlite3.Connection, sources_path: Path) -> dict:
+    """
+    Make search_log match sources.yaml: add new ids, refresh label/pool, and mark
+    ids no longer in the file inactive. Inactive sources keep their history but are
+    never picked by stale-source — removing a row from the YAML retires it.
+    No-op if the file is missing (keeps tests and ad-hoc dbs working).
+    """
+    if not sources_path.exists():
+        return {"added": 0, "retired": []}
+    import yaml  # local import: only needed when syncing
+    with open(sources_path, "r", encoding="utf-8") as f:
+        data = yaml.safe_load(f) or {}
+    wanted = {}
+    for src in data.get("sources", []):
+        pool = src.get("pool", "other")
+        if pool not in POOLS:
+            raise ValueError(f"source {src['id']!r}: pool must be one of {POOLS}, got {pool!r}")
+        wanted[src["id"]] = (src.get("label", ""), pool)
+    added = 0
+    for sid, (label, pool) in wanted.items():
+        cur = conn.execute(
+            "INSERT OR IGNORE INTO search_log (source, label, pool) VALUES (?, ?, ?)",
+            (sid, label, pool),
+        )
+        added += cur.rowcount
+        conn.execute(
+            "UPDATE search_log SET label = ?, pool = ?, active = 1 WHERE source = ?",
+            (label, pool, sid),
+        )
+    retired = [
+        r["source"] for r in conn.execute("SELECT source FROM search_log WHERE active = 1")
+        if r["source"] not in wanted
+    ]
+    for sid in retired:
+        conn.execute("UPDATE search_log SET active = 0 WHERE source = ?", (sid,))
+    conn.commit()
+    return {"added": added, "retired": retired}
+
+
+def get_stale_sources(conn: sqlite3.Connection, n: int = 1, touch: bool = True,
+                      pool: Optional[str] = None, every_days: Optional[int] = None) -> list[dict]:
+    """
+    Least-recently-scanned active sources, optionally within one pool.
+    every_days: return [] if any source in the pool ran within the last N days —
+    used to scan the `other` pool only occasionally.
+    """
+    where = "active = 1"
+    params: list[Any] = []
+    if pool:
+        where += " AND pool = ?"
+        params.append(pool)
+    if every_days:
+        latest = conn.execute(
+            f"SELECT MAX(last_run_at) AS m FROM search_log WHERE {where}", params
+        ).fetchone()["m"]
+        cutoff = (date.today() - timedelta(days=every_days)).isoformat()
+        if latest is not None and latest > cutoff:
+            return []
     rows = conn.execute(
-        """
-        SELECT * FROM search_log
+        f"""
+        SELECT * FROM search_log WHERE {where}
         ORDER BY (last_run_at IS NOT NULL), last_run_at ASC, source ASC
         LIMIT ?
         """,
-        (n,),
+        params + [n],
     ).fetchall()
     result = [dict(r) for r in rows]
     if touch:
@@ -288,15 +377,23 @@ def filter_new(conn: sqlite3.Connection, domains: Iterable[str]) -> list[str]:
     return [d for d in ordered if d not in existing]
 
 
+def set_cursor(conn: sqlite3.Connection, source: str, cursor: str) -> None:
+    """Remember where a list scan stopped (page, letter, date) so the next scan resumes."""
+    cur = conn.execute("UPDATE search_log SET cursor = ? WHERE source = ?", (cursor, source))
+    if cur.rowcount == 0:
+        raise ValueError(f"unknown source: {source}")
+    conn.commit()
+
+
 def enqueue(conn: sqlite3.Connection, domain: str, name: Optional[str] = None,
-            via: Optional[str] = None) -> bool:
+            via: Optional[str] = None, city: Optional[str] = None) -> bool:
     d = normalize_domain(domain)
     if not d:
         raise ValueError(f"cannot normalize domain from {domain!r}")
     cur = conn.execute(
-        "INSERT OR IGNORE INTO companies (domain, name, status, discovered_via) "
-        "VALUES (?, ?, 'candidate', ?)",
-        (d, name, via),
+        "INSERT OR IGNORE INTO companies (domain, name, status, discovered_via, city) "
+        "VALUES (?, ?, 'candidate', ?, ?)",
+        (d, name, via, normalize_city(city)),
     )
     inserted = cur.rowcount > 0
     if inserted and via:
@@ -308,6 +405,7 @@ def enqueue(conn: sqlite3.Connection, domain: str, name: Optional[str] = None,
 
 
 def next_batch(conn: sqlite3.Connection, limit: int = 15) -> list[dict]:
+    """Legacy pre-triage queue. The pipeline now uses triage_batch + research_batch."""
     rows = conn.execute(
         """
         SELECT * FROM companies
@@ -319,6 +417,72 @@ def next_batch(conn: sqlite3.Connection, limit: int = 15) -> list[dict]:
         (today(), limit),
     ).fetchall()
     return [dict(r) for r in rows]
+
+
+def triage_batch(conn: sqlite3.Connection, limit: int = 10) -> list[dict]:
+    """
+    Companies waiting for the quick skill-match check: untriaged candidates (Bangalore
+    first, then oldest), plus skipped/rejected rows whose recheck date has passed.
+    """
+    rows = conn.execute(
+        """
+        SELECT * FROM companies
+        WHERE status = 'candidate'
+           OR (status IN ('rejected', 'skipped')
+               AND recheck_after IS NOT NULL AND recheck_after <= ?)
+        ORDER BY (status = 'candidate') DESC,
+                 (COALESCE(city, '') = 'bangalore') DESC,
+                 first_seen ASC
+        LIMIT ?
+        """,
+        (today(), limit),
+    ).fetchall()
+    return [dict(r) for r in rows]
+
+
+def triage(conn: sqlite3.Connection, domain: str, choose: bool, match: float,
+           note: str, recheck_in: Optional[str] = None, name: Optional[str] = None,
+           city: Optional[str] = None) -> str:
+    """Choose (-> shortlisted, gets full research) or skip (-> skipped, with TTL)."""
+    d = _require_exists(conn, domain)
+    if not 0 <= match <= 100:
+        raise ValueError(f"skill match must be 0-100, got {match}")
+    if not note or not note.strip():
+        raise ValueError("triage needs a note saying why")
+    status = "shortlisted" if choose else "skipped"
+    recheck_after = None if choose else parse_ttl(recheck_in or TRIAGE_SKIP_DEFAULT_TTL)
+    conn.execute(
+        "UPDATE companies SET status = ?, skill_match = ?, triage_note = ?, "
+        "reject_reason = ?, recheck_after = ?, "
+        "name = COALESCE(?, name), city = COALESCE(?, city) WHERE domain = ?",
+        (status, match, note.strip(), None if choose else note.strip(), recheck_after,
+         name, normalize_city(city), d),
+    )
+    conn.commit()
+    return status
+
+
+def research_batch(conn: sqlite3.Connection, limit: Optional[int] = None) -> list[dict]:
+    """Shortlisted companies awaiting full research, best skill match first."""
+    sql = ("SELECT * FROM companies WHERE status = 'shortlisted' "
+           "ORDER BY skill_match DESC, first_seen ASC")
+    params: list[Any] = []
+    if limit:
+        sql += " LIMIT ?"
+        params.append(limit)
+    return [dict(r) for r in conn.execute(sql, params).fetchall()]
+
+
+def queue_status(conn: sqlite3.Connection) -> dict:
+    """How much work is waiting — the skill uses this to decide whether to scan a list."""
+    q = lambda sql: conn.execute(sql).fetchone()[0]  # noqa: E731
+    return {
+        "untriaged_bangalore": q("SELECT COUNT(*) FROM companies WHERE status = 'candidate' "
+                                 "AND city = 'bangalore'"),
+        "untriaged_other": q("SELECT COUNT(*) FROM companies WHERE status = 'candidate' "
+                             "AND COALESCE(city, '') != 'bangalore'"),
+        "shortlisted": q("SELECT COUNT(*) FROM companies WHERE status = 'shortlisted'"),
+    }
 
 
 class UnknownDomainError(LookupError):
@@ -408,6 +572,99 @@ def followups_due(conn: sqlite3.Connection) -> list[dict]:
     return [dict(r) for r in rows]
 
 
+# ---------------------------------------------------------------------------
+# Outreach tracking (Notion sync + drafts)
+# ---------------------------------------------------------------------------
+
+OUTREACH_STATUSES = ("To contact", "Contacted", "Replied", "Interview", "Closed")
+# Statuses that mean the user has acted on the company.
+OUTREACH_ACTIVE = OUTREACH_STATUSES[1:]
+FOLLOWUP_DAYS = 7
+
+
+def draft_batch(conn: sqlite3.Connection, limit: int = 5) -> list[dict]:
+    """Enriched outreach targets with no draft yet and not yet contacted, best score first."""
+    rows = conn.execute(
+        """
+        SELECT * FROM companies
+        WHERE status = 'enriched' AND outreach_flag = 1
+          AND (outreach_draft IS NULL OR TRIM(outreach_draft) = '')
+          AND (outreach_status IS NULL OR outreach_status = 'To contact')
+        ORDER BY score DESC, first_seen ASC
+        LIMIT ?
+        """,
+        (limit,),
+    ).fetchall()
+    return [dict(r) for r in rows]
+
+
+def set_draft(conn: sqlite3.Connection, domain: str, text: str) -> str:
+    d = _require_exists(conn, domain)
+    if text is None or not text.strip():
+        raise ValueError("draft text is empty")
+    conn.execute(
+        "UPDATE companies SET outreach_draft = ?, drafted_at = ? WHERE domain = ?",
+        (text.strip(), today(), d),
+    )
+    conn.commit()
+    return d
+
+
+def notion_push_rows(conn: sqlite3.Connection) -> list[dict]:
+    """Rows to mirror into Notion: enriched outreach targets, plus anything already synced."""
+    rows = conn.execute(
+        """
+        SELECT * FROM companies
+        WHERE (status IN ('enriched', 'applied') AND outreach_flag = 1)
+           OR notion_page_id IS NOT NULL
+        ORDER BY score DESC
+        """
+    ).fetchall()
+    return [dict(r) for r in rows]
+
+
+def set_notion_page_id(conn: sqlite3.Connection, domain: str, page_id: str) -> None:
+    d = _require_exists(conn, domain)
+    conn.execute("UPDATE companies SET notion_page_id = ? WHERE domain = ?", (page_id, d))
+    conn.commit()
+
+
+def domain_for_notion_page(conn: sqlite3.Connection, page_id: str) -> Optional[str]:
+    row = conn.execute(
+        "SELECT domain FROM companies WHERE notion_page_id = ?", (page_id,)).fetchone()
+    return row["domain"] if row else None
+
+
+def apply_outreach_status(conn: sqlite3.Connection, domain: str, status: str) -> dict:
+    """
+    Apply a status read back from Notion. The user owns Status, so it is stored as given.
+    First move to Contacted or later sets applied_at (if null) and followup_due (+7d, if
+    null). Replied/Interview/Closed also write outcome. Moving back to To contact or
+    Contacted never erases applied_at/followup_due; it only clears an outcome that this
+    function wrote earlier.
+    """
+    d = _require_exists(conn, domain)
+    if status not in OUTREACH_STATUSES:
+        raise ValueError(f"unknown outreach status {status!r}; expected one of {OUTREACH_STATUSES}")
+    row = conn.execute("SELECT * FROM companies WHERE domain = ?", (d,)).fetchone()
+    updates: dict[str, Any] = {"outreach_status": status}
+    if status in OUTREACH_ACTIVE:
+        if not row["applied_at"]:
+            updates["applied_at"] = today()
+        if not row["followup_due"]:
+            updates["followup_due"] = (date.today() + timedelta(days=FOLLOWUP_DAYS)).isoformat()
+    if status in ("Replied", "Interview", "Closed"):
+        updates["outcome"] = status
+    elif row["outcome"] in OUTREACH_STATUSES:
+        updates["outcome"] = None
+    changed = row["outreach_status"] != status
+    set_clause = ", ".join(f"{k} = ?" for k in updates)
+    conn.execute(f"UPDATE companies SET {set_clause} WHERE domain = ?",
+                 list(updates.values()) + [d])
+    conn.commit()
+    return {"domain": d, "status": status, "changed": changed}
+
+
 def export_csv(conn: sqlite3.Connection, tiers: list[str], out_path: Path) -> int:
     placeholders = ",".join("?" * len(tiers))
     rows = conn.execute(
@@ -436,7 +693,8 @@ def get_stats(conn: sqlite3.Connection) -> dict:
             "WHERE tier IS NOT NULL AND status IN ('enriched', 'applied') GROUP BY tier"
         )
     }
-    sources = [dict(r) for r in conn.execute("SELECT * FROM search_log ORDER BY source ASC")]
+    sources = [dict(r) for r in conn.execute(
+        "SELECT * FROM search_log WHERE active = 1 ORDER BY pool ASC, source ASC")]
     return {"by_status": by_status, "by_tier": by_tier, "sources": sources}
 
 
@@ -481,12 +739,16 @@ def generate_report(conn: sqlite3.Connection) -> str:
         f"**{sum(stats['by_status'].values())}** companies seen total — "
         f"**{stats['by_status'].get('enriched', 0) + stats['by_status'].get('applied', 0)}** enriched, "
         f"**{stats['by_status'].get('rejected', 0)}** rejected, "
-        f"**{stats['by_status'].get('candidate', 0)}** still queued.",
+        f"**{stats['by_status'].get('skipped', 0)}** skipped at triage (not a skill fit), "
+        f"**{stats['by_status'].get('shortlisted', 0)}** shortlisted for research, "
+        f"**{stats['by_status'].get('candidate', 0)}** still to triage.",
         "",
         "## Outreach queue — email these",
         "",
     ]
-    outreach = [r for r in ranked if r["outreach_flag"]]
+    in_progress = [r for r in ranked if r["outreach_status"] in OUTREACH_ACTIVE]
+    outreach = [r for r in ranked
+                if r["outreach_flag"] and r["outreach_status"] not in OUTREACH_ACTIVE]
     if outreach:
         for session, rows in _group_by_session(outreach):
             lines.append(f"### Session: {session}")
@@ -503,6 +765,14 @@ def generate_report(conn: sqlite3.Connection) -> str:
             lines.append("")
     else:
         lines.append("_No outreach targets flagged yet._")
+    if in_progress:
+        lines += ["", "## In progress", "", "| Company | Status | Follow-up due |", "|---|---|---|"]
+        for r in sorted(in_progress, key=lambda r: (r["followup_due"] or "9999", r["domain"])):
+            lines.append(
+                f"| {_md_escape(r['name'] or r['domain'])} | {_md_escape(r['outreach_status'])} | "
+                f"{_md_escape(r['followup_due']) or '—'} |"
+            )
+        lines.append("")
     lines += [
         "## Ranked candidates",
         "",
@@ -541,12 +811,13 @@ def generate_report(conn: sqlite3.Connection) -> str:
     else:
         lines.append("_No rejections yet._")
     lines += ["", "## Sources scanned", ""]
-    lines.append("| Source | Label | Last scanned | Runs | New found |")
-    lines.append("|---|---|---|---|---|")
+    lines.append("| Pool | Source | Label | Last scanned | Runs | New found | Resume from |")
+    lines.append("|---|---|---|---|---|---|---|")
     for s in stats["sources"]:
         lines.append(
-            f"| {_md_escape(s['source'])} | {_md_escape(s['label'])} | "
-            f"{_md_escape(s['last_run_at']) or 'never'} | {s['runs']} | {s['found_new']} |"
+            f"| {_md_escape(s['pool'])} | {_md_escape(s['source'])} | {_md_escape(s['label'])} | "
+            f"{_md_escape(s['last_run_at']) or 'never'} | {s['runs']} | {s['found_new']} | "
+            f"{_md_escape(s['cursor']) or '—'} |"
         )
     return "\n".join(lines) + "\n"
 
@@ -571,6 +842,10 @@ def build_parser() -> argparse.ArgumentParser:
 
     sp = sub.add_parser("stale-source")
     sp.add_argument("--n", type=int, default=1)
+    sp.add_argument("--pool", choices=POOLS)
+    sp.add_argument("--every-days", type=int,
+                    help="return nothing if any source in the pool ran within N days")
+    sp.add_argument("--sources", type=Path, default=DEFAULT_SOURCES_PATH)
     sp.add_argument("--no-touch", action="store_true",
                      help="don't update last_run_at/runs (for inspection only)")
 
@@ -581,6 +856,37 @@ def build_parser() -> argparse.ArgumentParser:
     sp.add_argument("domain")
     sp.add_argument("--name")
     sp.add_argument("--via")
+    sp.add_argument("--city", help="e.g. bangalore (bengaluru is normalized)")
+
+    sp = sub.add_parser("set-cursor")
+    sp.add_argument("source")
+    sp.add_argument("cursor", help="where the scan stopped, e.g. 'page 4' or 'issue 2026-11-15'")
+
+    sub.add_parser("queue")
+
+    sp = sub.add_parser("triage-batch")
+    sp.add_argument("--limit", type=int, default=10)
+
+    sp = sub.add_parser("triage")
+    sp.add_argument("domain")
+    g = sp.add_mutually_exclusive_group(required=True)
+    g.add_argument("--choose", action="store_true")
+    g.add_argument("--skip", action="store_true")
+    sp.add_argument("--match", type=float, required=True, help="skill match 0-100")
+    sp.add_argument("--note", required=True)
+    sp.add_argument("--recheck-in", help=f"skip TTL, default {TRIAGE_SKIP_DEFAULT_TTL}")
+    sp.add_argument("--name")
+    sp.add_argument("--city")
+
+    sp = sub.add_parser("draft-batch")
+    sp.add_argument("--limit", type=int, default=5)
+
+    sp = sub.add_parser("set-draft")
+    sp.add_argument("domain")
+    sp.add_argument("--file", required=True, type=Path, dest="draft_file")
+
+    sp = sub.add_parser("research-batch")
+    sp.add_argument("--limit", type=int)
 
     sp = sub.add_parser("next-batch")
     sp.add_argument("--limit", type=int, default=15)
@@ -620,12 +926,42 @@ def build_parser() -> argparse.ArgumentParser:
 def main(argv: Optional[list[str]] = None) -> int:
     args = build_parser().parse_args(argv)
     conn = get_connection(args.db)
+    apply_migrations(conn)  # idempotent; keeps an older committed db usable by every command
     try:
         if args.command == "init":
             print(json.dumps(init_db(conn, args.sources)))
 
         elif args.command == "stale-source":
-            print(json.dumps(get_stale_sources(conn, args.n, touch=not args.no_touch)))
+            sync_sources(conn, args.sources)
+            print(json.dumps(get_stale_sources(conn, args.n, touch=not args.no_touch,
+                                               pool=args.pool, every_days=args.every_days)))
+
+        elif args.command == "set-cursor":
+            set_cursor(conn, args.source, args.cursor)
+            print(json.dumps({"source": args.source, "cursor": args.cursor}))
+
+        elif args.command == "queue":
+            print(json.dumps(queue_status(conn)))
+
+        elif args.command == "triage-batch":
+            print(json.dumps(triage_batch(conn, args.limit)))
+
+        elif args.command == "triage":
+            status = triage(conn, args.domain, choose=args.choose, match=args.match,
+                            note=args.note, recheck_in=args.recheck_in, name=args.name,
+                            city=args.city)
+            print(json.dumps({"domain": normalize_domain(args.domain), "status": status}))
+
+        elif args.command == "draft-batch":
+            print(json.dumps(draft_batch(conn, args.limit)))
+
+        elif args.command == "set-draft":
+            text = args.draft_file.read_text(encoding="utf-8")
+            d = set_draft(conn, args.domain, text)
+            print(json.dumps({"domain": d, "drafted_at": today()}))
+
+        elif args.command == "research-batch":
+            print(json.dumps(research_batch(conn, args.limit)))
 
         elif args.command == "filter-new":
             domains = _read_domains_arg(args.domains)
@@ -633,7 +969,7 @@ def main(argv: Optional[list[str]] = None) -> int:
                 print(d)
 
         elif args.command == "enqueue":
-            inserted = enqueue(conn, args.domain, name=args.name, via=args.via)
+            inserted = enqueue(conn, args.domain, name=args.name, via=args.via, city=args.city)
             print(json.dumps({"domain": normalize_domain(args.domain), "inserted": inserted}))
 
         elif args.command == "next-batch":
