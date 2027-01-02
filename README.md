@@ -1,10 +1,16 @@
 # Job search pipeline — results
 
-_Last updated 2027-01-01._
+_Last updated 2027-01-02._
 
-**1303** companies seen total — **687** enriched, **616** rejected, **0** still queued.
+**1310** companies seen total — **693** enriched, **617** rejected, **0** still queued.
 
 ## Outreach queue — email these
+
+### Session: 2027-01-02
+
+| Session | Score | Company | Who to contact | Angle |
+|---|---|---|---|---|
+| 2027-01-02 | 72.0 | Entire (entire.dev) | Thomas Dohmke (founder/CEO) - no email found; LinkedIn/X search recommended given his well-known public profile, see founder_li note | 1. Open with the Feb 2026 $300M-valuation seed launch and Entire's CLI supporting Claude Code/Gemini CLI - genuinely novel agentic-devtools … |
 
 ### Session: 2027-01-01
 
@@ -801,6 +807,17 @@ _Last updated 2027-01-01._
 | 2026-08-17 | 47.0 | Steps AI (stepsai.co) | Reshmanth Jonnalagadda, Co-Founder. LinkedIn: https://ca.linkedin.com/in/reshmanth-jonnalagadda. No public email found - do not invent one. | 1. Open with: Steps AI ('AI Agents That Sell, Support, and Act') is a bootstrapped, 29-person agentic-AI product company with an open Softwa… |
 
 ## Ranked candidates
+
+### Session: 2027-01-02
+
+| Session | Tier | Score | Company | Domain | Location | Funding | Last round | Headcount | Sector | Risk flags | Careers |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2027-01-02 | B | 72.0 | Entire | entire.dev | No fixed HQ stated; company operates fully remote per GeekWire | $60M seed | $60M seed, announced 2026-02-10, led by Felicis at a $300M valuation - described by Felicis as the largest-ever seed round for a dev tool st… | 15 employees at launch, with stated plans to grow to ~30 (GeekWire, The New Stack, Feb 2026); company has also talked about scaling to 'hund… | AI-native infrastructure and devtools | None found for Entire itself. Explicitly searched for layoffs/shutdown/founder-departure signals - no negative coverage found for the startu… | unknown - not captured this session; recommend checking entire.dev/careers directly |
+| 2027-01-02 | C | 59.0 | Relace (Squack Inc.) | relace.ai | San Francisco, CA | $23M | $23M early-stage/Series A round, announced 2025-10-08, led by Andreessen Horowitz with returning investor Y Combinator and new investor Matr… | 6 total employees (BuiltIn company page) | AI-native infrastructure and devtools | None found. Explicitly searched for layoffs/shutdown/founder-departure signals around Relace/Squack Inc. - no negative coverage found. | [link](https://www.ycombinator.com/companies/relace/jobs) |
+| 2027-01-02 | C | 56.0 | Earendil (Pi / Pi Roam) | pi.dev | Vienna, Austria | $25M seed | $25M seed, announced 2026-12-21, led by USV, Accel and Balderton (SiliconANGLE, TechCrunch, Dealroom - consistent across sources). Not stale… | ~7 (Mario Zechner's own April 2026 blog post names Cristina, Jakob, Ramiz, Vegard, Armin, Colin plus himself as the team) | AI-native infrastructure and devtools | None found. Explicitly searched for layoffs/shutdown/founder-departure signals around Earendil/Pi - no negative coverage found; round is 2 w… | unknown - no careers page found in this session |
+| 2027-01-02 | C | 51.0 | Cline | cline.bot | San Francisco, CA | $32M (combined seed and Series A) | $32M combined seed/Series A, announced July 2025 (cline.bot/blog, Emergence Capital portfolio page). ~18 months old at time of this run - ap… | ~20 (Latent Space wiki, July 2025 reporting); a separate directory gives an 11-50 range - roughly consistent | AI-native infrastructure and devtools | None found. Explicitly searched for layoffs/shutdown/founder-departure signals around Cline - no negative coverage found. Funding is ~18 mon… | [link](https://cline.bot/careers, https://cline.bot/join-us) |
+| 2027-01-02 | C | 42.0 | CodeRabbit | coderabbit.ai | Walnut Creek, CA (per Sacra); has since opened an office in Moorgate, London with ~50 staff across UK/EU | $88M-$143M+ depending on source (figures conflict) | Series B: $60M, announced 2025-09-16, led by Scale Venture Partners with NVIDIA's NVentures participating, valuing the company at $550M (Tec… | ~257 per PitchBook (date of that figure unclear); company itself says it doubled headcount in under three months post-Series-B and planned t… | AI-native infrastructure and devtools | None found. Explicitly searched for layoffs/shutdown/founder-departure signals around CodeRabbit - no negative coverage found; company is in… | unknown - not captured this session |
+| 2027-01-02 | C | 34.0 | Factory | factory.ai | San Francisco, CA (410 Townsend Street per CB Insights) | $50M (Series B) + reported $150M (Series C) = ~$200M+ | Series B: $50M, announced 2025-09-25, led by NEA, Sequoia Capital, J.P. Morgan and NVIDIA at a $300M valuation (BusinessWire, SiliconANGLE).… | ~635 total (BuiltIn company listing) - a separate third-party estimate of ~120 from an earlier, less reliable source is superseded by this f… | AI-native infrastructure and devtools | None found. Explicitly searched for layoffs/shutdown/founder-departure signals around Factory - no negative coverage found; company shows cl… | [link](https://www.factory.ai/careers) |
 
 ### Session: 2027-01-01
 
@@ -2368,6 +2385,7 @@ _Last updated 2027-01-01._
 | cannot support target comp (total funding ~$950K-$1.4M seed, Aug 2024, below $2M threshold; no revenue evidence found; round also >24mo old) | 1 |
 | cannot support target comp (seed round led by Texas AI Ventures, amount undisclosed; no revenue evidence found) | 1 |
 | cannot support target comp (pre-seed ~M combined with GPU credits/perks, not verifiable cash funding near M; Mumbai/SF, not Bangalore) | 1 |
+| cannot support target comp (pre-seed only, 00K total funding, no revenue evidence) | 1 |
 | cannot support target comp (no-code AI workflow agents, Gurugram/Bengaluru, 1-10 employees; seed round via Inflection Point Ventures' IdeaSc… | 1 |
 | cannot support target comp (no funding/revenue evidence found despite being described as 'funded' - AP automation software, Bengaluru, found… | 1 |
 | cannot support target comp (no funding evidence found; registered Sept 2025, no public product description or financials located) | 1 |
@@ -2476,7 +2494,7 @@ _Last updated 2027-01-01._
 | recency:india-funding-90d | Indian AI startups that raised in the last 90 days | 2026-12-31 | 5 | 31 |
 | recency:seed-90d | Seed rounds announced in the last 90 days | 2026-12-31 | 5 | 43 |
 | theme:agent-infra | Agent infrastructure and orchestration | 2027-01-01 | 5 | 59 |
-| theme:devtools-cli | AI devtools, CLI and developer-workflow startups (maps to CLAI) | 2026-12-15 | 4 | 31 |
+| theme:devtools-cli | AI devtools, CLI and developer-workflow startups (maps to CLAI) | 2027-01-02 | 5 | 38 |
 | theme:iit-founders-global | IIT-founder-led AI startups in US and Europe | 2026-12-16 | 4 | 21 |
 | theme:llm-eval | LLM eval and observability | 2026-12-17 | 4 | 57 |
 | theme:memory-context | Memory and context systems | 2026-12-20 | 4 | 35 |
